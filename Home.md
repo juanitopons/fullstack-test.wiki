@@ -10,47 +10,47 @@
 
 ### Enumerations
 
-- [QuerySortOrder](enums/querysortorder.md)
+- [QuerySortOrder](querysortorder.md)
 
 ### Classes
 
-- [ApiResponse](classes/apiresponse.md)
-- [BooleanResponse](classes/booleanresponse.md)
-- [CoreEntity](classes/coreentity.md)
-- [CronScheduler](classes/cronscheduler.md)
-- [CustomCronJob](classes/customcronjob.md)
-- [Database](classes/database.md)
-- [DatabaseLogger](classes/databaselogger.md)
-- [Department](classes/department.md)
-- [DepartmentCtrl](classes/departmentctrl.md)
-- [DepartmentNotFound](classes/departmentnotfound.md)
-- [DepartmentRepo](classes/departmentrepo.md)
-- [DepartmentService](classes/departmentservice.md)
-- [Employee](classes/employee.md)
-- [EmployeeCtrl](classes/employeectrl.md)
-- [EmployeeNotFound](classes/employeenotfound.md)
-- [EmployeeRepo](classes/employeerepo.md)
-- [EmployeeService](classes/employeeservice.md)
-- [EntityResponse](classes/entityresponse.md)
-- [ErrorHandlerMiddleware](classes/errorhandlermiddleware.md)
-- [ErrorResponse](classes/errorresponse.md)
-- [ExpressServer](classes/expressserver.md)
-- [InitialSchema1584700446988](classes/initialschema1584700446988.md)
-- [InitialSeed1584700453128](classes/initialseed1584700453128.md)
-- [SecurityMiddleware](classes/securitymiddleware.md)
-- [ServerLogger](classes/serverlogger.md)
+- [ApiResponse](apiresponse.md)
+- [BooleanResponse](booleanresponse.md)
+- [CoreEntity](coreentity.md)
+- [CronScheduler](cronscheduler.md)
+- [CustomCronJob](customcronjob.md)
+- [Database](database.md)
+- [DatabaseLogger](databaselogger.md)
+- [Department](department.md)
+- [DepartmentCtrl](departmentctrl.md)
+- [DepartmentNotFound](departmentnotfound.md)
+- [DepartmentRepo](departmentrepo.md)
+- [DepartmentService](departmentservice.md)
+- [Employee](employee.md)
+- [EmployeeCtrl](employeectrl.md)
+- [EmployeeNotFound](employeenotfound.md)
+- [EmployeeRepo](employeerepo.md)
+- [EmployeeService](employeeservice.md)
+- [EntityResponse](entityresponse.md)
+- [ErrorHandlerMiddleware](errorhandlermiddleware.md)
+- [ErrorResponse](errorresponse.md)
+- [ExpressServer](expressserver.md)
+- [InitialSchema1584700446988](initialschema1584700446988.md)
+- [InitialSeed1584700453128](initialseed1584700453128.md)
+- [SecurityMiddleware](securitymiddleware.md)
+- [ServerLogger](serverlogger.md)
 
 ### Interfaces
 
-- [ICoreEntity](interfaces/icoreentity.md)
-- [ICustomCronJobParams](interfaces/icustomcronjobparams.md)
-- [IDatabase](interfaces/idatabase.md)
-- [IEntityCheckRelatonOptions](interfaces/ientitycheckrelatonoptions.md)
-- [IProcessEnv](interfaces/iprocessenv.md)
-- [IQueryOptions](interfaces/iqueryoptions.md)
-- [IServerLogger](interfaces/iserverlogger.md)
-- [IValidatorParam](interfaces/ivalidatorparam.md)
-- [ProcessEnv](interfaces/processenv.md)
+- [ICoreEntity](icoreentity.md)
+- [ICustomCronJobParams](icustomcronjobparams.md)
+- [IDatabase](idatabase.md)
+- [IEntityCheckRelatonOptions](ientitycheckrelatonoptions.md)
+- [IProcessEnv](iprocessenv.md)
+- [IQueryOptions](iqueryoptions.md)
+- [IServerLogger](iserverlogger.md)
+- [IValidatorParam](ivalidatorparam.md)
+- [ProcessEnv](processenv.md)
 
 ### Variables
 
@@ -325,7 +325,7 @@ _Defined in [src/helpers/logger.ts:42](https://github.com/juanitopons/fullstack-
 
 ### `Const` cronJobs
 
-• **cronJobs**: _[ICustomCronJobParams](interfaces/icustomcronjobparams.md)[]_ = [
+• **cronJobs**: _[ICustomCronJobParams](icustomcronjobparams.md)[]_ = [
 {
 name: 'cron-example',
 cronTime: '0 */1 * * * *',
@@ -339,7 +339,7 @@ _Defined in [src/cron.jobs.ts:7](https://github.com/juanitopons/fullstack-test/b
 
 ### `Const` expressServer
 
-• **expressServer**: _[ExpressServer](classes/expressserver.md)‹›_ = Container.get<ExpressServer>(ExpressServer)
+• **expressServer**: _[ExpressServer](expressserver.md)‹›_ = Container.get<ExpressServer>(ExpressServer)
 
 _Defined in [src/server.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/server.ts#L15)_
 
@@ -347,7 +347,7 @@ _Defined in [src/server.ts:15](https://github.com/juanitopons/fullstack-test/blo
 
 ### `Const` logger
 
-• **logger**: _[IServerLogger](interfaces/iserverlogger.md)_ = getLogger()
+• **logger**: _[IServerLogger](iserverlogger.md)_ = getLogger()
 
 _Defined in [src/server.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/server.ts#L14)_
 
@@ -418,7 +418,7 @@ Transform array entities to mapped key column
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](classes/coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity.md)_
 
 **Parameters:**
 
@@ -443,7 +443,7 @@ _Defined in [src/scripts/cron/example-every-one-minute.ts:4](https://github.com/
 
 ### getDefaultsQueryOptions
 
-▸ **getDefaultsQueryOptions**(`options`: [IQueryOptions](interfaces/iqueryoptions.md)): _[IQueryOptions](interfaces/iqueryoptions.md)_
+▸ **getDefaultsQueryOptions**(`options`: [IQueryOptions](iqueryoptions.md)): _[IQueryOptions](iqueryoptions.md)_
 
 _Defined in [src/helpers/utils.ts:67](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L67)_
 
@@ -451,17 +451,17 @@ Get defaults of QueryOptions filter if no valid ones were obtained from the clie
 
 **Parameters:**
 
-| Name      | Type                                         |
-| --------- | -------------------------------------------- |
-| `options` | [IQueryOptions](interfaces/iqueryoptions.md) |
+| Name      | Type                              |
+| --------- | --------------------------------- |
+| `options` | [IQueryOptions](iqueryoptions.md) |
 
-**Returns:** _[IQueryOptions](interfaces/iqueryoptions.md)_
+**Returns:** _[IQueryOptions](iqueryoptions.md)_
 
 ---
 
 ### getFilter
 
-▸ **getFilter**(`options`: [IQueryOptions](interfaces/iqueryoptions.md), `countAll`: boolean): _FindManyOptions_
+▸ **getFilter**(`options`: [IQueryOptions](iqueryoptions.md), `countAll`: boolean): _FindManyOptions_
 
 _Defined in [src/helpers/utils.ts:120](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L120)_
 
@@ -471,10 +471,10 @@ Get repositories find filter from QueryOptions interface
 
 **Parameters:**
 
-| Name       | Type                                         | Default |
-| ---------- | -------------------------------------------- | ------- |
-| `options`  | [IQueryOptions](interfaces/iqueryoptions.md) | -       |
-| `countAll` | boolean                                      | false   |
+| Name       | Type                              | Default |
+| ---------- | --------------------------------- | ------- |
+| `options`  | [IQueryOptions](iqueryoptions.md) | -       |
+| `countAll` | boolean                           | false   |
 
 **Returns:** _FindManyOptions_
 
@@ -482,17 +482,17 @@ Get repositories find filter from QueryOptions interface
 
 ### `Const` getLogger
 
-▸ **getLogger**(): _[ServerLogger](classes/serverlogger.md)‹›_
+▸ **getLogger**(): _[ServerLogger](serverlogger.md)‹›_
 
 _Defined in [src/helpers/logger.ts:250](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L250)_
 
-**Returns:** _[ServerLogger](classes/serverlogger.md)‹›_
+**Returns:** _[ServerLogger](serverlogger.md)‹›_
 
 ---
 
 ### getPageOptions
 
-▸ **getPageOptions**(`queryOptions`: [IQueryOptions](interfaces/iqueryoptions.md)): _FindManyOptions_
+▸ **getPageOptions**(`queryOptions`: [IQueryOptions](iqueryoptions.md)): _FindManyOptions_
 
 _Defined in [src/helpers/utils.ts:103](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L103)_
 
@@ -501,9 +501,9 @@ col
 
 **Parameters:**
 
-| Name           | Type                                         |
-| -------------- | -------------------------------------------- |
-| `queryOptions` | [IQueryOptions](interfaces/iqueryoptions.md) |
+| Name           | Type                              |
+| -------------- | --------------------------------- |
+| `queryOptions` | [IQueryOptions](iqueryoptions.md) |
 
 **Returns:** _FindManyOptions_
 
@@ -511,15 +511,15 @@ col
 
 ### getSortOptions
 
-▸ **getSortOptions**(`queryOptions`: [IQueryOptions](interfaces/iqueryoptions.md)): _object_
+▸ **getSortOptions**(`queryOptions`: [IQueryOptions](iqueryoptions.md)): _object_
 
 _Defined in [src/helpers/utils.ts:76](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L76)_
 
 **Parameters:**
 
-| Name           | Type                                         |
-| -------------- | -------------------------------------------- |
-| `queryOptions` | [IQueryOptions](interfaces/iqueryoptions.md) |
+| Name           | Type                              |
+| -------------- | --------------------------------- |
+| `queryOptions` | [IQueryOptions](iqueryoptions.md) |
 
 **Returns:** _object_
 
@@ -577,7 +577,7 @@ _Defined in [src/helpers/utils.ts:209](https://github.com/juanitopons/fullstack-
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](classes/coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity.md)_
 
 **Parameters:**
 
@@ -598,7 +598,7 @@ _Defined in [src/helpers/utils.ts:202](https://github.com/juanitopons/fullstack-
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](classes/coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity.md)_
 
 **Parameters:**
 
@@ -613,7 +613,7 @@ _Defined in [src/helpers/utils.ts:202](https://github.com/juanitopons/fullstack-
 
 ### mappingTypeExists
 
-▸ **mappingTypeExists**(`mappingType`: string, `entityRef`: [ICoreEntity](interfaces/icoreentity.md)): _boolean_
+▸ **mappingTypeExists**(`mappingType`: string, `entityRef`: [ICoreEntity](icoreentity.md)): _boolean_
 
 _Defined in [src/helpers/utils.ts:158](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L158)_
 
@@ -623,10 +623,10 @@ Check if mapping exists for given Entity
 
 **Parameters:**
 
-| Name          | Type                                     |
-| ------------- | ---------------------------------------- |
-| `mappingType` | string                                   |
-| `entityRef`   | [ICoreEntity](interfaces/icoreentity.md) |
+| Name          | Type                          |
+| ------------- | ----------------------------- |
+| `mappingType` | string                        |
+| `entityRef`   | [ICoreEntity](icoreentity.md) |
 
 **Returns:** _boolean_
 
@@ -660,7 +660,7 @@ Map entity queries by entity map type
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](classes/coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity.md)_
 
 ▪ **K**: _keyof T_
 
@@ -866,13 +866,13 @@ _Defined in [src/helpers/logger.ts:57](https://github.com/juanitopons/fullstack-
 
 ### ▪ **ENTITY_CHECK_REL_OPS**: _object_
 
-_Defined in [src/app/interfaces/controller.interface.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L30)_
+_Defined in [src/app/controller.interface.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L30)_
 
 ### ownEntity
 
 • **ownEntity**: _false_ = false
 
-_Defined in [src/app/interfaces/controller.interface.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L31)_
+_Defined in [src/app/controller.interface.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L31)_
 
 ---
 
@@ -978,25 +978,25 @@ _Defined in [src/helpers/logger.ts:84](https://github.com/juanitopons/fullstack-
 
 ### ▪ **NODE_ENV_STRICT_VALUES**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:3](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L3)_
+_Defined in [src/app/config.interface.ts:3](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L3)_
 
 ### DEVELOPMENT
 
 • **DEVELOPMENT**: _string_ = "development"
 
-_Defined in [src/app/interfaces/config.interface.ts:4](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L4)_
+_Defined in [src/app/config.interface.ts:4](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L4)_
 
 ### PRODUCTION
 
 • **PRODUCTION**: _string_ = "production"
 
-_Defined in [src/app/interfaces/config.interface.ts:6](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L6)_
+_Defined in [src/app/config.interface.ts:6](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L6)_
 
 ### STAGING
 
 • **STAGING**: _string_ = "staging"
 
-_Defined in [src/app/interfaces/config.interface.ts:5](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L5)_
+_Defined in [src/app/config.interface.ts:5](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L5)_
 
 ---
 
@@ -1024,37 +1024,37 @@ _Defined in [src/app/middlewares/validator.ts:6](https://github.com/juanitopons/
 
 ### ▪ **QUERY_OPTIONS**: _object_
 
-_Defined in [src/app/interfaces/controller.interface.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L18)_
+_Defined in [src/app/controller.interface.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L18)_
 
 ### itemsPerPage
 
 • **itemsPerPage**: _string_ = "5"
 
-_Defined in [src/app/interfaces/controller.interface.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L22)_
+_Defined in [src/app/controller.interface.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L22)_
 
 ### mapping
 
 • **mapping**: _null_ = null
 
-_Defined in [src/app/interfaces/controller.interface.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L21)_
+_Defined in [src/app/controller.interface.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L21)_
 
 ### page
 
 • **page**: _string_ = "0"
 
-_Defined in [src/app/interfaces/controller.interface.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L23)_
+_Defined in [src/app/controller.interface.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L23)_
 
 ### sortColumns
 
 • **sortColumns**: _string[]_ = ['id']
 
-_Defined in [src/app/interfaces/controller.interface.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L19)_
+_Defined in [src/app/controller.interface.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L19)_
 
 ### sortDirections
 
-• **sortDirections**: _[QuerySortOrder](enums/querysortorder.md)[]_ = [QuerySortOrder.DESC]
+• **sortDirections**: _[QuerySortOrder](querysortorder.md)[]_ = [QuerySortOrder.DESC]
 
-_Defined in [src/app/interfaces/controller.interface.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L20)_
+_Defined in [src/app/controller.interface.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L20)_
 
 ---
 
@@ -1082,53 +1082,53 @@ _Defined in [src/helpers/logger.ts:41](https://github.com/juanitopons/fullstack-
 
 ### ▪ **STRICT_ENVS**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L9)_
+_Defined in [src/app/config.interface.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L9)_
 
 ▪ **API_URI**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L10)_
+_Defined in [src/app/config.interface.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L10)_
 
 - **key**: _string_ = "API_URI"
 
 ▪ **MYSQL_DATABASE**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:27](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L27)_
+_Defined in [src/app/config.interface.ts:27](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L27)_
 
 - **key**: _string_ = "MYSQL_DATABASE"
 
 ▪ **MYSQL_HOSTNAME**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L23)_
+_Defined in [src/app/config.interface.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L23)_
 
 - **key**: _string_ = "MYSQL_HOSTNAME"
 
 ▪ **MYSQL_PASSWORD**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L25)_
+_Defined in [src/app/config.interface.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L25)_
 
 - **key**: _string_ = "MYSQL_PASSWORD"
 
 ▪ **MYSQL_PORT**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:26](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L26)_
+_Defined in [src/app/config.interface.ts:26](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L26)_
 
 - **key**: _string_ = "MYSQL_PORT"
 
 ▪ **MYSQL_USER**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L24)_
+_Defined in [src/app/config.interface.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L24)_
 
 - **key**: _string_ = "MYSQL_USER"
 
 ▪ **NODE_DEBUG**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L22)_
+_Defined in [src/app/config.interface.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L22)_
 
 - **key**: _string_ = "NODE_DEBUG"
 
 ▪ **NODE_ENV**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L11)_
+_Defined in [src/app/config.interface.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L11)_
 
 - **key**: _string_ = "NODE_ENV"
 
@@ -1136,42 +1136,42 @@ _Defined in [src/app/interfaces/config.interface.ts:11](https://github.com/juani
 
 ▪ **NODE_LOG_DIR**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L18)_
+_Defined in [src/app/config.interface.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L18)_
 
 - **key**: _string_ = "NODE_LOG_DIR"
 
 ▪ **NODE_LOG_FILE**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L17)_
+_Defined in [src/app/config.interface.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L17)_
 
 - **key**: _string_ = "NODE_LOG_FILE"
 
 ▪ **NODE_LOG_LEVEL**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L16)_
+_Defined in [src/app/config.interface.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L16)_
 
 - **key**: _string_ = "NODE_LOG_LEVEL"
 
 ▪ **NODE_MORGAN_LOG**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L19)_
+_Defined in [src/app/config.interface.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L19)_
 
 - **key**: _string_ = "NODE_MORGAN_LOG"
 
 ▪ **NODE_MORGAN_LOG_FMT**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L20)_
+_Defined in [src/app/config.interface.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L20)_
 
 - **key**: _string_ = "NODE_MORGAN_LOG_FMT"
 
 ▪ **NODE_MORGAN_LOG_ROLLING_INTERVAL**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L21)_
+_Defined in [src/app/config.interface.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L21)_
 
 - **key**: _string_ = "NODE_MORGAN_LOG_ROLLING_INTERVAL"
 
 ▪ **SERVER_INTERNAL_PORT**: _object_
 
-_Defined in [src/app/interfaces/config.interface.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L28)_
+_Defined in [src/app/config.interface.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/config.interface.ts#L28)_
 
 - **key**: _string_ = "SERVER_INTERNAL_PORT"
