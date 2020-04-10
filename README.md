@@ -1,4 +1,4 @@
-[fullstack-test-server - v1.0.0](README.md) › [Globals](globals.md)
+[fullstack-test-server - v1.0.0](README.md) › [Wiki](Home.md)
 
 # fullstack-test-server - v1.0.0
 
@@ -9,10 +9,10 @@
   <img src="https://img.shields.io/badge/eslint-%3E6.0.0-blue.svg" />
   <img src="https://img.shields.io/badge/typescript-%3E3.0.0-blue.svg" />
   <img src="https://img.shields.io/badge/webpack-%3E4.0.0-blue.svg" />
-  <a href="/docs" target="_blank">
+  <a href="/juanitopons/fullstack-test/wiki/Home" target="_blank">
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
   </a>
-  <a href="/license" target="_blank">
+  <a href="/juanitopons/fullstack-test/LICENSE" target="_blank">
     <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
   </a>
 </p>

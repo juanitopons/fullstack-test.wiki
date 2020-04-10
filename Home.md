@@ -1,8 +1,12 @@
-[fullstack-test-server - v1.0.0](README) › [Globals](globals)
+[fullstack-test-server - v1.0.0](README.md) › [Wiki](Home.md)
 
 # fullstack-test-server - v1.0.0
 
 ## Index
+
+### Namespaces
+
+- [\_\_global](#__global)
 
 ### Enumerations
 
@@ -50,59 +54,59 @@
 
 ### Variables
 
-- [DatabaseEnv](globals#const-databaseenv)
-- [ExpressEnv](globals#const-expressenv)
-- [LOGGER_FILES_PATH](globals#const-logger_files_path)
-- [LoggerEnv](globals#const-loggerenv)
-- [MORGAN_ACCESS_APPENDER](globals#const-morgan_access_appender)
-- [MORGAN_ROTATING](globals#const-morgan_rotating)
-- [cronJobs](globals#const-cronjobs)
-- [expressServer](globals#const-expressserver)
-- [logger](globals#const-logger)
+- [DatabaseEnv](#const-databaseenv)
+- [ExpressEnv](#const-expressenv)
+- [LOGGER_FILES_PATH](#const-logger_files_path)
+- [LoggerEnv](#const-loggerenv)
+- [MORGAN_ACCESS_APPENDER](#const-morgan_access_appender)
+- [MORGAN_ROTATING](#const-morgan_rotating)
+- [cronJobs](#const-cronjobs)
+- [expressServer](#const-expressserver)
+- [logger](#const-logger)
 
 ### Functions
 
-- [Logger](globals#logger)
-- [Validator](globals#validator)
-- [addSourceMapSupport](globals#addsourcemapsupport)
-- [applyMixins](globals#applymixins)
-- [entityArrayToMap](globals#entityarraytomap)
-- [everyOneMinCronJob](globals#const-everyonemincronjob)
-- [getDefaultsQueryOptions](globals#getdefaultsqueryoptions)
-- [getFilter](globals#getfilter)
-- [getLogger](globals#const-getlogger)
-- [getPageOptions](globals#getpageoptions)
-- [getSortOptions](globals#getsortoptions)
-- [initConfig](globals#initconfig)
-- [isDevelopment](globals#isdevelopment)
-- [isProduction](globals#isproduction)
-- [loadDotenvConfig](globals#loaddotenvconfig)
-- [mapArrayToEntity](globals#maparraytoentity)
-- [mapSingleToEntity](globals#mapsingletoentity)
-- [mappingTypeExists](globals#mappingtypeexists)
-- [pipe](globals#const-pipe)
-- [queryMapEntity](globals#querymapentity)
-- [strictEnv](globals#strictenv)
-- [strictNodeEnvValueValidator](globals#const-strictnodeenvvaluevalidator)
-- [stringInclude](globals#const-stringinclude)
-- [stringValue](globals#const-stringvalue)
-- [throwIfNotKeyinObj](globals#throwifnotkeyinobj)
-- [useContainers](globals#usecontainers)
+- [Logger](#logger)
+- [Validator](#validator)
+- [addSourceMapSupport](#addsourcemapsupport)
+- [applyMixins](#applymixins)
+- [entityArrayToMap](#entityarraytomap)
+- [everyOneMinCronJob](#const-everyonemincronjob)
+- [getDefaultsQueryOptions](#getdefaultsqueryoptions)
+- [getFilter](#getfilter)
+- [getLogger](#const-getlogger)
+- [getPageOptions](#getpageoptions)
+- [getSortOptions](#getsortoptions)
+- [initConfig](#initconfig)
+- [isDevelopment](#isdevelopment)
+- [isProduction](#isproduction)
+- [loadDotenvConfig](#loaddotenvconfig)
+- [mapArrayToEntity](#maparraytoentity)
+- [mapSingleToEntity](#mapsingletoentity)
+- [mappingTypeExists](#mappingtypeexists)
+- [pipe](#const-pipe)
+- [queryMapEntity](#querymapentity)
+- [strictEnv](#strictenv)
+- [strictNodeEnvValueValidator](#const-strictnodeenvvaluevalidator)
+- [stringInclude](#const-stringinclude)
+- [stringValue](#const-stringvalue)
+- [throwIfNotKeyinObj](#throwifnotkeyinobj)
+- [useContainers](#usecontainers)
 
 ### Object literals
 
-- [CRON_LEVEL](globals#const-cron_level)
-- [DATEFILE_APPENDER](globals#const-datefile_appender)
-- [DB_LEVEL](globals#const-db_level)
-- [ENTITY_CHECK_REL_OPS](globals#const-entity_check_rel_ops)
-- [LOGGER_APPENDERS](globals#const-logger_appenders)
-- [LOGGER_CONFIG](globals#const-logger_config)
-- [LOGGER_LEVELS](globals#const-logger_levels)
-- [NODE_ENV_STRICT_VALUES](globals#const-node_env_strict_values)
-- [OPTS](globals#const-opts)
-- [QUERY_OPTIONS](globals#const-query_options)
-- [STDOUT_APPENDER](globals#const-stdout_appender)
-- [STRICT_ENVS](globals#const-strict_envs)
+- [CRON_LEVEL](#const-cron_level)
+- [DATEFILE_APPENDER](#const-datefile_appender)
+- [DB_LEVEL](#const-db_level)
+- [ENTITY_CHECK_REL_OPS](#const-entity_check_rel_ops)
+- [LOGGER_APPENDERS](#const-logger_appenders)
+- [LOGGER_CONFIG](#const-logger_config)
+- [LOGGER_LEVELS](#const-logger_levels)
+- [NODE_ENV_STRICT_VALUES](#const-node_env_strict_values)
+- [OPTS](#const-opts)
+- [QUERY_OPTIONS](#const-query_options)
+- [STDOUT_APPENDER](#const-stdout_appender)
+- [STRICT_ENVS](#const-strict_envs)
 
 ## Namespaces
 
