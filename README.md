@@ -1,4 +1,4 @@
-[fullstack-test-server - v1.0.0](README.md) › [Wiki](Home.md)
+[fullstack-test-server - v1.0.0](README) › [Wiki](Home)
 
 # fullstack-test-server - v1.0.0
 
