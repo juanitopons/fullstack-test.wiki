@@ -1,4 +1,4 @@
-[fullstack-test-server - v1.0.0](README.md) › [Globals](globals.md)
+<!-- [fullstack-test-server - v1.0.0](README.md) › [Globals](globals.md)
 
 # fullstack-test-server - v1.0.0
 
@@ -414,7 +414,7 @@ ___
 
 Transform array entities to mapped key column
 
-**`export`** 
+**`export`**
 
 **Type parameters:**
 
@@ -467,7 +467,7 @@ ___
 
 Get repositories find filter from QueryOptions interface
 
-**`export`** 
+**`export`**
 
 **Parameters:**
 
@@ -543,7 +543,7 @@ ___
 
 Check for 'development' enviroment
 
-**`export`** 
+**`export`**
 
 **Returns:** *boolean*
 
@@ -619,7 +619,7 @@ ___
 
 Check if mapping exists for given Entity
 
-**`export`** 
+**`export`**
 
 **Parameters:**
 
@@ -656,7 +656,7 @@ ___
 
 Map entity queries by entity map type
 
-**`export`** 
+**`export`**
 
 **Type parameters:**
 
@@ -743,7 +743,7 @@ Object key function validator.
 Checks if key K from T exists on Partial<T>.
 Also checks T[K] specific defined validator
 
-**`export`** 
+**`export`**
 
 **Type parameters:**
 
@@ -1174,4 +1174,4 @@ ___
 
 *Defined in [src/app/interfaces/config.interface.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L28)*
 
-* **key**: *string* = "SERVER_INTERNAL_PORT"
+* **key**: *string* = "SERVER_INTERNAL_PORT" -->

@@ -1,112 +1,108 @@
-[fullstack-test-server - v1.0.0](README.md) › [Globals](globals.md)
+[fullstack-test-server - v1.0.0](README) › [Globals](globals)
 
 # fullstack-test-server - v1.0.0
 
 ## Index
 
-### Namespaces
-
-- [\_\_global](globals.md#__global)
-
 ### Enumerations
 
-- [QuerySortOrder](querysortorder.md)
+- [QuerySortOrder](querysortorder)
 
 ### Classes
 
-- [ApiResponse](apiresponse.md)
-- [BooleanResponse](booleanresponse.md)
-- [CoreEntity](coreentity.md)
-- [CronScheduler](cronscheduler.md)
-- [CustomCronJob](customcronjob.md)
-- [Database](database.md)
-- [DatabaseLogger](databaselogger.md)
-- [Department](department.md)
-- [DepartmentCtrl](departmentctrl.md)
-- [DepartmentNotFound](departmentnotfound.md)
-- [DepartmentRepo](departmentrepo.md)
-- [DepartmentService](departmentservice.md)
-- [Employee](employee.md)
-- [EmployeeCtrl](employeectrl.md)
-- [EmployeeNotFound](employeenotfound.md)
-- [EmployeeRepo](employeerepo.md)
-- [EmployeeService](employeeservice.md)
-- [EntityResponse](entityresponse.md)
-- [ErrorHandlerMiddleware](errorhandlermiddleware.md)
-- [ErrorResponse](errorresponse.md)
-- [ExpressServer](expressserver.md)
-- [InitialSchema1584700446988](initialschema1584700446988.md)
-- [InitialSeed1584700453128](initialseed1584700453128.md)
-- [SecurityMiddleware](securitymiddleware.md)
-- [ServerLogger](serverlogger.md)
+- [ApiResponse](apiresponse)
+- [BooleanResponse](booleanresponse)
+- [CoreEntity](coreentity)
+- [CronScheduler](cronscheduler)
+- [CustomCronJob](customcronjob)
+- [Database](database)
+- [DatabaseLogger](databaselogger)
+- [Department](department)
+- [DepartmentCtrl](departmentctrl)
+- [DepartmentNotFound](departmentnotfound)
+- [DepartmentRepo](departmentrepo)
+- [DepartmentService](departmentservice)
+- [Employee](employee)
+- [EmployeeCtrl](employeectrl)
+- [EmployeeNotFound](employeenotfound)
+- [EmployeeRepo](employeerepo)
+- [EmployeeService](employeeservice)
+- [EntityResponse](entityresponse)
+- [ErrorHandlerMiddleware](errorhandlermiddleware)
+- [ErrorResponse](errorresponse)
+- [ExpressServer](expressserver)
+- [InitialSchema1584700446988](initialschema1584700446988)
+- [InitialSeed1584700453128](initialseed1584700453128)
+- [SecurityMiddleware](securitymiddleware)
+- [ServerLogger](serverlogger)
 
 ### Interfaces
 
-- [ICoreEntity](icoreentity.md)
-- [ICustomCronJobParams](icustomcronjobparams.md)
-- [IDatabase](idatabase.md)
-- [IEntityCheckRelatonOptions](ientitycheckrelatonoptions.md)
-- [IProcessEnv](iprocessenv.md)
-- [IQueryOptions](iqueryoptions.md)
-- [IServerLogger](iserverlogger.md)
-- [IValidatorParam](ivalidatorparam.md)
-- [ProcessEnv](processenv.md)
+- [ICoreEntity](icoreentity)
+- [ICustomCronJobParams](icustomcronjobparams)
+- [IDatabase](idatabase)
+- [IEntityCheckRelatonOptions](ientitycheckrelatonoptions)
+- [IProcessEnv](iprocessenv)
+- [IQueryOptions](iqueryoptions)
+- [IServerLogger](iserverlogger)
+- [IValidatorParam](ivalidatorparam)
+- [ProcessEnv](processenv)
 
 ### Variables
 
-- [DatabaseEnv](globals.md#const-databaseenv)
-- [ExpressEnv](globals.md#const-expressenv)
-- [LOGGER_FILES_PATH](globals.md#const-logger_files_path)
-- [LoggerEnv](globals.md#const-loggerenv)
-- [MORGAN_ACCESS_APPENDER](globals.md#const-morgan_access_appender)
-- [MORGAN_ROTATING](globals.md#const-morgan_rotating)
-- [cronJobs](globals.md#const-cronjobs)
-- [expressServer](globals.md#const-expressserver)
-- [logger](globals.md#const-logger)
+- [DatabaseEnv](globals#const-databaseenv)
+- [ExpressEnv](globals#const-expressenv)
+- [LOGGER_FILES_PATH](globals#const-logger_files_path)
+- [LoggerEnv](globals#const-loggerenv)
+- [MORGAN_ACCESS_APPENDER](globals#const-morgan_access_appender)
+- [MORGAN_ROTATING](globals#const-morgan_rotating)
+- [cronJobs](globals#const-cronjobs)
+- [expressServer](globals#const-expressserver)
+- [logger](globals#const-logger)
 
 ### Functions
 
-- [Logger](globals.md#logger)
-- [Validator](globals.md#validator)
-- [addSourceMapSupport](globals.md#addsourcemapsupport)
-- [applyMixins](globals.md#applymixins)
-- [entityArrayToMap](globals.md#entityarraytomap)
-- [everyOneMinCronJob](globals.md#const-everyonemincronjob)
-- [getDefaultsQueryOptions](globals.md#getdefaultsqueryoptions)
-- [getFilter](globals.md#getfilter)
-- [getLogger](globals.md#const-getlogger)
-- [getPageOptions](globals.md#getpageoptions)
-- [getSortOptions](globals.md#getsortoptions)
-- [initConfig](globals.md#initconfig)
-- [isDevelopment](globals.md#isdevelopment)
-- [isProduction](globals.md#isproduction)
-- [loadDotenvConfig](globals.md#loaddotenvconfig)
-- [mapArrayToEntity](globals.md#maparraytoentity)
-- [mapSingleToEntity](globals.md#mapsingletoentity)
-- [mappingTypeExists](globals.md#mappingtypeexists)
-- [pipe](globals.md#const-pipe)
-- [queryMapEntity](globals.md#querymapentity)
-- [strictEnv](globals.md#strictenv)
-- [strictNodeEnvValueValidator](globals.md#const-strictnodeenvvaluevalidator)
-- [stringInclude](globals.md#const-stringinclude)
-- [stringValue](globals.md#const-stringvalue)
-- [throwIfNotKeyinObj](globals.md#throwifnotkeyinobj)
-- [useContainers](globals.md#usecontainers)
+- [Logger](globals#logger)
+- [Validator](globals#validator)
+- [addSourceMapSupport](globals#addsourcemapsupport)
+- [applyMixins](globals#applymixins)
+- [entityArrayToMap](globals#entityarraytomap)
+- [everyOneMinCronJob](globals#const-everyonemincronjob)
+- [getDefaultsQueryOptions](globals#getdefaultsqueryoptions)
+- [getFilter](globals#getfilter)
+- [getLogger](globals#const-getlogger)
+- [getPageOptions](globals#getpageoptions)
+- [getSortOptions](globals#getsortoptions)
+- [initConfig](globals#initconfig)
+- [isDevelopment](globals#isdevelopment)
+- [isProduction](globals#isproduction)
+- [loadDotenvConfig](globals#loaddotenvconfig)
+- [mapArrayToEntity](globals#maparraytoentity)
+- [mapSingleToEntity](globals#mapsingletoentity)
+- [mappingTypeExists](globals#mappingtypeexists)
+- [pipe](globals#const-pipe)
+- [queryMapEntity](globals#querymapentity)
+- [strictEnv](globals#strictenv)
+- [strictNodeEnvValueValidator](globals#const-strictnodeenvvaluevalidator)
+- [stringInclude](globals#const-stringinclude)
+- [stringValue](globals#const-stringvalue)
+- [throwIfNotKeyinObj](globals#throwifnotkeyinobj)
+- [useContainers](globals#usecontainers)
 
 ### Object literals
 
-- [CRON_LEVEL](globals.md#const-cron_level)
-- [DATEFILE_APPENDER](globals.md#const-datefile_appender)
-- [DB_LEVEL](globals.md#const-db_level)
-- [ENTITY_CHECK_REL_OPS](globals.md#const-entity_check_rel_ops)
-- [LOGGER_APPENDERS](globals.md#const-logger_appenders)
-- [LOGGER_CONFIG](globals.md#const-logger_config)
-- [LOGGER_LEVELS](globals.md#const-logger_levels)
-- [NODE_ENV_STRICT_VALUES](globals.md#const-node_env_strict_values)
-- [OPTS](globals.md#const-opts)
-- [QUERY_OPTIONS](globals.md#const-query_options)
-- [STDOUT_APPENDER](globals.md#const-stdout_appender)
-- [STRICT_ENVS](globals.md#const-strict_envs)
+- [CRON_LEVEL](globals#const-cron_level)
+- [DATEFILE_APPENDER](globals#const-datefile_appender)
+- [DB_LEVEL](globals#const-db_level)
+- [ENTITY_CHECK_REL_OPS](globals#const-entity_check_rel_ops)
+- [LOGGER_APPENDERS](globals#const-logger_appenders)
+- [LOGGER_CONFIG](globals#const-logger_config)
+- [LOGGER_LEVELS](globals#const-logger_levels)
+- [NODE_ENV_STRICT_VALUES](globals#const-node_env_strict_values)
+- [OPTS](globals#const-opts)
+- [QUERY_OPTIONS](globals#const-query_options)
+- [STDOUT_APPENDER](globals#const-stdout_appender)
+- [STRICT_ENVS](globals#const-strict_envs)
 
 ## Namespaces
 
@@ -325,7 +321,7 @@ _Defined in [src/helpers/logger.ts:42](https://github.com/juanitopons/fullstack-
 
 ### `Const` cronJobs
 
-• **cronJobs**: _[ICustomCronJobParams](icustomcronjobparams.md)[]_ = [
+• **cronJobs**: _[ICustomCronJobParams](icustomcronjobparams)[]_ = [
 {
 name: 'cron-example',
 cronTime: '0 */1 * * * *',
@@ -339,7 +335,7 @@ _Defined in [src/cron.jobs.ts:7](https://github.com/juanitopons/fullstack-test/b
 
 ### `Const` expressServer
 
-• **expressServer**: _[ExpressServer](expressserver.md)‹›_ = Container.get<ExpressServer>(ExpressServer)
+• **expressServer**: _[ExpressServer](expressserver)‹›_ = Container.get<ExpressServer>(ExpressServer)
 
 _Defined in [src/server.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/server.ts#L15)_
 
@@ -347,7 +343,7 @@ _Defined in [src/server.ts:15](https://github.com/juanitopons/fullstack-test/blo
 
 ### `Const` logger
 
-• **logger**: _[IServerLogger](iserverlogger.md)_ = getLogger()
+• **logger**: _[IServerLogger](iserverlogger)_ = getLogger()
 
 _Defined in [src/server.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/server.ts#L14)_
 
@@ -418,7 +414,7 @@ Transform array entities to mapped key column
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity)_
 
 **Parameters:**
 
@@ -443,7 +439,7 @@ _Defined in [src/scripts/cron/example-every-one-minute.ts:4](https://github.com/
 
 ### getDefaultsQueryOptions
 
-▸ **getDefaultsQueryOptions**(`options`: [IQueryOptions](iqueryoptions.md)): _[IQueryOptions](iqueryoptions.md)_
+▸ **getDefaultsQueryOptions**(`options`: [IQueryOptions](iqueryoptions)): _[IQueryOptions](iqueryoptions)_
 
 _Defined in [src/helpers/utils.ts:67](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L67)_
 
@@ -451,17 +447,17 @@ Get defaults of QueryOptions filter if no valid ones were obtained from the clie
 
 **Parameters:**
 
-| Name      | Type                              |
-| --------- | --------------------------------- |
-| `options` | [IQueryOptions](iqueryoptions.md) |
+| Name      | Type                           |
+| --------- | ------------------------------ |
+| `options` | [IQueryOptions](iqueryoptions) |
 
-**Returns:** _[IQueryOptions](iqueryoptions.md)_
+**Returns:** _[IQueryOptions](iqueryoptions)_
 
 ---
 
 ### getFilter
 
-▸ **getFilter**(`options`: [IQueryOptions](iqueryoptions.md), `countAll`: boolean): _FindManyOptions_
+▸ **getFilter**(`options`: [IQueryOptions](iqueryoptions), `countAll`: boolean): _FindManyOptions_
 
 _Defined in [src/helpers/utils.ts:120](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L120)_
 
@@ -471,10 +467,10 @@ Get repositories find filter from QueryOptions interface
 
 **Parameters:**
 
-| Name       | Type                              | Default |
-| ---------- | --------------------------------- | ------- |
-| `options`  | [IQueryOptions](iqueryoptions.md) | -       |
-| `countAll` | boolean                           | false   |
+| Name       | Type                           | Default |
+| ---------- | ------------------------------ | ------- |
+| `options`  | [IQueryOptions](iqueryoptions) | -       |
+| `countAll` | boolean                        | false   |
 
 **Returns:** _FindManyOptions_
 
@@ -482,17 +478,17 @@ Get repositories find filter from QueryOptions interface
 
 ### `Const` getLogger
 
-▸ **getLogger**(): _[ServerLogger](serverlogger.md)‹›_
+▸ **getLogger**(): _[ServerLogger](serverlogger)‹›_
 
 _Defined in [src/helpers/logger.ts:250](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L250)_
 
-**Returns:** _[ServerLogger](serverlogger.md)‹›_
+**Returns:** _[ServerLogger](serverlogger)‹›_
 
 ---
 
 ### getPageOptions
 
-▸ **getPageOptions**(`queryOptions`: [IQueryOptions](iqueryoptions.md)): _FindManyOptions_
+▸ **getPageOptions**(`queryOptions`: [IQueryOptions](iqueryoptions)): _FindManyOptions_
 
 _Defined in [src/helpers/utils.ts:103](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L103)_
 
@@ -501,9 +497,9 @@ col
 
 **Parameters:**
 
-| Name           | Type                              |
-| -------------- | --------------------------------- |
-| `queryOptions` | [IQueryOptions](iqueryoptions.md) |
+| Name           | Type                           |
+| -------------- | ------------------------------ |
+| `queryOptions` | [IQueryOptions](iqueryoptions) |
 
 **Returns:** _FindManyOptions_
 
@@ -511,15 +507,15 @@ col
 
 ### getSortOptions
 
-▸ **getSortOptions**(`queryOptions`: [IQueryOptions](iqueryoptions.md)): _object_
+▸ **getSortOptions**(`queryOptions`: [IQueryOptions](iqueryoptions)): _object_
 
 _Defined in [src/helpers/utils.ts:76](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L76)_
 
 **Parameters:**
 
-| Name           | Type                              |
-| -------------- | --------------------------------- |
-| `queryOptions` | [IQueryOptions](iqueryoptions.md) |
+| Name           | Type                           |
+| -------------- | ------------------------------ |
+| `queryOptions` | [IQueryOptions](iqueryoptions) |
 
 **Returns:** _object_
 
@@ -577,7 +573,7 @@ _Defined in [src/helpers/utils.ts:209](https://github.com/juanitopons/fullstack-
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity)_
 
 **Parameters:**
 
@@ -598,7 +594,7 @@ _Defined in [src/helpers/utils.ts:202](https://github.com/juanitopons/fullstack-
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity)_
 
 **Parameters:**
 
@@ -613,7 +609,7 @@ _Defined in [src/helpers/utils.ts:202](https://github.com/juanitopons/fullstack-
 
 ### mappingTypeExists
 
-▸ **mappingTypeExists**(`mappingType`: string, `entityRef`: [ICoreEntity](icoreentity.md)): _boolean_
+▸ **mappingTypeExists**(`mappingType`: string, `entityRef`: [ICoreEntity](icoreentity)): _boolean_
 
 _Defined in [src/helpers/utils.ts:158](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/utils.ts#L158)_
 
@@ -623,10 +619,10 @@ Check if mapping exists for given Entity
 
 **Parameters:**
 
-| Name          | Type                          |
-| ------------- | ----------------------------- |
-| `mappingType` | string                        |
-| `entityRef`   | [ICoreEntity](icoreentity.md) |
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `mappingType` | string                     |
+| `entityRef`   | [ICoreEntity](icoreentity) |
 
 **Returns:** _boolean_
 
@@ -660,7 +656,7 @@ Map entity queries by entity map type
 
 **Type parameters:**
 
-▪ **T**: _[CoreEntity](coreentity.md)_
+▪ **T**: _[CoreEntity](coreentity)_
 
 ▪ **K**: _keyof T_
 
@@ -1052,7 +1048,7 @@ _Defined in [src/app/controller.interface.ts:19](https://github.com/juanitopons/
 
 ### sortDirections
 
-• **sortDirections**: _[QuerySortOrder](querysortorder.md)[]_ = [QuerySortOrder.DESC]
+• **sortDirections**: _[QuerySortOrder](querysortorder)[]_ = [QuerySortOrder.DESC]
 
 _Defined in [src/app/controller.interface.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controller.interface.ts#L20)_
 
