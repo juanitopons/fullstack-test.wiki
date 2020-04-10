@@ -1,142 +1,142 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [DatabaseLogger](databaselogger.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [DatabaseLogger](databaselogger)
 
 # Class: DatabaseLogger
 
 ## Hierarchy
 
-* **DatabaseLogger**
+- **DatabaseLogger**
 
 ## Implements
 
-* Logger
+- Logger
 
 ## Index
 
 ### Properties
 
-* [logger](databaselogger.md#private-logger)
+- [logger](databaselogger#private-logger)
 
 ### Methods
 
-* [log](databaselogger.md#log)
-* [logMigration](databaselogger.md#logmigration)
-* [logQuery](databaselogger.md#logquery)
-* [logQueryError](databaselogger.md#logqueryerror)
-* [logQuerySlow](databaselogger.md#logqueryslow)
-* [logSchemaBuild](databaselogger.md#logschemabuild)
+- [log](databaselogger#log)
+- [logMigration](databaselogger#logmigration)
+- [logQuery](databaselogger#logquery)
+- [logQueryError](databaselogger#logqueryerror)
+- [logQuerySlow](databaselogger#logqueryslow)
+- [logSchemaBuild](databaselogger#logschemabuild)
 
 ## Properties
 
 ### `Private` logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)* = getLogger()
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_ = getLogger()
 
-*Defined in [src/database/database.logger.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L10)*
+_Defined in [src/database/database.logger.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L10)_
 
 ## Methods
 
-###  log
+### log
 
-▸ **log**(`level`: "warn" | "info" | "log", `message`: any, `queryRunner?`: QueryRunner): *void*
+▸ **log**(`level`: "warn" | "info" | "log", `message`: any, `queryRunner?`: QueryRunner): _void_
 
-*Defined in [src/database/database.logger.ts:64](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L64)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`level` | "warn" &#124; "info" &#124; "log" |
-`message` | any |
-`queryRunner?` | QueryRunner |
-
-**Returns:** *void*
-
-___
-
-###  logMigration
-
-▸ **logMigration**(`message`: string, `queryRunner?`: QueryRunner): *void*
-
-*Defined in [src/database/database.logger.ts:61](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L61)*
+_Defined in [src/database/database.logger.ts:64](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L64)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | string |
-`queryRunner?` | QueryRunner |
+| Name           | Type                              |
+| -------------- | --------------------------------- |
+| `level`        | "warn" &#124; "info" &#124; "log" |
+| `message`      | any                               |
+| `queryRunner?` | QueryRunner                       |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  logQuery
+### logMigration
 
-▸ **logQuery**(`query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): *void*
+▸ **logMigration**(`message`: string, `queryRunner?`: QueryRunner): _void_
 
-*Defined in [src/database/database.logger.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L12)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`query` | string |
-`parameters?` | any[] |
-`queryRunner?` | QueryRunner |
-
-**Returns:** *void*
-
-___
-
-###  logQueryError
-
-▸ **logQueryError**(`error`: string, `query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): *void*
-
-*Defined in [src/database/database.logger.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L30)*
+_Defined in [src/database/database.logger.ts:61](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L61)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`error` | string |
-`query` | string |
-`parameters?` | any[] |
-`queryRunner?` | QueryRunner |
+| Name           | Type        |
+| -------------- | ----------- |
+| `message`      | string      |
+| `queryRunner?` | QueryRunner |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  logQuerySlow
+### logQuery
 
-▸ **logQuerySlow**(`time`: number, `query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): *void*
+▸ **logQuery**(`query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): _void_
 
-*Defined in [src/database/database.logger.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L44)*
+_Defined in [src/database/database.logger.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L12)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`time` | number |
-`query` | string |
-`parameters?` | any[] |
-`queryRunner?` | QueryRunner |
+| Name           | Type        |
+| -------------- | ----------- |
+| `query`        | string      |
+| `parameters?`  | any[]       |
+| `queryRunner?` | QueryRunner |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  logSchemaBuild
+### logQueryError
 
-▸ **logSchemaBuild**(`message`: string, `queryRunner?`: QueryRunner): *void*
+▸ **logQueryError**(`error`: string, `query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): _void_
 
-*Defined in [src/database/database.logger.ts:58](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L58)*
+_Defined in [src/database/database.logger.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L30)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | string |
-`queryRunner?` | QueryRunner |
+| Name           | Type        |
+| -------------- | ----------- |
+| `error`        | string      |
+| `query`        | string      |
+| `parameters?`  | any[]       |
+| `queryRunner?` | QueryRunner |
 
-**Returns:** *void*
+**Returns:** _void_
+
+---
+
+### logQuerySlow
+
+▸ **logQuerySlow**(`time`: number, `query`: string, `parameters?`: any[], `queryRunner?`: QueryRunner): _void_
+
+_Defined in [src/database/database.logger.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L44)_
+
+**Parameters:**
+
+| Name           | Type        |
+| -------------- | ----------- |
+| `time`         | number      |
+| `query`        | string      |
+| `parameters?`  | any[]       |
+| `queryRunner?` | QueryRunner |
+
+**Returns:** _void_
+
+---
+
+### logSchemaBuild
+
+▸ **logSchemaBuild**(`message`: string, `queryRunner?`: QueryRunner): _void_
+
+_Defined in [src/database/database.logger.ts:58](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.logger.ts#L58)_
+
+**Parameters:**
+
+| Name           | Type        |
+| -------------- | ----------- |
+| `message`      | string      |
+| `queryRunner?` | QueryRunner |
+
+**Returns:** _void_

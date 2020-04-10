@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [Employee](employee.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [Employee](employee)
 
 # Class: Employee
 
 ## Hierarchy
 
-* [CoreEntity](coreentity.md)
+- [CoreEntity](coreentity)
 
   ↳ **Employee**
 
@@ -12,155 +12,155 @@
 
 ### Constructors
 
-* [constructor](employee.md#constructor)
+- [constructor](employee#constructor)
 
 ### Properties
 
-* [age](employee.md#optional-age)
-* [created](employee.md#optional-created)
-* [department](employee.md#department)
-* [departmentId](employee.md#departmentid)
-* [id](employee.md#id)
-* [lastname](employee.md#lastname)
-* [name](employee.md#name)
-* [QUERY_MAPPINGS_TYPES](employee.md#static-query_mappings_types)
+- [age](employee#optional-age)
+- [created](employee#optional-created)
+- [department](employee#department)
+- [departmentId](employee#departmentid)
+- [id](employee#id)
+- [lastname](employee#lastname)
+- [name](employee#name)
+- [QUERY_MAPPINGS_TYPES](employee#static-query_mappings_types)
 
 ### Methods
 
-* [validate](employee.md#validate)
-* [getRepository](employee.md#static-getrepository)
-* [hasQueryMappingTypes](employee.md#static-hasquerymappingtypes)
+- [validate](employee#validate)
+- [getRepository](employee#static-getrepository)
+- [hasQueryMappingTypes](employee#static-hasquerymappingtypes)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new Employee**(`id?`: any, `name?`: any, `lastname?`: any, `age?`: any, `created?`: any, `department?`: [Department](department.md)): *[Employee](employee.md)*
+\+ **new Employee**(`id?`: any, `name?`: any, `lastname?`: any, `age?`: any, `created?`: any, `department?`: [Department](department)): _[Employee](employee)_
 
-*Defined in [src/database/entities/employee.entity.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L55)*
+_Defined in [src/database/entities/employee.entity.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L55)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id?` | any |
-`name?` | any |
-`lastname?` | any |
-`age?` | any |
-`created?` | any |
-`department?` | [Department](department.md) |
+| Name          | Type                     |
+| ------------- | ------------------------ |
+| `id?`         | any                      |
+| `name?`       | any                      |
+| `lastname?`   | any                      |
+| `age?`        | any                      |
+| `created?`    | any                      |
+| `department?` | [Department](department) |
 
-**Returns:** *[Employee](employee.md)*
+**Returns:** _[Employee](employee)_
 
 ## Properties
 
 ### `Optional` age
 
-• **age**? : *number*
+• **age**? : _number_
 
-*Defined in [src/database/entities/employee.entity.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L38)*
+_Defined in [src/database/entities/employee.entity.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L38)_
 
-___
+---
 
 ### `Optional` created
 
-• **created**? : *Date*
+• **created**? : _Date_
 
-*Defined in [src/database/entities/employee.entity.ts:49](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L49)*
+_Defined in [src/database/entities/employee.entity.ts:49](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L49)_
 
-___
+---
 
-###  department
+### department
 
-• **department**: *[Department](department.md)*
+• **department**: _[Department](department)_
 
-*Defined in [src/database/entities/employee.entity.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L44)*
+_Defined in [src/database/entities/employee.entity.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L44)_
 
-___
+---
 
-###  departmentId
+### departmentId
 
-• **departmentId**: *number*
+• **departmentId**: _number_
 
-*Defined in [src/database/entities/employee.entity.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L47)*
+_Defined in [src/database/entities/employee.entity.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L47)_
 
-___
+---
 
-###  id
+### id
 
-• **id**: *number*
+• **id**: _number_
 
-*Defined in [src/database/entities/employee.entity.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L28)*
+_Defined in [src/database/entities/employee.entity.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L28)_
 
-___
+---
 
-###  lastname
+### lastname
 
-• **lastname**: *string*
+• **lastname**: _string_
 
-*Defined in [src/database/entities/employee.entity.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L34)*
+_Defined in [src/database/entities/employee.entity.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L34)_
 
-___
+---
 
-###  name
+### name
 
-• **name**: *string*
+• **name**: _string_
 
-*Defined in [src/database/entities/employee.entity.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L31)*
+_Defined in [src/database/entities/employee.entity.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L31)_
 
-___
+---
 
 ### `Static` QUERY_MAPPINGS_TYPES
 
-▪ **QUERY_MAPPINGS_TYPES**: *string[]* = ['id', 'departmentId', 'age']
+▪ **QUERY_MAPPINGS_TYPES**: _string[]_ = ['id', 'departmentId', 'age']
 
-*Overrides [CoreEntity](coreentity.md).[QUERY_MAPPINGS_TYPES](coreentity.md#static-query_mappings_types)*
+_Overrides [CoreEntity](coreentity).[QUERY_MAPPINGS_TYPES](coreentity#static-query_mappings_types)_
 
-*Defined in [src/database/entities/employee.entity.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L25)*
+_Defined in [src/database/entities/employee.entity.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L25)_
 
 ## Methods
 
-###  validate
+### validate
 
-▸ **validate**(): *Promise‹void›*
+▸ **validate**(): _Promise‹void›_
 
-*Defined in [src/database/entities/employee.entity.ts:53](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L53)*
+_Defined in [src/database/entities/employee.entity.ts:53](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/employee.entity.ts#L53)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
 ### `Static` getRepository
 
-▸ **getRepository**(`entityClass`: [ICoreEntity](../interfaces/icoreentity.md)): *Repository‹[CoreEntity](coreentity.md)‹››*
+▸ **getRepository**(`entityClass`: [ICoreEntity](../interfaces/icoreentity)): _Repository‹[CoreEntity](coreentity)‹››_
 
-*Inherited from [CoreEntity](coreentity.md).[getRepository](coreentity.md#static-getrepository)*
+_Inherited from [CoreEntity](coreentity).[getRepository](coreentity#static-getrepository)_
 
-*Defined in [src/database/entities/core.entity.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L24)*
+_Defined in [src/database/entities/core.entity.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L24)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entityClass` | [ICoreEntity](../interfaces/icoreentity.md) |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `entityClass` | [ICoreEntity](../interfaces/icoreentity) |
 
-**Returns:** *Repository‹[CoreEntity](coreentity.md)‹››*
+**Returns:** _Repository‹[CoreEntity](coreentity)‹››_
 
-___
+---
 
 ### `Static` hasQueryMappingTypes
 
-▸ **hasQueryMappingTypes**(`mappingType`: string, `entityClass`: [ICoreEntity](../interfaces/icoreentity.md)): *boolean*
+▸ **hasQueryMappingTypes**(`mappingType`: string, `entityClass`: [ICoreEntity](../interfaces/icoreentity)): _boolean_
 
-*Inherited from [CoreEntity](coreentity.md).[hasQueryMappingTypes](coreentity.md#static-hasquerymappingtypes)*
+_Inherited from [CoreEntity](coreentity).[hasQueryMappingTypes](coreentity#static-hasquerymappingtypes)_
 
-*Defined in [src/database/entities/core.entity.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L17)*
+_Defined in [src/database/entities/core.entity.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L17)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`mappingType` | string |
-`entityClass` | [ICoreEntity](../interfaces/icoreentity.md) |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `mappingType` | string                                   |
+| `entityClass` | [ICoreEntity](../interfaces/icoreentity) |
 
-**Returns:** *boolean*
+**Returns:** _boolean_

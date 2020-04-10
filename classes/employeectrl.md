@@ -1,158 +1,158 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [EmployeeCtrl](employeectrl.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [EmployeeCtrl](employeectrl)
 
 # Class: EmployeeCtrl
 
 ## Hierarchy
 
-* **EmployeeCtrl**
+- **EmployeeCtrl**
 
 ## Index
 
 ### Constructors
 
-* [constructor](employeectrl.md#constructor)
+- [constructor](employeectrl#constructor)
 
 ### Properties
 
-* [departmentService](employeectrl.md#private-departmentservice)
-* [employeeService](employeectrl.md#private-employeeservice)
+- [departmentService](employeectrl#private-departmentservice)
+- [employeeService](employeectrl#private-employeeservice)
 
 ### Methods
 
-* [checkRelations](employeectrl.md#private-checkrelations)
-* [getAll](employeectrl.md#getall)
-* [getOne](employeectrl.md#getone)
-* [post](employeectrl.md#post)
-* [put](employeectrl.md#put)
-* [remove](employeectrl.md#remove)
+- [checkRelations](employeectrl#private-checkrelations)
+- [getAll](employeectrl#getall)
+- [getOne](employeectrl#getone)
+- [post](employeectrl#post)
+- [put](employeectrl#put)
+- [remove](employeectrl#remove)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new EmployeeCtrl**(`employeeService`: [EmployeeService](employeeservice.md), `departmentService`: [DepartmentService](departmentservice.md)): *[EmployeeCtrl](employeectrl.md)*
+\+ **new EmployeeCtrl**(`employeeService`: [EmployeeService](employeeservice), `departmentService`: [DepartmentService](departmentservice)): _[EmployeeCtrl](employeectrl)_
 
-*Defined in [src/app/controllers/employee.controller.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L31)*
+_Defined in [src/app/controllers/employee.controller.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L31)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`employeeService` | [EmployeeService](employeeservice.md) |
-`departmentService` | [DepartmentService](departmentservice.md) |
+| Name                | Type                                   |
+| ------------------- | -------------------------------------- |
+| `employeeService`   | [EmployeeService](employeeservice)     |
+| `departmentService` | [DepartmentService](departmentservice) |
 
-**Returns:** *[EmployeeCtrl](employeectrl.md)*
+**Returns:** _[EmployeeCtrl](employeectrl)_
 
 ## Properties
 
 ### `Private` departmentService
 
-• **departmentService**: *[DepartmentService](departmentservice.md)*
+• **departmentService**: _[DepartmentService](departmentservice)_
 
-*Defined in [src/app/controllers/employee.controller.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L34)*
+_Defined in [src/app/controllers/employee.controller.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L34)_
 
-___
+---
 
 ### `Private` employeeService
 
-• **employeeService**: *[EmployeeService](employeeservice.md)*
+• **employeeService**: _[EmployeeService](employeeservice)_
 
-*Defined in [src/app/controllers/employee.controller.ts:33](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L33)*
+_Defined in [src/app/controllers/employee.controller.ts:33](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L33)_
 
 ## Methods
 
 ### `Private` checkRelations
 
-▸ **checkRelations**(`employee`: [Employee](employee.md), `options`: [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions.md)): *Promise‹void›*
+▸ **checkRelations**(`employee`: [Employee](employee), `options`: [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions)): _Promise‹void›_
 
-*Defined in [src/app/controllers/employee.controller.ts:101](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L101)*
-
-**Parameters:**
-
-Name | Type | Default |
------- | ------ | ------ |
-`employee` | [Employee](employee.md) | - |
-`options` | [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions.md) | ENTITY_CHECK_REL_OPS |
-
-**Returns:** *Promise‹void›*
-
-___
-
-###  getAll
-
-▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions.md)): *Promise‹[EntityResponse](entityresponse.md)›*
-
-*Defined in [src/app/controllers/employee.controller.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L39)*
+_Defined in [src/app/controllers/employee.controller.ts:101](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L101)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options` | [IQueryOptions](../interfaces/iqueryoptions.md) |
+| Name       | Type                                                                   | Default              |
+| ---------- | ---------------------------------------------------------------------- | -------------------- |
+| `employee` | [Employee](employee)                                                   | -                    |
+| `options`  | [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions) | ENTITY_CHECK_REL_OPS |
 
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  getOne
+### getAll
 
-▸ **getOne**(`id`: number): *Promise‹[EntityResponse](entityresponse.md)›*
+▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions)): _Promise‹[EntityResponse](entityresponse)›_
 
-*Defined in [src/app/controllers/employee.controller.ts:60](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L60)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`id` | number |
-
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)›*
-
-___
-
-###  post
-
-▸ **post**(`employee`: [Employee](employee.md)): *Promise‹[EntityResponse](entityresponse.md)‹››*
-
-*Defined in [src/app/controllers/employee.controller.ts:67](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L67)*
+_Defined in [src/app/controllers/employee.controller.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L39)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`employee` | [Employee](employee.md) |
+| Name      | Type                                         |
+| --------- | -------------------------------------------- |
+| `options` | [IQueryOptions](../interfaces/iqueryoptions) |
 
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)‹››*
+**Returns:** _Promise‹[EntityResponse](entityresponse)›_
 
-___
+---
 
-###  put
+### getOne
 
-▸ **put**(`id`: number, `employee`: [Employee](employee.md)): *Promise‹[EntityResponse](entityresponse.md)‹››*
+▸ **getOne**(`id`: number): _Promise‹[EntityResponse](entityresponse)›_
 
-*Defined in [src/app/controllers/employee.controller.ts:79](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L79)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`id` | number |
-`employee` | [Employee](employee.md) |
-
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)‹››*
-
-___
-
-###  remove
-
-▸ **remove**(`id`: number): *Promise‹[BooleanResponse](booleanresponse.md)‹››*
-
-*Defined in [src/app/controllers/employee.controller.ts:91](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L91)*
+_Defined in [src/app/controllers/employee.controller.ts:60](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L60)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id` | number |
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
 
-**Returns:** *Promise‹[BooleanResponse](booleanresponse.md)‹››*
+**Returns:** _Promise‹[EntityResponse](entityresponse)›_
+
+---
+
+### post
+
+▸ **post**(`employee`: [Employee](employee)): _Promise‹[EntityResponse](entityresponse)‹››_
+
+_Defined in [src/app/controllers/employee.controller.ts:67](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L67)_
+
+**Parameters:**
+
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `employee` | [Employee](employee) |
+
+**Returns:** _Promise‹[EntityResponse](entityresponse)‹››_
+
+---
+
+### put
+
+▸ **put**(`id`: number, `employee`: [Employee](employee)): _Promise‹[EntityResponse](entityresponse)‹››_
+
+_Defined in [src/app/controllers/employee.controller.ts:79](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L79)_
+
+**Parameters:**
+
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `id`       | number               |
+| `employee` | [Employee](employee) |
+
+**Returns:** _Promise‹[EntityResponse](entityresponse)‹››_
+
+---
+
+### remove
+
+▸ **remove**(`id`: number): _Promise‹[BooleanResponse](booleanresponse)‹››_
+
+_Defined in [src/app/controllers/employee.controller.ts:91](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/employee.controller.ts#L91)_
+
+**Parameters:**
+
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
+
+**Returns:** _Promise‹[BooleanResponse](booleanresponse)‹››_

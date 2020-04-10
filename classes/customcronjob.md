@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [CustomCronJob](customcronjob.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [CustomCronJob](customcronjob)
 
 # Class: CustomCronJob
 
 ## Hierarchy
 
-* CronJob
+- CronJob
 
   ↳ **CustomCronJob**
 
@@ -12,273 +12,273 @@
 
 ### Constructors
 
-* [constructor](customcronjob.md#constructor)
+- [constructor](customcronjob#constructor)
 
 ### Properties
 
-* [cronTime](customcronjob.md#crontime)
-* [fireOnTick](customcronjob.md#fireontick)
-* [logger](customcronjob.md#private-logger)
-* [options](customcronjob.md#options)
-* [running](customcronjob.md#running)
-* [started](customcronjob.md#started)
+- [cronTime](customcronjob#crontime)
+- [fireOnTick](customcronjob#fireontick)
+- [logger](customcronjob#private-logger)
+- [options](customcronjob#options)
+- [running](customcronjob#running)
+- [started](customcronjob#started)
 
 ### Methods
 
-* [addCallback](customcronjob.md#addcallback)
-* [lastDate](customcronjob.md#lastdate)
-* [log](customcronjob.md#private-log)
-* [logOnCreate](customcronjob.md#private-logoncreate)
-* [logOnDestroy](customcronjob.md#private-logondestroy)
-* [logOnTick](customcronjob.md#private-logontick)
-* [nextDate](customcronjob.md#nextdate)
-* [nextDates](customcronjob.md#nextdates)
-* [setTime](customcronjob.md#settime)
-* [start](customcronjob.md#start)
-* [stop](customcronjob.md#stop)
+- [addCallback](customcronjob#addcallback)
+- [lastDate](customcronjob#lastdate)
+- [log](customcronjob#private-log)
+- [logOnCreate](customcronjob#private-logoncreate)
+- [logOnDestroy](customcronjob#private-logondestroy)
+- [logOnTick](customcronjob#private-logontick)
+- [nextDate](customcronjob#nextdate)
+- [nextDates](customcronjob#nextdates)
+- [setTime](customcronjob#settime)
+- [start](customcronjob#start)
+- [stop](customcronjob#stop)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new CustomCronJob**(`options`: [ICustomCronJobParams](../interfaces/icustomcronjobparams.md)): *[CustomCronJob](customcronjob.md)*
+\+ **new CustomCronJob**(`options`: [ICustomCronJobParams](../interfaces/icustomcronjobparams)): _[CustomCronJob](customcronjob)_
 
-*Overrides void*
+_Overrides void_
 
-*Defined in [src/cron.jobs.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L23)*
+_Defined in [src/cron.jobs.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L23)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options` | [ICustomCronJobParams](../interfaces/icustomcronjobparams.md) |
+| Name      | Type                                                       |
+| --------- | ---------------------------------------------------------- |
+| `options` | [ICustomCronJobParams](../interfaces/icustomcronjobparams) |
 
-**Returns:** *[CustomCronJob](customcronjob.md)*
+**Returns:** _[CustomCronJob](customcronjob)_
 
 ## Properties
 
-###  cronTime
+### cronTime
 
-• **cronTime**: *CronTime*
+• **cronTime**: _CronTime_
 
-*Defined in [src/cron.jobs.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L23)*
+_Defined in [src/cron.jobs.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L23)_
 
-___
+---
 
-###  fireOnTick
+### fireOnTick
 
-• **fireOnTick**: *Function* = this.logOnTick(super.fireOnTick)
+• **fireOnTick**: _Function_ = this.logOnTick(super.fireOnTick)
 
-*Overrides void*
+_Overrides void_
 
-*Defined in [src/cron.jobs.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L56)*
+_Defined in [src/cron.jobs.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L56)_
 
-___
+---
 
 ### `Private` logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)* = getLogger()
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_ = getLogger()
 
-*Defined in [src/cron.jobs.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L20)*
+_Defined in [src/cron.jobs.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L20)_
 
-___
+---
 
-###  options
+### options
 
-• **options**: *[ICustomCronJobParams](../interfaces/icustomcronjobparams.md)*
+• **options**: _[ICustomCronJobParams](../interfaces/icustomcronjobparams)_
 
-*Defined in [src/cron.jobs.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L22)*
+_Defined in [src/cron.jobs.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L22)_
 
-___
+---
 
-###  running
+### running
 
-• **running**: *boolean | undefined*
+• **running**: _boolean | undefined_
 
-*Inherited from [CustomCronJob](customcronjob.md).[running](customcronjob.md#running)*
+_Inherited from [CustomCronJob](customcronjob).[running](customcronjob#running)_
 
 Defined in node_modules/@types/cron/index.d.ts:83
 
-Return ```true``` if job is running.
+Return `true` if job is running.
 
-___
+---
 
-###  started
+### started
 
-• **started**: *boolean* = false
+• **started**: _boolean_ = false
 
-*Defined in [src/cron.jobs.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L21)*
+_Defined in [src/cron.jobs.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L21)_
 
 ## Methods
 
-###  addCallback
+### addCallback
 
-▸ **addCallback**(`callback`: Function): *void*
+▸ **addCallback**(`callback`: Function): _void_
 
-*Inherited from [CustomCronJob](customcronjob.md).[addCallback](customcronjob.md#addcallback)*
+_Inherited from [CustomCronJob](customcronjob).[addCallback](customcronjob#addcallback)_
 
 Defined in node_modules/@types/cron/index.d.ts:140
 
-Add another ```onTick``` function.
+Add another `onTick` function.
 
 **Parameters:**
 
-Name | Type | Description |
------- | ------ | ------ |
-`callback` | Function | Target function.  |
+| Name       | Type     | Description      |
+| ---------- | -------- | ---------------- |
+| `callback` | Function | Target function. |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  lastDate
+### lastDate
 
-▸ **lastDate**(): *Date*
+▸ **lastDate**(): _Date_
 
-*Inherited from [CustomCronJob](customcronjob.md).[lastDate](customcronjob.md#lastdate)*
+_Inherited from [CustomCronJob](customcronjob).[lastDate](customcronjob#lastdate)_
 
 Defined in node_modules/@types/cron/index.d.ts:124
 
 Tells you the last execution date.
 
-**Returns:** *Date*
+**Returns:** _Date_
 
-___
+---
 
 ### `Private` log
 
-▸ **log**(`message`: any): *void*
+▸ **log**(`message`: any): _void_
 
-*Defined in [src/cron.jobs.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L35)*
+_Defined in [src/cron.jobs.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L35)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
+| Name      | Type |
+| --------- | ---- |
+| `message` | any  |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` logOnCreate
 
-▸ **logOnCreate**(): *void*
+▸ **logOnCreate**(): _void_
 
-*Defined in [src/cron.jobs.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L47)*
+_Defined in [src/cron.jobs.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L47)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` logOnDestroy
 
-▸ **logOnDestroy**(): *void*
+▸ **logOnDestroy**(): _void_
 
-*Defined in [src/cron.jobs.ts:52](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L52)*
+_Defined in [src/cron.jobs.ts:52](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L52)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` logOnTick
 
-▸ **logOnTick**(`onTick`: Function): *Function*
+▸ **logOnTick**(`onTick`: Function): _Function_
 
-*Defined in [src/cron.jobs.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L39)*
+_Defined in [src/cron.jobs.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L39)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`onTick` | Function |
+| Name     | Type     |
+| -------- | -------- |
+| `onTick` | Function |
 
-**Returns:** *Function*
+**Returns:** _Function_
 
-___
+---
 
-###  nextDate
+### nextDate
 
-▸ **nextDate**(): *Moment*
+▸ **nextDate**(): _Moment_
 
-*Inherited from [CustomCronJob](customcronjob.md).[nextDate](customcronjob.md#nextdate)*
+_Inherited from [CustomCronJob](customcronjob).[nextDate](customcronjob#nextdate)_
 
 Defined in node_modules/@types/cron/index.d.ts:128
 
-Tells you when a ```CronTime``` will be run.
+Tells you when a `CronTime` will be run.
 
-**Returns:** *Moment*
+**Returns:** _Moment_
 
-___
+---
 
-###  nextDates
+### nextDates
 
-▸ **nextDates**(): *Moment*
+▸ **nextDates**(): _Moment_
 
-*Inherited from [CustomCronJob](customcronjob.md).[nextDates](customcronjob.md#nextdates)*
+_Inherited from [CustomCronJob](customcronjob).[nextDates](customcronjob#nextdates)_
 
 Defined in node_modules/@types/cron/index.d.ts:129
 
-**Returns:** *Moment*
+**Returns:** _Moment_
 
-▸ **nextDates**(`i?`: number): *Moment | Moment[]*
+▸ **nextDates**(`i?`: number): _Moment | Moment[]_
 
-*Inherited from [CustomCronJob](customcronjob.md).[nextDates](customcronjob.md#nextdates)*
+_Inherited from [CustomCronJob](customcronjob).[nextDates](customcronjob#nextdates)_
 
 Defined in node_modules/@types/cron/index.d.ts:135
 
-Tells you when a ```CronTime``` will be run.
+Tells you when a `CronTime` will be run.
 
 **Parameters:**
 
-Name | Type | Description |
------- | ------ | ------ |
-`i?` | number | Indicate which turn of run after now. If not given return next run time. |
+| Name | Type   | Description                                                              |
+| ---- | ------ | ------------------------------------------------------------------------ |
+| `i?` | number | Indicate which turn of run after now. If not given return next run time. |
 
-**Returns:** *Moment | Moment[]*
+**Returns:** _Moment | Moment[]_
 
 A `Moment` when the cronTime passed in the constructor is a `Date` or a `Moment` and an array of `Moment` when the cronTime is a string
 
-___
+---
 
-###  setTime
+### setTime
 
-▸ **setTime**(`time`: CronTime): *void*
+▸ **setTime**(`time`: CronTime): _void_
 
-*Inherited from [CustomCronJob](customcronjob.md).[setTime](customcronjob.md#settime)*
+_Inherited from [CustomCronJob](customcronjob).[setTime](customcronjob#settime)_
 
 Defined in node_modules/@types/cron/index.d.ts:120
 
-Change the time for the ```CronJob```.
+Change the time for the `CronJob`.
 
 **Parameters:**
 
-Name | Type | Description |
------- | ------ | ------ |
-`time` | CronTime | Target time.  |
+| Name   | Type     | Description  |
+| ------ | -------- | ------------ |
+| `time` | CronTime | Target time. |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  start
+### start
 
-▸ **start**(): *void*
+▸ **start**(): _void_
 
-*Overrides void*
+_Overrides void_
 
-*Defined in [src/cron.jobs.ts:58](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L58)*
+_Defined in [src/cron.jobs.ts:58](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L58)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  stop
+### stop
 
-▸ **stop**(): *void*
+▸ **stop**(): _void_
 
-*Overrides void*
+_Overrides void_
 
-*Defined in [src/cron.jobs.ts:64](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L64)*
+_Defined in [src/cron.jobs.ts:64](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.jobs.ts#L64)_
 
-**Returns:** *void*
+**Returns:** _void_

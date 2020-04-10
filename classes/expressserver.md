@@ -1,173 +1,173 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ExpressServer](expressserver.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ExpressServer](expressserver)
 
 # Class: ExpressServer
 
 ## Hierarchy
 
-* **ExpressServer**
+- **ExpressServer**
 
 ## Index
 
 ### Properties
 
-* [app](expressserver.md#private-app)
-* [cronScheduler](expressserver.md#private-cronscheduler)
-* [database](expressserver.md#private-database)
-* [logger](expressserver.md#logger)
-* [port](expressserver.md#port)
+- [app](expressserver#private-app)
+- [cronScheduler](expressserver#private-cronscheduler)
+- [database](expressserver#private-database)
+- [logger](expressserver#logger)
+- [port](expressserver#port)
 
 ### Methods
 
-* [config](expressserver.md#private-config)
-* [connectDB](expressserver.md#private-connectdb)
-* [cron](expressserver.md#private-cron)
-* [getApp](expressserver.md#getapp)
-* [getDatabase](expressserver.md#getdatabase)
-* [loadAppender](expressserver.md#private-loadappender)
-* [loadLogAppenders](expressserver.md#private-loadlogappenders)
-* [router](expressserver.md#private-router)
-* [start](expressserver.md#start)
+- [config](expressserver#private-config)
+- [connectDB](expressserver#private-connectdb)
+- [cron](expressserver#private-cron)
+- [getApp](expressserver#getapp)
+- [getDatabase](expressserver#getdatabase)
+- [loadAppender](expressserver#private-loadappender)
+- [loadLogAppenders](expressserver#private-loadlogappenders)
+- [router](expressserver#private-router)
+- [start](expressserver#start)
 
 ## Properties
 
 ### `Private` app
 
-• **app**: *express.Express* = express()
+• **app**: _express.Express_ = express()
 
-*Defined in [src/express.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L36)*
+_Defined in [src/express.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L36)_
 
-___
+---
 
 ### `Private` cronScheduler
 
-• **cronScheduler**: *[CronScheduler](cronscheduler.md)*
+• **cronScheduler**: _[CronScheduler](cronscheduler)_
 
-*Defined in [src/express.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L43)*
+_Defined in [src/express.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L43)_
 
-___
+---
 
 ### `Private` database
 
-• **database**: *[Database](database.md)*
+• **database**: _[Database](database)_
 
-*Defined in [src/express.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L41)*
+_Defined in [src/express.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L41)_
 
-___
+---
 
-###  logger
+### logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)*
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/express.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L39)*
+_Defined in [src/express.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L39)_
 
-___
+---
 
-###  port
+### port
 
-• **port**: *string* = process.env.SERVER_INTERNAL_PORT
+• **port**: _string_ = process.env.SERVER_INTERNAL_PORT
 
-*Defined in [src/express.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L35)*
+_Defined in [src/express.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L35)_
 
 ## Methods
 
 ### `Private` config
 
-▸ **config**(): *void*
+▸ **config**(): _void_
 
-*Defined in [src/express.ts:69](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L69)*
+_Defined in [src/express.ts:69](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L69)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` connectDB
 
-▸ **connectDB**(): *Promise‹Connection›*
+▸ **connectDB**(): _Promise‹Connection›_
 
-*Defined in [src/express.ts:65](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L65)*
+_Defined in [src/express.ts:65](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L65)_
 
-**Returns:** *Promise‹Connection›*
+**Returns:** _Promise‹Connection›_
 
-___
+---
 
 ### `Private` cron
 
-▸ **cron**(): *void*
+▸ **cron**(): _void_
 
-*Defined in [src/express.ts:110](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L110)*
+_Defined in [src/express.ts:110](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L110)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  getApp
+### getApp
 
-▸ **getApp**(): *Express‹›*
+▸ **getApp**(): _Express‹›_
 
-*Defined in [src/express.ts:114](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L114)*
+_Defined in [src/express.ts:114](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L114)_
 
-**Returns:** *Express‹›*
+**Returns:** _Express‹›_
 
-___
+---
 
-###  getDatabase
+### getDatabase
 
-▸ **getDatabase**(): *[Database](database.md)‹›*
+▸ **getDatabase**(): _[Database](database)‹›_
 
-*Defined in [src/express.ts:118](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L118)*
+_Defined in [src/express.ts:118](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L118)_
 
-**Returns:** *[Database](database.md)‹›*
+**Returns:** _[Database](database)‹›_
 
-___
+---
 
 ### `Private` loadAppender
 
-▸ **loadAppender**(`appender`: any): *void*
+▸ **loadAppender**(`appender`: any): _void_
 
-*Defined in [src/express.ts:78](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L78)*
+_Defined in [src/express.ts:78](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L78)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`appender` | any |
+| Name       | Type |
+| ---------- | ---- |
+| `appender` | any  |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` loadLogAppenders
 
-▸ **loadLogAppenders**(`logAppenders`: any): *void*
+▸ **loadLogAppenders**(`logAppenders`: any): _void_
 
-*Defined in [src/express.ts:82](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L82)*
+_Defined in [src/express.ts:82](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L82)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`logAppenders` | any |
+| Name           | Type |
+| -------------- | ---- |
+| `logAppenders` | any  |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` router
 
-▸ **router**(): *void*
+▸ **router**(): _void_
 
-*Defined in [src/express.ts:88](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L88)*
+_Defined in [src/express.ts:88](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L88)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  start
+### start
 
-▸ **start**(): *Promise‹express.Express›*
+▸ **start**(): _Promise‹express.Express›_
 
-*Defined in [src/express.ts:51](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L51)*
+_Defined in [src/express.ts:51](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/express.ts#L51)_
 
 **`memberof`** ExpressServer
 
-**Returns:** *Promise‹express.Express›*
+**Returns:** _Promise‹express.Express›_

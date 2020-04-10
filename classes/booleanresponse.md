@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [BooleanResponse](booleanresponse.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [BooleanResponse](booleanresponse)
 
 # Class: BooleanResponse
 
 ## Hierarchy
 
-* [ApiResponse](apiresponse.md)‹object›
+- [ApiResponse](apiresponse)‹object›
 
   ↳ **BooleanResponse**
 
@@ -12,36 +12,36 @@
 
 ### Constructors
 
-* [constructor](booleanresponse.md#constructor)
+- [constructor](booleanresponse#constructor)
 
 ### Properties
 
-* [data](booleanresponse.md#data)
+- [data](booleanresponse#data)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new BooleanResponse**(`status`: boolean): *[BooleanResponse](booleanresponse.md)*
+\+ **new BooleanResponse**(`status`: boolean): _[BooleanResponse](booleanresponse)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L46)*
+_Defined in [src/app/interfaces/controller.interface.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L46)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`status` | boolean |
+| Name     | Type    |
+| -------- | ------- |
+| `status` | boolean |
 
-**Returns:** *[BooleanResponse](booleanresponse.md)*
+**Returns:** _[BooleanResponse](booleanresponse)_
 
 ## Properties
 
-###  data
+### data
 
-• **data**: *object*
+• **data**: _object_
 
-*Inherited from [ApiResponse](apiresponse.md).[data](apiresponse.md#data)*
+_Inherited from [ApiResponse](apiresponse).[data](apiresponse#data)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)*
+_Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)_
 
 #### Type declaration:

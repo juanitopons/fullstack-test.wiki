@@ -1,106 +1,106 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [CronScheduler](cronscheduler.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [CronScheduler](cronscheduler)
 
 # Class: CronScheduler
 
 ## Hierarchy
 
-* **CronScheduler**
+- **CronScheduler**
 
 ## Index
 
 ### Properties
 
-* [cronJobs](cronscheduler.md#private-cronjobs)
-* [jobsConfig](cronscheduler.md#private-jobsconfig)
-* [logger](cronscheduler.md#private-logger)
-* [scheduled](cronscheduler.md#private-scheduled)
+- [cronJobs](cronscheduler#private-cronjobs)
+- [jobsConfig](cronscheduler#private-jobsconfig)
+- [logger](cronscheduler#private-logger)
+- [scheduled](cronscheduler#private-scheduled)
 
 ### Methods
 
-* [createJobs](cronscheduler.md#private-createjobs)
-* [schedule](cronscheduler.md#schedule)
-* [start](cronscheduler.md#private-start)
-* [stop](cronscheduler.md#private-stop)
-* [unschedule](cronscheduler.md#unschedule)
+- [createJobs](cronscheduler#private-createjobs)
+- [schedule](cronscheduler#schedule)
+- [start](cronscheduler#private-start)
+- [stop](cronscheduler#private-stop)
+- [unschedule](cronscheduler#unschedule)
 
 ## Properties
 
 ### `Private` cronJobs
 
-• **cronJobs**: *[CustomCronJob](customcronjob.md)[]* = []
+• **cronJobs**: _[CustomCronJob](customcronjob)[]_ = []
 
-*Defined in [src/cron.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L14)*
+_Defined in [src/cron.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L14)_
 
-___
+---
 
 ### `Private` jobsConfig
 
-• **jobsConfig**: *[ICustomCronJobParams](../interfaces/icustomcronjobparams.md)[]* = cronJobs
+• **jobsConfig**: _[ICustomCronJobParams](../interfaces/icustomcronjobparams)[]_ = cronJobs
 
-*Defined in [src/cron.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L13)*
+_Defined in [src/cron.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L13)_
 
-___
+---
 
 ### `Private` logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)*
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/cron.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L11)*
+_Defined in [src/cron.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L11)_
 
-___
+---
 
 ### `Private` scheduled
 
-• **scheduled**: *boolean* = false
+• **scheduled**: _boolean_ = false
 
-*Defined in [src/cron.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L12)*
+_Defined in [src/cron.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L12)_
 
 ## Methods
 
 ### `Private` createJobs
 
-▸ **createJobs**(): *void*
+▸ **createJobs**(): _void_
 
-*Defined in [src/cron.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L31)*
+_Defined in [src/cron.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L31)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  schedule
+### schedule
 
-▸ **schedule**(): *void*
+▸ **schedule**(): _void_
 
-*Defined in [src/cron.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L16)*
+_Defined in [src/cron.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L16)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` start
 
-▸ **start**(): *void*
+▸ **start**(): _void_
 
-*Defined in [src/cron.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L46)*
+_Defined in [src/cron.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L46)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` stop
 
-▸ **stop**(): *void*
+▸ **stop**(): _void_
 
-*Defined in [src/cron.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L37)*
+_Defined in [src/cron.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L37)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  unschedule
+### unschedule
 
-▸ **unschedule**(): *void*
+▸ **unschedule**(): _void_
 
-*Defined in [src/cron.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L25)*
+_Defined in [src/cron.ts:25](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/cron.ts#L25)_
 
-**Returns:** *void*
+**Returns:** _void_

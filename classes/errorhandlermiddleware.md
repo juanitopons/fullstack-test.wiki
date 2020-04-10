@@ -1,94 +1,94 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ErrorHandlerMiddleware](errorhandlermiddleware.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ErrorHandlerMiddleware](errorhandlermiddleware)
 
 # Class: ErrorHandlerMiddleware
 
 ## Hierarchy
 
-* **ErrorHandlerMiddleware**
+- **ErrorHandlerMiddleware**
 
 ## Implements
 
-* ExpressErrorMiddlewareInterface
+- ExpressErrorMiddlewareInterface
 
 ## Index
 
 ### Constructors
 
-* [constructor](errorhandlermiddleware.md#constructor)
+- [constructor](errorhandlermiddleware#constructor)
 
 ### Properties
 
-* [isProduction](errorhandlermiddleware.md#isproduction)
-* [logger](errorhandlermiddleware.md#private-logger)
+- [isProduction](errorhandlermiddleware#isproduction)
+- [logger](errorhandlermiddleware#private-logger)
 
 ### Methods
 
-* [error](errorhandlermiddleware.md#error)
-* [logAllErrors](errorhandlermiddleware.md#private-logallerrors)
+- [error](errorhandlermiddleware#error)
+- [logAllErrors](errorhandlermiddleware#private-logallerrors)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new ErrorHandlerMiddleware**(`logger`: [IServerLogger](../interfaces/iserverlogger.md)): *[ErrorHandlerMiddleware](errorhandlermiddleware.md)*
+\+ **new ErrorHandlerMiddleware**(`logger`: [IServerLogger](../interfaces/iserverlogger)): _[ErrorHandlerMiddleware](errorhandlermiddleware)_
 
-*Defined in [src/app/middlewares/error.middleware.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L15)*
+_Defined in [src/app/middlewares/error.middleware.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L15)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`logger` | [IServerLogger](../interfaces/iserverlogger.md) |
+| Name     | Type                                         |
+| -------- | -------------------------------------------- |
+| `logger` | [IServerLogger](../interfaces/iserverlogger) |
 
-**Returns:** *[ErrorHandlerMiddleware](errorhandlermiddleware.md)*
+**Returns:** _[ErrorHandlerMiddleware](errorhandlermiddleware)_
 
 ## Properties
 
-###  isProduction
+### isProduction
 
-• **isProduction**: *boolean* = isProduction()
+• **isProduction**: _boolean_ = isProduction()
 
-*Defined in [src/app/middlewares/error.middleware.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L15)*
+_Defined in [src/app/middlewares/error.middleware.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L15)_
 
-___
+---
 
 ### `Private` logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)*
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/app/middlewares/error.middleware.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L17)*
+_Defined in [src/app/middlewares/error.middleware.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L17)_
 
 ## Methods
 
-###  error
+### error
 
-▸ **error**(`error`: HttpError, `req`: express.Request, `res`: express.Response, `next`: express.NextFunction): *void*
+▸ **error**(`error`: HttpError, `req`: express.Request, `res`: express.Response, `next`: express.NextFunction): _void_
 
-*Defined in [src/app/middlewares/error.middleware.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L23)*
+_Defined in [src/app/middlewares/error.middleware.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L23)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`error` | HttpError |
-`req` | express.Request |
-`res` | express.Response |
-`next` | express.NextFunction |
+| Name    | Type                 |
+| ------- | -------------------- |
+| `error` | HttpError            |
+| `req`   | express.Request      |
+| `res`   | express.Response     |
+| `next`  | express.NextFunction |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` logAllErrors
 
-▸ **logAllErrors**(`errors`: any): *void*
+▸ **logAllErrors**(`errors`: any): _void_
 
-*Defined in [src/app/middlewares/error.middleware.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L19)*
+_Defined in [src/app/middlewares/error.middleware.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/error.middleware.ts#L19)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`errors` | any |
+| Name     | Type |
+| -------- | ---- |
+| `errors` | any  |
 
-**Returns:** *void*
+**Returns:** _void_

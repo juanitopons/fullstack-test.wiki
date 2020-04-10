@@ -1,180 +1,180 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [EmployeeService](employeeservice.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [EmployeeService](employeeservice)
 
 # Class: EmployeeService
 
 ## Hierarchy
 
-* **EmployeeService**
+- **EmployeeService**
 
 ## Index
 
 ### Constructors
 
-* [constructor](employeeservice.md#constructor)
+- [constructor](employeeservice#constructor)
 
 ### Properties
 
-* [repository](employeeservice.md#protected-repository)
+- [repository](employeeservice#protected-repository)
 
 ### Methods
 
-* [delete](employeeservice.md#delete)
-* [getAll](employeeservice.md#getall)
-* [getByDepartment](employeeservice.md#getbydepartment)
-* [getById](employeeservice.md#getbyid)
-* [insert](employeeservice.md#insert)
-* [insertOne](employeeservice.md#insertone)
-* [update](employeeservice.md#update)
-* [updateOne](employeeservice.md#updateone)
+- [delete](employeeservice#delete)
+- [getAll](employeeservice#getall)
+- [getByDepartment](employeeservice#getbydepartment)
+- [getById](employeeservice#getbyid)
+- [insert](employeeservice#insert)
+- [insertOne](employeeservice#insertone)
+- [update](employeeservice#update)
+- [updateOne](employeeservice#updateone)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new EmployeeService**(`repository`: [EmployeeRepo](employeerepo.md)): *[EmployeeService](employeeservice.md)*
+\+ **new EmployeeService**(`repository`: [EmployeeRepo](employeerepo)): _[EmployeeService](employeeservice)_
 
-*Defined in [src/app/services/employee.service.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L10)*
+_Defined in [src/app/services/employee.service.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L10)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`repository` | [EmployeeRepo](employeerepo.md) |
+| Name         | Type                         |
+| ------------ | ---------------------------- |
+| `repository` | [EmployeeRepo](employeerepo) |
 
-**Returns:** *[EmployeeService](employeeservice.md)*
+**Returns:** _[EmployeeService](employeeservice)_
 
 ## Properties
 
 ### `Protected` repository
 
-• **repository**: *[EmployeeRepo](employeerepo.md)*
+• **repository**: _[EmployeeRepo](employeerepo)_
 
-*Defined in [src/app/services/employee.service.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L11)*
+_Defined in [src/app/services/employee.service.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L11)_
 
 ## Methods
 
-###  delete
+### delete
 
-▸ **delete**(`employee`: [Employee](employee.md)): *Promise‹[Employee](employee.md)›*
+▸ **delete**(`employee`: [Employee](employee)): _Promise‹[Employee](employee)›_
 
-*Defined in [src/app/services/employee.service.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L47)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`employee` | [Employee](employee.md) |
-
-**Returns:** *Promise‹[Employee](employee.md)›*
-
-___
-
-###  getAll
-
-▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions.md)): *Promise‹[[Employee](employee.md)[], number]›*
-
-*Defined in [src/app/services/employee.service.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L13)*
+_Defined in [src/app/services/employee.service.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L47)_
 
 **Parameters:**
 
-Name | Type | Default |
------- | ------ | ------ |
-`options` | [IQueryOptions](../interfaces/iqueryoptions.md) | {} |
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `employee` | [Employee](employee) |
 
-**Returns:** *Promise‹[[Employee](employee.md)[], number]›*
+**Returns:** _Promise‹[Employee](employee)›_
 
-___
+---
 
-###  getByDepartment
+### getAll
 
-▸ **getByDepartment**(`department`: [Department](department.md)): *Promise‹[Employee](employee.md)‹›[]›*
+▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions)): _Promise‹[[Employee](employee)[], number]›_
 
-*Defined in [src/app/services/employee.service.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L23)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
-
-**Returns:** *Promise‹[Employee](employee.md)‹›[]›*
-
-___
-
-###  getById
-
-▸ **getById**(`id`: number): *Promise‹[Employee](employee.md)›*
-
-*Defined in [src/app/services/employee.service.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L19)*
+_Defined in [src/app/services/employee.service.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L13)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id` | number |
+| Name      | Type                                         | Default |
+| --------- | -------------------------------------------- | ------- |
+| `options` | [IQueryOptions](../interfaces/iqueryoptions) | {}      |
 
-**Returns:** *Promise‹[Employee](employee.md)›*
+**Returns:** _Promise‹[[Employee](employee)[], number]›_
 
-___
+---
 
-###  insert
+### getByDepartment
 
-▸ **insert**(`employees`: [Employee](employee.md)[]): *Promise‹[Employee](employee.md)[]›*
+▸ **getByDepartment**(`department`: [Department](department)): _Promise‹[Employee](employee)‹›[]›_
 
-*Defined in [src/app/services/employee.service.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L31)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`employees` | [Employee](employee.md)[] |
-
-**Returns:** *Promise‹[Employee](employee.md)[]›*
-
-___
-
-###  insertOne
-
-▸ **insertOne**(`employee`: [Employee](employee.md)): *Promise‹[Employee](employee.md)[]›*
-
-*Defined in [src/app/services/employee.service.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L35)*
+_Defined in [src/app/services/employee.service.ts:23](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L23)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`employee` | [Employee](employee.md) |
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
 
-**Returns:** *Promise‹[Employee](employee.md)[]›*
+**Returns:** _Promise‹[Employee](employee)‹›[]›_
 
-___
+---
 
-###  update
+### getById
 
-▸ **update**(`employees`: [Employee](employee.md)[]): *Promise‹[Employee](employee.md)[]›*
+▸ **getById**(`id`: number): _Promise‹[Employee](employee)›_
 
-*Defined in [src/app/services/employee.service.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L39)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`employees` | [Employee](employee.md)[] |
-
-**Returns:** *Promise‹[Employee](employee.md)[]›*
-
-___
-
-###  updateOne
-
-▸ **updateOne**(`employee`: [Employee](employee.md)): *Promise‹[Employee](employee.md)[]›*
-
-*Defined in [src/app/services/employee.service.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L43)*
+_Defined in [src/app/services/employee.service.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L19)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`employee` | [Employee](employee.md) |
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
 
-**Returns:** *Promise‹[Employee](employee.md)[]›*
+**Returns:** _Promise‹[Employee](employee)›_
+
+---
+
+### insert
+
+▸ **insert**(`employees`: [Employee](employee)[]): _Promise‹[Employee](employee)[]›_
+
+_Defined in [src/app/services/employee.service.ts:31](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L31)_
+
+**Parameters:**
+
+| Name        | Type                   |
+| ----------- | ---------------------- |
+| `employees` | [Employee](employee)[] |
+
+**Returns:** _Promise‹[Employee](employee)[]›_
+
+---
+
+### insertOne
+
+▸ **insertOne**(`employee`: [Employee](employee)): _Promise‹[Employee](employee)[]›_
+
+_Defined in [src/app/services/employee.service.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L35)_
+
+**Parameters:**
+
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `employee` | [Employee](employee) |
+
+**Returns:** _Promise‹[Employee](employee)[]›_
+
+---
+
+### update
+
+▸ **update**(`employees`: [Employee](employee)[]): _Promise‹[Employee](employee)[]›_
+
+_Defined in [src/app/services/employee.service.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L39)_
+
+**Parameters:**
+
+| Name        | Type                   |
+| ----------- | ---------------------- |
+| `employees` | [Employee](employee)[] |
+
+**Returns:** _Promise‹[Employee](employee)[]›_
+
+---
+
+### updateOne
+
+▸ **updateOne**(`employee`: [Employee](employee)): _Promise‹[Employee](employee)[]›_
+
+_Defined in [src/app/services/employee.service.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/employee.service.ts#L43)_
+
+**Parameters:**
+
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `employee` | [Employee](employee) |
+
+**Returns:** _Promise‹[Employee](employee)[]›_

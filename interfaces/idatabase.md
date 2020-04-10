@@ -1,89 +1,89 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [IDatabase](idatabase.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [IDatabase](idatabase)
 
 # Interface: IDatabase
 
 ## Hierarchy
 
-* **IDatabase**
+- **IDatabase**
 
 ## Implemented by
 
-* [Database](../classes/database.md)
+- [Database](../classes/database)
 
 ## Index
 
 ### Methods
 
-* [connect](idatabase.md#connect)
-* [disconnect](idatabase.md#disconnect)
-* [dropDatabase](idatabase.md#dropdatabase)
-* [executeSQL](idatabase.md#executesql)
-* [reset](idatabase.md#reset)
-* [runMigrations](idatabase.md#runmigrations)
+- [connect](idatabase#connect)
+- [disconnect](idatabase#disconnect)
+- [dropDatabase](idatabase#dropdatabase)
+- [executeSQL](idatabase#executesql)
+- [reset](idatabase#reset)
+- [runMigrations](idatabase#runmigrations)
 
 ## Methods
 
-###  connect
+### connect
 
-▸ **connect**(): *Promise‹Connection›*
+▸ **connect**(): _Promise‹Connection›_
 
-*Defined in [src/database/database.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L16)*
+_Defined in [src/database/database.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L16)_
 
-**Returns:** *Promise‹Connection›*
+**Returns:** _Promise‹Connection›_
 
-___
+---
 
-###  disconnect
+### disconnect
 
-▸ **disconnect**(): *Promise‹void›*
+▸ **disconnect**(): _Promise‹void›_
 
-*Defined in [src/database/database.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L17)*
+_Defined in [src/database/database.ts:17](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L17)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  dropDatabase
+### dropDatabase
 
-▸ **dropDatabase**(): *any*
+▸ **dropDatabase**(): _any_
 
-*Defined in [src/database/database.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L21)*
+_Defined in [src/database/database.ts:21](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L21)_
 
-**Returns:** *any*
+**Returns:** _any_
 
-___
+---
 
-###  executeSQL
+### executeSQL
 
-▸ **executeSQL**(`sql`: string, ...`params`: any[]): *Promise‹any›*
+▸ **executeSQL**(`sql`: string, ...`params`: any[]): _Promise‹any›_
 
-*Defined in [src/database/database.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L18)*
+_Defined in [src/database/database.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L18)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`sql` | string |
-`...params` | any[] |
+| Name        | Type   |
+| ----------- | ------ |
+| `sql`       | string |
+| `...params` | any[]  |
 
-**Returns:** *Promise‹any›*
+**Returns:** _Promise‹any›_
 
-___
+---
 
-###  reset
+### reset
 
-▸ **reset**(): *any*
+▸ **reset**(): _any_
 
-*Defined in [src/database/database.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L19)*
+_Defined in [src/database/database.ts:19](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L19)_
 
-**Returns:** *any*
+**Returns:** _any_
 
-___
+---
 
-###  runMigrations
+### runMigrations
 
-▸ **runMigrations**(): *any*
+▸ **runMigrations**(): _any_
 
-*Defined in [src/database/database.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L20)*
+_Defined in [src/database/database.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L20)_
 
-**Returns:** *any*
+**Returns:** _any_

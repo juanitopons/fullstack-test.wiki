@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ProcessEnv](processenv.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ProcessEnv](processenv)
 
 # Interface: ProcessEnv
 
 ## Hierarchy
 
-* [IProcessEnv](iprocessenv.md)
+- [IProcessEnv](iprocessenv)
 
   ↳ **ProcessEnv**
 
@@ -12,179 +12,179 @@
 
 ### Properties
 
-* [API_URI](processenv.md#api_uri)
-* [MYSQL_DATABASE](processenv.md#mysql_database)
-* [MYSQL_HOSTNAME](processenv.md#mysql_hostname)
-* [MYSQL_PASSWORD](processenv.md#mysql_password)
-* [MYSQL_PORT](processenv.md#mysql_port)
-* [MYSQL_USER](processenv.md#mysql_user)
-* [NODE_DEBUG](processenv.md#node_debug)
-* [NODE_DOCKER](processenv.md#node_docker)
-* [NODE_ENV](processenv.md#node_env)
-* [NODE_LOG_DIR](processenv.md#node_log_dir)
-* [NODE_LOG_FILE](processenv.md#node_log_file)
-* [NODE_LOG_LEVEL](processenv.md#node_log_level)
-* [NODE_MORGAN_LOG](processenv.md#node_morgan_log)
-* [NODE_MORGAN_LOG_FMT](processenv.md#node_morgan_log_fmt)
-* [NODE_MORGAN_LOG_ROLLING_INTERVAL](processenv.md#node_morgan_log_rolling_interval)
-* [SERVER_INTERNAL_PORT](processenv.md#server_internal_port)
+- [API_URI](processenv#api_uri)
+- [MYSQL_DATABASE](processenv#mysql_database)
+- [MYSQL_HOSTNAME](processenv#mysql_hostname)
+- [MYSQL_PASSWORD](processenv#mysql_password)
+- [MYSQL_PORT](processenv#mysql_port)
+- [MYSQL_USER](processenv#mysql_user)
+- [NODE_DEBUG](processenv#node_debug)
+- [NODE_DOCKER](processenv#node_docker)
+- [NODE_ENV](processenv#node_env)
+- [NODE_LOG_DIR](processenv#node_log_dir)
+- [NODE_LOG_FILE](processenv#node_log_file)
+- [NODE_LOG_LEVEL](processenv#node_log_level)
+- [NODE_MORGAN_LOG](processenv#node_morgan_log)
+- [NODE_MORGAN_LOG_FMT](processenv#node_morgan_log_fmt)
+- [NODE_MORGAN_LOG_ROLLING_INTERVAL](processenv#node_morgan_log_rolling_interval)
+- [SERVER_INTERNAL_PORT](processenv#server_internal_port)
 
 ## Properties
 
-###  API_URI
+### API_URI
 
-• **API_URI**: *string*
+• **API_URI**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[API_URI](iprocessenv.md#api_uri)*
+_Inherited from [IProcessEnv](iprocessenv).[API_URI](iprocessenv#api_uri)_
 
-*Defined in [src/app/interfaces/config.interface.ts:32](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L32)*
+_Defined in [src/app/interfaces/config.interface.ts:32](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L32)_
 
-___
+---
 
-###  MYSQL_DATABASE
+### MYSQL_DATABASE
 
-• **MYSQL_DATABASE**: *string*
+• **MYSQL_DATABASE**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[MYSQL_DATABASE](iprocessenv.md#mysql_database)*
+_Inherited from [IProcessEnv](iprocessenv).[MYSQL_DATABASE](iprocessenv#mysql_database)_
 
-*Defined in [src/app/interfaces/config.interface.ts:45](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L45)*
+_Defined in [src/app/interfaces/config.interface.ts:45](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L45)_
 
-___
+---
 
-###  MYSQL_HOSTNAME
+### MYSQL_HOSTNAME
 
-• **MYSQL_HOSTNAME**: *string*
+• **MYSQL_HOSTNAME**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[MYSQL_HOSTNAME](iprocessenv.md#mysql_hostname)*
+_Inherited from [IProcessEnv](iprocessenv).[MYSQL_HOSTNAME](iprocessenv#mysql_hostname)_
 
-*Defined in [src/app/interfaces/config.interface.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L41)*
+_Defined in [src/app/interfaces/config.interface.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L41)_
 
-___
+---
 
-###  MYSQL_PASSWORD
+### MYSQL_PASSWORD
 
-• **MYSQL_PASSWORD**: *string*
+• **MYSQL_PASSWORD**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[MYSQL_PASSWORD](iprocessenv.md#mysql_password)*
+_Inherited from [IProcessEnv](iprocessenv).[MYSQL_PASSWORD](iprocessenv#mysql_password)_
 
-*Defined in [src/app/interfaces/config.interface.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L43)*
+_Defined in [src/app/interfaces/config.interface.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L43)_
 
-___
+---
 
-###  MYSQL_PORT
+### MYSQL_PORT
 
-• **MYSQL_PORT**: *string*
+• **MYSQL_PORT**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[MYSQL_PORT](iprocessenv.md#mysql_port)*
+_Inherited from [IProcessEnv](iprocessenv).[MYSQL_PORT](iprocessenv#mysql_port)_
 
-*Defined in [src/app/interfaces/config.interface.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L44)*
+_Defined in [src/app/interfaces/config.interface.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L44)_
 
-___
+---
 
-###  MYSQL_USER
+### MYSQL_USER
 
-• **MYSQL_USER**: *string*
+• **MYSQL_USER**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[MYSQL_USER](iprocessenv.md#mysql_user)*
+_Inherited from [IProcessEnv](iprocessenv).[MYSQL_USER](iprocessenv#mysql_user)_
 
-*Defined in [src/app/interfaces/config.interface.ts:42](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L42)*
+_Defined in [src/app/interfaces/config.interface.ts:42](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L42)_
 
-___
+---
 
-###  NODE_DEBUG
+### NODE_DEBUG
 
-• **NODE_DEBUG**: *string*
+• **NODE_DEBUG**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_DEBUG](iprocessenv.md#node_debug)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_DEBUG](iprocessenv#node_debug)_
 
-*Defined in [src/app/interfaces/config.interface.ts:40](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L40)*
+_Defined in [src/app/interfaces/config.interface.ts:40](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L40)_
 
-___
+---
 
-###  NODE_DOCKER
+### NODE_DOCKER
 
-• **NODE_DOCKER**: *string*
+• **NODE_DOCKER**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_DOCKER](iprocessenv.md#node_docker)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_DOCKER](iprocessenv#node_docker)_
 
-*Defined in [src/app/interfaces/config.interface.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L47)*
+_Defined in [src/app/interfaces/config.interface.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L47)_
 
-___
+---
 
-###  NODE_ENV
+### NODE_ENV
 
-• **NODE_ENV**: *string*
+• **NODE_ENV**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_ENV](iprocessenv.md#node_env)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_ENV](iprocessenv#node_env)_
 
-*Defined in [src/app/interfaces/config.interface.ts:33](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L33)*
+_Defined in [src/app/interfaces/config.interface.ts:33](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L33)_
 
-___
+---
 
-###  NODE_LOG_DIR
+### NODE_LOG_DIR
 
-• **NODE_LOG_DIR**: *string*
+• **NODE_LOG_DIR**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_LOG_DIR](iprocessenv.md#node_log_dir)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_LOG_DIR](iprocessenv#node_log_dir)_
 
-*Defined in [src/app/interfaces/config.interface.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L36)*
+_Defined in [src/app/interfaces/config.interface.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L36)_
 
-___
+---
 
-###  NODE_LOG_FILE
+### NODE_LOG_FILE
 
-• **NODE_LOG_FILE**: *string*
+• **NODE_LOG_FILE**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_LOG_FILE](iprocessenv.md#node_log_file)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_LOG_FILE](iprocessenv#node_log_file)_
 
-*Defined in [src/app/interfaces/config.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L35)*
+_Defined in [src/app/interfaces/config.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L35)_
 
-___
+---
 
-###  NODE_LOG_LEVEL
+### NODE_LOG_LEVEL
 
-• **NODE_LOG_LEVEL**: *string*
+• **NODE_LOG_LEVEL**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_LOG_LEVEL](iprocessenv.md#node_log_level)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_LOG_LEVEL](iprocessenv#node_log_level)_
 
-*Defined in [src/app/interfaces/config.interface.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L34)*
+_Defined in [src/app/interfaces/config.interface.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L34)_
 
-___
+---
 
-###  NODE_MORGAN_LOG
+### NODE_MORGAN_LOG
 
-• **NODE_MORGAN_LOG**: *string*
+• **NODE_MORGAN_LOG**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_MORGAN_LOG](iprocessenv.md#node_morgan_log)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_MORGAN_LOG](iprocessenv#node_morgan_log)_
 
-*Defined in [src/app/interfaces/config.interface.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L37)*
+_Defined in [src/app/interfaces/config.interface.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L37)_
 
-___
+---
 
-###  NODE_MORGAN_LOG_FMT
+### NODE_MORGAN_LOG_FMT
 
-• **NODE_MORGAN_LOG_FMT**: *string*
+• **NODE_MORGAN_LOG_FMT**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_MORGAN_LOG_FMT](iprocessenv.md#node_morgan_log_fmt)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_MORGAN_LOG_FMT](iprocessenv#node_morgan_log_fmt)_
 
-*Defined in [src/app/interfaces/config.interface.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L38)*
+_Defined in [src/app/interfaces/config.interface.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L38)_
 
-___
+---
 
-###  NODE_MORGAN_LOG_ROLLING_INTERVAL
+### NODE_MORGAN_LOG_ROLLING_INTERVAL
 
-• **NODE_MORGAN_LOG_ROLLING_INTERVAL**: *string*
+• **NODE_MORGAN_LOG_ROLLING_INTERVAL**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[NODE_MORGAN_LOG_ROLLING_INTERVAL](iprocessenv.md#node_morgan_log_rolling_interval)*
+_Inherited from [IProcessEnv](iprocessenv).[NODE_MORGAN_LOG_ROLLING_INTERVAL](iprocessenv#node_morgan_log_rolling_interval)_
 
-*Defined in [src/app/interfaces/config.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L39)*
+_Defined in [src/app/interfaces/config.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L39)_
 
-___
+---
 
-###  SERVER_INTERNAL_PORT
+### SERVER_INTERNAL_PORT
 
-• **SERVER_INTERNAL_PORT**: *string*
+• **SERVER_INTERNAL_PORT**: _string_
 
-*Inherited from [IProcessEnv](iprocessenv.md).[SERVER_INTERNAL_PORT](iprocessenv.md#server_internal_port)*
+_Inherited from [IProcessEnv](iprocessenv).[SERVER_INTERNAL_PORT](iprocessenv#server_internal_port)_
 
-*Defined in [src/app/interfaces/config.interface.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L46)*
+_Defined in [src/app/interfaces/config.interface.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/config.interface.ts#L46)_

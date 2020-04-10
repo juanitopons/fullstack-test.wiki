@@ -1,35 +1,35 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [SecurityMiddleware](securitymiddleware.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [SecurityMiddleware](securitymiddleware)
 
 # Class: SecurityMiddleware
 
 ## Hierarchy
 
-* **SecurityMiddleware**
+- **SecurityMiddleware**
 
 ## Implements
 
-* ExpressMiddlewareInterface
+- ExpressMiddlewareInterface
 
 ## Index
 
 ### Methods
 
-* [use](securitymiddleware.md#use)
+- [use](securitymiddleware#use)
 
 ## Methods
 
-###  use
+### use
 
-▸ **use**(`req`: express.Request, `res`: express.Response, `next`: express.NextFunction): *any*
+▸ **use**(`req`: express.Request, `res`: express.Response, `next`: express.NextFunction): _any_
 
-*Defined in [src/app/middlewares/security.middleware.ts:7](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/security.middleware.ts#L7)*
+_Defined in [src/app/middlewares/security.middleware.ts:7](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/middlewares/security.middleware.ts#L7)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`req` | express.Request |
-`res` | express.Response |
-`next` | express.NextFunction |
+| Name   | Type                 |
+| ------ | -------------------- |
+| `req`  | express.Request      |
+| `res`  | express.Response     |
+| `next` | express.NextFunction |
 
-**Returns:** *any*
+**Returns:** _any_

@@ -1,4 +1,4 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ApiResponse](apiresponse.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ApiResponse](apiresponse)
 
 # Class: ApiResponse <**T**>
 
@@ -8,24 +8,24 @@
 
 ## Hierarchy
 
-* **ApiResponse**
+- **ApiResponse**
 
-  ↳ [ErrorResponse](errorresponse.md)
+  ↳ [ErrorResponse](errorresponse)
 
-  ↳ [BooleanResponse](booleanresponse.md)
+  ↳ [BooleanResponse](booleanresponse)
 
-  ↳ [EntityResponse](entityresponse.md)
+  ↳ [EntityResponse](entityresponse)
 
 ## Index
 
 ### Properties
 
-* [data](apiresponse.md#data)
+- [data](apiresponse#data)
 
 ## Properties
 
-###  data
+### data
 
-• **data**: *T*
+• **data**: _T_
 
-*Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)*
+_Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)_

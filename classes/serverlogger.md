@@ -1,342 +1,342 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ServerLogger](serverlogger.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ServerLogger](serverlogger)
 
 # Class: ServerLogger
 
 ## Hierarchy
 
-* **ServerLogger**
+- **ServerLogger**
 
 ## Implements
 
-* [IServerLogger](../interfaces/iserverlogger.md)
+- [IServerLogger](../interfaces/iserverlogger)
 
 ## Index
 
 ### Constructors
 
-* [constructor](serverlogger.md#constructor)
+- [constructor](serverlogger#constructor)
 
 ### Properties
 
-* [logger](serverlogger.md#private-logger)
-* [loggerConfig](serverlogger.md#private-loggerconfig)
-* [configured](serverlogger.md#static-private-configured)
+- [logger](serverlogger#private-logger)
+- [loggerConfig](serverlogger#private-loggerconfig)
+- [configured](serverlogger#static-private-configured)
 
 ### Methods
 
-* [config](serverlogger.md#private-config)
-* [cron](serverlogger.md#cron)
-* [db](serverlogger.md#db)
-* [debug](serverlogger.md#debug)
-* [error](serverlogger.md#error)
-* [getAppenders](serverlogger.md#private-getappenders)
-* [getCategoriesConfig](serverlogger.md#private-getcategoriesconfig)
-* [getCategoryAppenders](serverlogger.md#private-getcategoryappenders)
-* [getCategoryLevel](serverlogger.md#private-getcategorylevel)
-* [getConfig](serverlogger.md#private-getconfig)
-* [getLevels](serverlogger.md#private-getlevels)
-* [info](serverlogger.md#info)
-* [init](serverlogger.md#private-init)
-* [overrideConsoleLogger](serverlogger.md#private-overrideconsolelogger)
-* [setMorganExpressAppender](serverlogger.md#private-setmorganexpressappender)
-* [warn](serverlogger.md#warn)
-* [getExpressAppenders](serverlogger.md#static-getexpressappenders)
+- [config](serverlogger#private-config)
+- [cron](serverlogger#cron)
+- [db](serverlogger#db)
+- [debug](serverlogger#debug)
+- [error](serverlogger#error)
+- [getAppenders](serverlogger#private-getappenders)
+- [getCategoriesConfig](serverlogger#private-getcategoriesconfig)
+- [getCategoryAppenders](serverlogger#private-getcategoryappenders)
+- [getCategoryLevel](serverlogger#private-getcategorylevel)
+- [getConfig](serverlogger#private-getconfig)
+- [getLevels](serverlogger#private-getlevels)
+- [info](serverlogger#info)
+- [init](serverlogger#private-init)
+- [overrideConsoleLogger](serverlogger#private-overrideconsolelogger)
+- [setMorganExpressAppender](serverlogger#private-setmorganexpressappender)
+- [warn](serverlogger#warn)
+- [getExpressAppenders](serverlogger#static-getexpressappenders)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new ServerLogger**(): *[ServerLogger](serverlogger.md)*
+\+ **new ServerLogger**(): _[ServerLogger](serverlogger)_
 
-*Defined in [src/helpers/logger.ts:107](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L107)*
+_Defined in [src/helpers/logger.ts:107](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L107)_
 
-**Returns:** *[ServerLogger](serverlogger.md)*
+**Returns:** _[ServerLogger](serverlogger)_
 
 ## Properties
 
 ### `Private` logger
 
-• **logger**: *Log4jsLogger*
+• **logger**: _Log4jsLogger_
 
-*Defined in [src/helpers/logger.ts:104](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L104)*
+_Defined in [src/helpers/logger.ts:104](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L104)_
 
-___
+---
 
 ### `Private` loggerConfig
 
-• **loggerConfig**: *any*
+• **loggerConfig**: _any_
 
-*Defined in [src/helpers/logger.ts:103](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L103)*
+_Defined in [src/helpers/logger.ts:103](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L103)_
 
-___
+---
 
 ### `Static` `Private` configured
 
-▪ **configured**: *boolean* = false
+▪ **configured**: _boolean_ = false
 
-*Defined in [src/helpers/logger.ts:107](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L107)*
+_Defined in [src/helpers/logger.ts:107](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L107)_
 
 ## Methods
 
 ### `Private` config
 
-▸ **config**(): *void*
+▸ **config**(): _void_
 
-*Defined in [src/helpers/logger.ts:219](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L219)*
+_Defined in [src/helpers/logger.ts:219](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L219)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  cron
+### cron
 
-▸ **cron**(`cronJobParams`: [ICustomCronJobParams](../interfaces/icustomcronjobparams.md), `message`: string, ...`args`: any[]): *void*
+▸ **cron**(`cronJobParams`: [ICustomCronJobParams](../interfaces/icustomcronjobparams), `message`: string, ...`args`: any[]): _void_
 
-*Implementation of [IServerLogger](../interfaces/iserverlogger.md)*
+_Implementation of [IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/helpers/logger.ts:237](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L237)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`cronJobParams` | [ICustomCronJobParams](../interfaces/icustomcronjobparams.md) |
-`message` | string |
-`...args` | any[] |
-
-**Returns:** *void*
-
-___
-
-###  db
-
-▸ **db**(`message`: string, ...`args`: any[]): *void*
-
-*Defined in [src/helpers/logger.ts:245](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L245)*
+_Defined in [src/helpers/logger.ts:237](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L237)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | string |
-`...args` | any[] |
+| Name            | Type                                                       |
+| --------------- | ---------------------------------------------------------- |
+| `cronJobParams` | [ICustomCronJobParams](../interfaces/icustomcronjobparams) |
+| `message`       | string                                                     |
+| `...args`       | any[]                                                      |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  debug
+### db
 
-▸ **debug**(`message`: any, ...`args`: any[]): *void*
+▸ **db**(`message`: string, ...`args`: any[]): _void_
 
-*Implementation of [IServerLogger](../interfaces/iserverlogger.md)*
-
-*Defined in [src/helpers/logger.ts:227](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L227)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
-
-**Returns:** *void*
-
-___
-
-###  error
-
-▸ **error**(`message`: any, ...`args`: any[]): *void*
-
-*Implementation of [IServerLogger](../interfaces/iserverlogger.md)*
-
-*Defined in [src/helpers/logger.ts:233](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L233)*
+_Defined in [src/helpers/logger.ts:245](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L245)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name      | Type   |
+| --------- | ------ |
+| `message` | string |
+| `...args` | any[]  |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
+
+### debug
+
+▸ **debug**(`message`: any, ...`args`: any[]): _void_
+
+_Implementation of [IServerLogger](../interfaces/iserverlogger)_
+
+_Defined in [src/helpers/logger.ts:227](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L227)_
+
+**Parameters:**
+
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
+
+**Returns:** _void_
+
+---
+
+### error
+
+▸ **error**(`message`: any, ...`args`: any[]): _void_
+
+_Implementation of [IServerLogger](../interfaces/iserverlogger)_
+
+_Defined in [src/helpers/logger.ts:233](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L233)_
+
+**Parameters:**
+
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
+
+**Returns:** _void_
+
+---
 
 ### `Private` getAppenders
 
-▸ **getAppenders**(): *object*
+▸ **getAppenders**(): _object_
 
-*Defined in [src/helpers/logger.ts:181](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L181)*
+_Defined in [src/helpers/logger.ts:181](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L181)_
 
-**Returns:** *object*
+**Returns:** _object_
 
-* **console**(): *object*
+- **console**(): _object_
 
-  * **type**: *string* = "stdout"
+  - **type**: _string_ = "stdout"
 
-  * ### **layout**: *object*
+  - ### **layout**: _object_
 
-    * **type**: *string* = "colored"
+    - **type**: _string_ = "colored"
 
-* **dateFile**(): *object*
+- **dateFile**(): _object_
 
-  * **compress**: *boolean* = true
+  - **compress**: _boolean_ = true
 
-  * **daysToKeep**: *number* = 14
+  - **daysToKeep**: _number_ = 14
 
-  * **filename**: *string* = LOGGER_FILES_PATH
+  - **filename**: _string_ = LOGGER_FILES_PATH
 
-  * **keepFileExt**: *boolean* = true
+  - **keepFileExt**: _boolean_ = true
 
-  * **type**: *string* = "dateFile"
+  - **type**: _string_ = "dateFile"
 
-  * ### **layout**: *object*
+  - ### **layout**: _object_
 
-    * **type**: *string* = "basic"
+    - **type**: _string_ = "basic"
 
-___
+---
 
 ### `Private` getCategoriesConfig
 
-▸ **getCategoriesConfig**(): *object*
+▸ **getCategoriesConfig**(): _object_
 
-*Defined in [src/helpers/logger.ts:193](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L193)*
+_Defined in [src/helpers/logger.ts:193](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L193)_
 
-**Returns:** *object*
+**Returns:** _object_
 
-___
+---
 
 ### `Private` getCategoryAppenders
 
-▸ **getCategoryAppenders**(`env?`: any): *string[]*
+▸ **getCategoryAppenders**(`env?`: any): _string[]_
 
-*Defined in [src/helpers/logger.ts:185](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L185)*
+_Defined in [src/helpers/logger.ts:185](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L185)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`env?` | any |
+| Name   | Type |
+| ------ | ---- |
+| `env?` | any  |
 
-**Returns:** *string[]*
+**Returns:** _string[]_
 
-___
+---
 
 ### `Private` getCategoryLevel
 
-▸ **getCategoryLevel**(`env?`: any): *string*
+▸ **getCategoryLevel**(`env?`: any): _string_
 
-*Defined in [src/helpers/logger.ts:189](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L189)*
+_Defined in [src/helpers/logger.ts:189](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L189)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`env?` | any |
+| Name   | Type |
+| ------ | ---- |
+| `env?` | any  |
 
-**Returns:** *string*
+**Returns:** _string_
 
-___
+---
 
 ### `Private` getConfig
 
-▸ **getConfig**(): *any*
+▸ **getConfig**(): _any_
 
-*Defined in [src/helpers/logger.ts:209](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L209)*
+_Defined in [src/helpers/logger.ts:209](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L209)_
 
-**Returns:** *any*
+**Returns:** _any_
 
-___
+---
 
 ### `Private` getLevels
 
-▸ **getLevels**(): *object*
+▸ **getLevels**(): _object_
 
-*Defined in [src/helpers/logger.ts:205](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L205)*
+_Defined in [src/helpers/logger.ts:205](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L205)_
 
-**Returns:** *object*
+**Returns:** _object_
 
-* **__computed**(): *object*
+- **\_\_computed**(): _object_
 
-  * **colour**: *string* = "cyan"
+  - **colour**: _string_ = "cyan"
 
-  * **value**: *number* = 200001
+  - **value**: _number_ = 200001
 
-___
+---
 
-###  info
+### info
 
-▸ **info**(`message`: any, ...`args`: any[]): *void*
+▸ **info**(`message`: any, ...`args`: any[]): _void_
 
-*Implementation of [IServerLogger](../interfaces/iserverlogger.md)*
+_Implementation of [IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/helpers/logger.ts:224](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L224)*
+_Defined in [src/helpers/logger.ts:224](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L224)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` init
 
-▸ **init**(): *void*
+▸ **init**(): _void_
 
-*Defined in [src/helpers/logger.ts:166](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L166)*
+_Defined in [src/helpers/logger.ts:166](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L166)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` overrideConsoleLogger
 
-▸ **overrideConsoleLogger**(): *void*
+▸ **overrideConsoleLogger**(): _void_
 
-*Defined in [src/helpers/logger.ts:126](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L126)*
+_Defined in [src/helpers/logger.ts:126](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L126)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Private` setMorganExpressAppender
 
-▸ **setMorganExpressAppender**(): *void*
+▸ **setMorganExpressAppender**(): _void_
 
-*Defined in [src/helpers/logger.ts:113](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L113)*
+_Defined in [src/helpers/logger.ts:113](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L113)_
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  warn
+### warn
 
-▸ **warn**(`message`: any, ...`args`: any[]): *void*
+▸ **warn**(`message`: any, ...`args`: any[]): _void_
 
-*Implementation of [IServerLogger](../interfaces/iserverlogger.md)*
+_Implementation of [IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/helpers/logger.ts:230](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L230)*
+_Defined in [src/helpers/logger.ts:230](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L230)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
 ### `Static` getExpressAppenders
 
-▸ **getExpressAppenders**(): *any[]*
+▸ **getExpressAppenders**(): _any[]_
 
-*Defined in [src/helpers/logger.ts:177](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L177)*
+_Defined in [src/helpers/logger.ts:177](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L177)_
 
-**Returns:** *any[]*
+**Returns:** _any[]_

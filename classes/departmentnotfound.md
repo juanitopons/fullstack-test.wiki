@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [DepartmentNotFound](departmentnotfound.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [DepartmentNotFound](departmentnotfound)
 
 # Class: DepartmentNotFound
 
 ## Hierarchy
 
-* HttpError
+- HttpError
 
   ↳ **DepartmentNotFound**
 
@@ -12,63 +12,63 @@
 
 ### Constructors
 
-* [constructor](departmentnotfound.md#constructor)
+- [constructor](departmentnotfound#constructor)
 
 ### Properties
 
-* [httpCode](departmentnotfound.md#httpcode)
-* [message](departmentnotfound.md#message)
-* [name](departmentnotfound.md#name)
-* [stack](departmentnotfound.md#optional-stack)
+- [httpCode](departmentnotfound#httpcode)
+- [message](departmentnotfound#message)
+- [name](departmentnotfound#name)
+- [stack](departmentnotfound#optional-stack)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new DepartmentNotFound**(): *[DepartmentNotFound](departmentnotfound.md)*
+\+ **new DepartmentNotFound**(): _[DepartmentNotFound](departmentnotfound)_
 
-*Overrides void*
+_Overrides void_
 
-*Defined in [src/app/errors/department.error.ts:3](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/errors/department.error.ts#L3)*
+_Defined in [src/app/errors/department.error.ts:3](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/errors/department.error.ts#L3)_
 
-**Returns:** *[DepartmentNotFound](departmentnotfound.md)*
+**Returns:** _[DepartmentNotFound](departmentnotfound)_
 
 ## Properties
 
-###  httpCode
+### httpCode
 
-• **httpCode**: *number*
+• **httpCode**: _number_
 
-*Inherited from [DepartmentNotFound](departmentnotfound.md).[httpCode](departmentnotfound.md#httpcode)*
+_Inherited from [DepartmentNotFound](departmentnotfound).[httpCode](departmentnotfound#httpcode)_
 
 Defined in node_modules/routing-controllers/http-error/HttpError.d.ts:7
 
-___
+---
 
-###  message
+### message
 
-• **message**: *string*
+• **message**: _string_
 
-*Inherited from [DepartmentNotFound](departmentnotfound.md).[message](departmentnotfound.md#message)*
+_Inherited from [DepartmentNotFound](departmentnotfound).[message](departmentnotfound#message)_
 
 Defined in node_modules/typescript/lib/lib.es5.d.ts:974
 
-___
+---
 
-###  name
+### name
 
-• **name**: *string*
+• **name**: _string_
 
-*Inherited from [DepartmentNotFound](departmentnotfound.md).[name](departmentnotfound.md#name)*
+_Inherited from [DepartmentNotFound](departmentnotfound).[name](departmentnotfound#name)_
 
 Defined in node_modules/typescript/lib/lib.es5.d.ts:973
 
-___
+---
 
 ### `Optional` stack
 
-• **stack**? : *string*
+• **stack**? : _string_
 
-*Inherited from [DepartmentNotFound](departmentnotfound.md).[stack](departmentnotfound.md#optional-stack)*
+_Inherited from [DepartmentNotFound](departmentnotfound).[stack](departmentnotfound#optional-stack)_
 
 Defined in node_modules/typescript/lib/lib.es5.d.ts:975

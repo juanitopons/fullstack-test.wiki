@@ -1,79 +1,79 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ICoreEntity](icoreentity.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ICoreEntity](icoreentity)
 
 # Interface: ICoreEntity
 
 ## Hierarchy
 
-* **ICoreEntity**
+- **ICoreEntity**
 
 ## Index
 
 ### Constructors
 
-* [constructor](icoreentity.md#constructor)
+- [constructor](icoreentity#constructor)
 
 ### Properties
 
-* [QUERY_MAPPINGS_TYPES](icoreentity.md#query_mappings_types)
+- [QUERY_MAPPINGS_TYPES](icoreentity#query_mappings_types)
 
 ### Methods
 
-* [getRepository](icoreentity.md#getrepository)
-* [hasQueryMappingTypes](icoreentity.md#hasquerymappingtypes)
+- [getRepository](icoreentity#getrepository)
+- [hasQueryMappingTypes](icoreentity#hasquerymappingtypes)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new ICoreEntity**(...`args`: any[]): *[CoreEntity](../classes/coreentity.md)*
+\+ **new ICoreEntity**(...`args`: any[]): _[CoreEntity](../classes/coreentity)_
 
-*Defined in [src/database/entities/core.entity.ts:4](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L4)*
+_Defined in [src/database/entities/core.entity.ts:4](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L4)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`...args` | any[] |
+| Name      | Type  |
+| --------- | ----- |
+| `...args` | any[] |
 
-**Returns:** *[CoreEntity](../classes/coreentity.md)*
+**Returns:** _[CoreEntity](../classes/coreentity)_
 
 ## Properties
 
-###  QUERY_MAPPINGS_TYPES
+### QUERY_MAPPINGS_TYPES
 
-• **QUERY_MAPPINGS_TYPES**: *string[]*
+• **QUERY_MAPPINGS_TYPES**: _string[]_
 
-*Defined in [src/database/entities/core.entity.ts:6](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L6)*
+_Defined in [src/database/entities/core.entity.ts:6](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L6)_
 
 ## Methods
 
-###  getRepository
+### getRepository
 
-▸ **getRepository**(`entityClass`: [ICoreEntity](icoreentity.md)): *any*
+▸ **getRepository**(`entityClass`: [ICoreEntity](icoreentity)): _any_
 
-*Defined in [src/database/entities/core.entity.ts:8](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L8)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`entityClass` | [ICoreEntity](icoreentity.md) |
-
-**Returns:** *any*
-
-___
-
-###  hasQueryMappingTypes
-
-▸ **hasQueryMappingTypes**(`mappingType`: string, `entityClass`: [ICoreEntity](icoreentity.md)): *boolean*
-
-*Defined in [src/database/entities/core.entity.ts:7](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L7)*
+_Defined in [src/database/entities/core.entity.ts:8](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L8)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`mappingType` | string |
-`entityClass` | [ICoreEntity](icoreentity.md) |
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `entityClass` | [ICoreEntity](icoreentity) |
 
-**Returns:** *boolean*
+**Returns:** _any_
+
+---
+
+### hasQueryMappingTypes
+
+▸ **hasQueryMappingTypes**(`mappingType`: string, `entityClass`: [ICoreEntity](icoreentity)): _boolean_
+
+_Defined in [src/database/entities/core.entity.ts:7](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/entities/core.entity.ts#L7)_
+
+**Parameters:**
+
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `mappingType` | string                     |
+| `entityClass` | [ICoreEntity](icoreentity) |
+
+**Returns:** _boolean_

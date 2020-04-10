@@ -1,219 +1,219 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [Database](database.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [Database](database)
 
 # Class: Database
 
 ## Hierarchy
 
-* **Database**
+- **Database**
 
 ## Implements
 
-* [IDatabase](../interfaces/idatabase.md)
+- [IDatabase](../interfaces/idatabase)
 
 ## Index
 
 ### Properties
 
-* [connection](database.md#private-connection)
-* [logger](database.md#private-logger)
+- [connection](database#private-connection)
+- [logger](database#private-logger)
 
 ### Methods
 
-* [connect](database.md#connect)
-* [disconnect](database.md#disconnect)
-* [dropDatabase](database.md#dropdatabase)
-* [executeSQL](database.md#executesql)
-* [mock](database.md#mock)
-* [reset](database.md#reset)
-* [runMigrations](database.md#runmigrations)
+- [connect](database#connect)
+- [disconnect](database#disconnect)
+- [dropDatabase](database#dropdatabase)
+- [executeSQL](database#executesql)
+- [mock](database#mock)
+- [reset](database#reset)
+- [runMigrations](database#runmigrations)
 
 ### Object literals
 
-* [connectionOptions](database.md#private-connectionoptions)
+- [connectionOptions](database#private-connectionoptions)
 
 ## Properties
 
 ### `Private` connection
 
-• **connection**: *Connection*
+• **connection**: _Connection_
 
-*Defined in [src/database/database.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L36)*
+_Defined in [src/database/database.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L36)_
 
-___
+---
 
 ### `Private` logger
 
-• **logger**: *[IServerLogger](../interfaces/iserverlogger.md)*
+• **logger**: _[IServerLogger](../interfaces/iserverlogger)_
 
-*Defined in [src/database/database.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L35)*
+_Defined in [src/database/database.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L35)_
 
 ## Methods
 
-###  connect
+### connect
 
-▸ **connect**(): *Promise‹Connection›*
+▸ **connect**(): _Promise‹Connection›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L55)*
+_Defined in [src/database/database.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L55)_
 
-**Returns:** *Promise‹Connection›*
+**Returns:** _Promise‹Connection›_
 
-___
+---
 
-###  disconnect
+### disconnect
 
-▸ **disconnect**(): *Promise‹void›*
+▸ **disconnect**(): _Promise‹void›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:75](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L75)*
+_Defined in [src/database/database.ts:75](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L75)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  dropDatabase
+### dropDatabase
 
-▸ **dropDatabase**(): *Promise‹void›*
+▸ **dropDatabase**(): _Promise‹void›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:94](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L94)*
+_Defined in [src/database/database.ts:94](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L94)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  executeSQL
+### executeSQL
 
-▸ **executeSQL**(`sql`: string, ...`params`: any[]): *Promise‹any›*
+▸ **executeSQL**(`sql`: string, ...`params`: any[]): _Promise‹any›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:81](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L81)*
+_Defined in [src/database/database.ts:81](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L81)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`sql` | string |
-`...params` | any[] |
+| Name        | Type   |
+| ----------- | ------ |
+| `sql`       | string |
+| `...params` | any[]  |
 
-**Returns:** *Promise‹any›*
+**Returns:** _Promise‹any›_
 
-___
+---
 
-###  mock
+### mock
 
-▸ **mock**(): *Promise‹void›*
+▸ **mock**(): _Promise‹void›_
 
-*Defined in [src/database/database.ts:98](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L98)*
+_Defined in [src/database/database.ts:98](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L98)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  reset
+### reset
 
-▸ **reset**(): *Promise‹void›*
+▸ **reset**(): _Promise‹void›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:85](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L85)*
+_Defined in [src/database/database.ts:85](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L85)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  runMigrations
+### runMigrations
 
-▸ **runMigrations**(): *Promise‹void›*
+▸ **runMigrations**(): _Promise‹void›_
 
-*Implementation of [IDatabase](../interfaces/idatabase.md)*
+_Implementation of [IDatabase](../interfaces/idatabase)_
 
-*Defined in [src/database/database.ts:90](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L90)*
+_Defined in [src/database/database.ts:90](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L90)_
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
 ## Object literals
 
 ### `Private` connectionOptions
 
-### ▪ **connectionOptions**: *object*
+### ▪ **connectionOptions**: _object_
 
-*Defined in [src/database/database.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L37)*
+_Defined in [src/database/database.ts:37](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L37)_
 
-###  database
+### database
 
-• **database**: *any* = DatabaseEnv.MYSQL_DATABASE
+• **database**: _any_ = DatabaseEnv.MYSQL_DATABASE
 
-*Defined in [src/database/database.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L43)*
+_Defined in [src/database/database.ts:43](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L43)_
 
-###  entities
+### entities
 
-• **entities**: *[Department](department.md) | [Employee](employee.md)[]* = [Department, Employee]
+• **entities**: _[Department](department) | [Employee](employee)[]_ = [Department, Employee]
 
-*Defined in [src/database/database.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L44)*
+_Defined in [src/database/database.ts:44](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L44)_
 
-###  host
+### host
 
-• **host**: *any* = DatabaseEnv.MYSQL_HOSTNAME
+• **host**: _any_ = DatabaseEnv.MYSQL_HOSTNAME
 
-*Defined in [src/database/database.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L39)*
+_Defined in [src/database/database.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L39)_
 
-###  logger
+### logger
 
-• **logger**: *[DatabaseLogger](databaselogger.md)‹›* = new DatabaseLogger()
+• **logger**: _[DatabaseLogger](databaselogger)‹›_ = new DatabaseLogger()
 
-*Defined in [src/database/database.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L46)*
+_Defined in [src/database/database.ts:46](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L46)_
 
-###  migrations
+### migrations
 
-• **migrations**: *[InitialSchema1584700446988](initialschema1584700446988.md)[]* = [InitialSchema1584700446988, InitialSeed1584700453128]
+• **migrations**: _[InitialSchema1584700446988](initialschema1584700446988)[]_ = [InitialSchema1584700446988, InitialSeed1584700453128]
 
-*Defined in [src/database/database.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L47)*
+_Defined in [src/database/database.ts:47](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L47)_
 
-###  migrationsRun
+### migrationsRun
 
-• **migrationsRun**: *true* = true
+• **migrationsRun**: _true_ = true
 
-*Defined in [src/database/database.ts:48](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L48)*
+_Defined in [src/database/database.ts:48](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L48)_
 
-###  password
+### password
 
-• **password**: *any* = DatabaseEnv.MYSQL_PASSWORD
+• **password**: _any_ = DatabaseEnv.MYSQL_PASSWORD
 
-*Defined in [src/database/database.ts:42](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L42)*
+_Defined in [src/database/database.ts:42](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L42)_
 
-###  port
+### port
 
-• **port**: *number* = Number(DatabaseEnv.MYSQL_PORT)
+• **port**: _number_ = Number(DatabaseEnv.MYSQL_PORT)
 
-*Defined in [src/database/database.ts:40](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L40)*
+_Defined in [src/database/database.ts:40](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L40)_
 
-###  synchronize
+### synchronize
 
-• **synchronize**: *false* = false
+• **synchronize**: _false_ = false
 
-*Defined in [src/database/database.ts:45](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L45)*
+_Defined in [src/database/database.ts:45](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L45)_
 
-###  type
+### type
 
-• **type**: *"mysql"* = "mysql"
+• **type**: _"mysql"_ = "mysql"
 
-*Defined in [src/database/database.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L38)*
+_Defined in [src/database/database.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L38)_
 
-###  username
+### username
 
-• **username**: *any* = DatabaseEnv.MYSQL_USER
+• **username**: _any_ = DatabaseEnv.MYSQL_USER
 
-*Defined in [src/database/database.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L41)*
+_Defined in [src/database/database.ts:41](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L41)_
 
-▪ **cli**: *object*
+▪ **cli**: _object_
 
-*Defined in [src/database/database.ts:49](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L49)*
+_Defined in [src/database/database.ts:49](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/database.ts#L49)_
 
-* **entitiesDir**: *string* = "src/database/entities"
+- **entitiesDir**: _string_ = "src/database/entities"
 
-* **migrationsDir**: *string* = `src/database/migrations`
+- **migrationsDir**: _string_ = `src/database/migrations`

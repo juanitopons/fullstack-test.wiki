@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [ErrorResponse](errorresponse.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [ErrorResponse](errorresponse)
 
 # Class: ErrorResponse
 
 ## Hierarchy
 
-* [ApiResponse](apiresponse.md)‹[]›
+- [ApiResponse](apiresponse)‹[]›
 
   ↳ **ErrorResponse**
 
@@ -12,43 +12,43 @@
 
 ### Constructors
 
-* [constructor](errorresponse.md#constructor)
+- [constructor](errorresponse#constructor)
 
 ### Properties
 
-* [data](errorresponse.md#data)
-* [error](errorresponse.md#error)
+- [data](errorresponse#data)
+- [error](errorresponse#error)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new ErrorResponse**(`error`: Error): *[ErrorResponse](errorresponse.md)*
+\+ **new ErrorResponse**(`error`: Error): _[ErrorResponse](errorresponse)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L39)*
+_Defined in [src/app/interfaces/controller.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L39)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`error` | Error |
+| Name    | Type  |
+| ------- | ----- |
+| `error` | Error |
 
-**Returns:** *[ErrorResponse](errorresponse.md)*
+**Returns:** _[ErrorResponse](errorresponse)_
 
 ## Properties
 
-###  data
+### data
 
-• **data**: *[]*
+• **data**: _[]_
 
-*Inherited from [ApiResponse](apiresponse.md).[data](apiresponse.md#data)*
+_Inherited from [ApiResponse](apiresponse).[data](apiresponse#data)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)*
+_Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)_
 
-___
+---
 
-###  error
+### error
 
-• **error**: *Error*
+• **error**: _Error_
 
-*Defined in [src/app/interfaces/controller.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L39)*
+_Defined in [src/app/interfaces/controller.interface.ts:39](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L39)_

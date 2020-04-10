@@ -1,163 +1,163 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [DepartmentService](departmentservice.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [DepartmentService](departmentservice)
 
 # Class: DepartmentService
 
 ## Hierarchy
 
-* **DepartmentService**
+- **DepartmentService**
 
 ## Index
 
 ### Constructors
 
-* [constructor](departmentservice.md#constructor)
+- [constructor](departmentservice#constructor)
 
 ### Properties
 
-* [repository](departmentservice.md#protected-repository)
+- [repository](departmentservice#protected-repository)
 
 ### Methods
 
-* [delete](departmentservice.md#delete)
-* [getAll](departmentservice.md#getall)
-* [getById](departmentservice.md#getbyid)
-* [insert](departmentservice.md#insert)
-* [insertOne](departmentservice.md#insertone)
-* [update](departmentservice.md#update)
-* [updateOne](departmentservice.md#updateone)
+- [delete](departmentservice#delete)
+- [getAll](departmentservice#getall)
+- [getById](departmentservice#getbyid)
+- [insert](departmentservice#insert)
+- [insertOne](departmentservice#insertone)
+- [update](departmentservice#update)
+- [updateOne](departmentservice#updateone)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new DepartmentService**(`repository`: [DepartmentRepo](departmentrepo.md)): *[DepartmentService](departmentservice.md)*
+\+ **new DepartmentService**(`repository`: [DepartmentRepo](departmentrepo)): _[DepartmentService](departmentservice)_
 
-*Defined in [src/app/services/department.service.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L9)*
+_Defined in [src/app/services/department.service.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L9)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`repository` | [DepartmentRepo](departmentrepo.md) |
+| Name         | Type                             |
+| ------------ | -------------------------------- |
+| `repository` | [DepartmentRepo](departmentrepo) |
 
-**Returns:** *[DepartmentService](departmentservice.md)*
+**Returns:** _[DepartmentService](departmentservice)_
 
 ## Properties
 
 ### `Protected` repository
 
-• **repository**: *[DepartmentRepo](departmentrepo.md)*
+• **repository**: _[DepartmentRepo](departmentrepo)_
 
-*Defined in [src/app/services/department.service.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L10)*
+_Defined in [src/app/services/department.service.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L10)_
 
 ## Methods
 
-###  delete
+### delete
 
-▸ **delete**(`department`: [Department](department.md)): *Promise‹[Department](department.md)›*
+▸ **delete**(`department`: [Department](department)): _Promise‹[Department](department)›_
 
-*Defined in [src/app/services/department.service.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L38)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
-
-**Returns:** *Promise‹[Department](department.md)›*
-
-___
-
-###  getAll
-
-▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions.md)): *Promise‹[[Department](department.md)[], number]›*
-
-*Defined in [src/app/services/department.service.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L12)*
+_Defined in [src/app/services/department.service.ts:38](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L38)_
 
 **Parameters:**
 
-Name | Type | Default |
------- | ------ | ------ |
-`options` | [IQueryOptions](../interfaces/iqueryoptions.md) | {} |
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
 
-**Returns:** *Promise‹[[Department](department.md)[], number]›*
+**Returns:** _Promise‹[Department](department)›_
 
-___
+---
 
-###  getById
+### getAll
 
-▸ **getById**(`id`: number): *Promise‹[Department](department.md)›*
+▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions)): _Promise‹[[Department](department)[], number]›_
 
-*Defined in [src/app/services/department.service.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L18)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`id` | number |
-
-**Returns:** *Promise‹[Department](department.md)›*
-
-___
-
-###  insert
-
-▸ **insert**(`departments`: [Department](department.md)[]): *Promise‹[Department](department.md)[]›*
-
-*Defined in [src/app/services/department.service.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L22)*
+_Defined in [src/app/services/department.service.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L12)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`departments` | [Department](department.md)[] |
+| Name      | Type                                         | Default |
+| --------- | -------------------------------------------- | ------- |
+| `options` | [IQueryOptions](../interfaces/iqueryoptions) | {}      |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[[Department](department)[], number]›_
 
-___
+---
 
-###  insertOne
+### getById
 
-▸ **insertOne**(`department`: [Department](department.md)): *Promise‹[Department](department.md)[]›*
+▸ **getById**(`id`: number): _Promise‹[Department](department)›_
 
-*Defined in [src/app/services/department.service.ts:26](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L26)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
-
-**Returns:** *Promise‹[Department](department.md)[]›*
-
-___
-
-###  update
-
-▸ **update**(`departments`: [Department](department.md)[]): *Promise‹[Department](department.md)[]›*
-
-*Defined in [src/app/services/department.service.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L30)*
+_Defined in [src/app/services/department.service.ts:18](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L18)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`departments` | [Department](department.md)[] |
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)›_
 
-___
+---
 
-###  updateOne
+### insert
 
-▸ **updateOne**(`department`: [Department](department.md)): *Promise‹[Department](department.md)[]›*
+▸ **insert**(`departments`: [Department](department)[]): _Promise‹[Department](department)[]›_
 
-*Defined in [src/app/services/department.service.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L34)*
+_Defined in [src/app/services/department.service.ts:22](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L22)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `departments` | [Department](department)[] |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
+
+---
+
+### insertOne
+
+▸ **insertOne**(`department`: [Department](department)): _Promise‹[Department](department)[]›_
+
+_Defined in [src/app/services/department.service.ts:26](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L26)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[Department](department)[]›_
+
+---
+
+### update
+
+▸ **update**(`departments`: [Department](department)[]): _Promise‹[Department](department)[]›_
+
+_Defined in [src/app/services/department.service.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L30)_
+
+**Parameters:**
+
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `departments` | [Department](department)[] |
+
+**Returns:** _Promise‹[Department](department)[]›_
+
+---
+
+### updateOne
+
+▸ **updateOne**(`department`: [Department](department)): _Promise‹[Department](department)[]›_
+
+_Defined in [src/app/services/department.service.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/services/department.service.ts#L34)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[Department](department)[]›_

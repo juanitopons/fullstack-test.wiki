@@ -1,148 +1,148 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [DepartmentCtrl](departmentctrl.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [DepartmentCtrl](departmentctrl)
 
 # Class: DepartmentCtrl
 
 ## Hierarchy
 
-* **DepartmentCtrl**
+- **DepartmentCtrl**
 
 ## Index
 
 ### Constructors
 
-* [constructor](departmentctrl.md#constructor)
+- [constructor](departmentctrl#constructor)
 
 ### Properties
 
-* [departmentService](departmentctrl.md#private-departmentservice)
+- [departmentService](departmentctrl#private-departmentservice)
 
 ### Methods
 
-* [checkRelations](departmentctrl.md#private-checkrelations)
-* [getAll](departmentctrl.md#getall)
-* [getOne](departmentctrl.md#getone)
-* [post](departmentctrl.md#post)
-* [put](departmentctrl.md#put)
-* [remove](departmentctrl.md#remove)
+- [checkRelations](departmentctrl#private-checkrelations)
+- [getAll](departmentctrl#getall)
+- [getOne](departmentctrl#getone)
+- [post](departmentctrl#post)
+- [put](departmentctrl#put)
+- [remove](departmentctrl#remove)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new DepartmentCtrl**(`departmentService`: [DepartmentService](departmentservice.md)): *[DepartmentCtrl](departmentctrl.md)*
+\+ **new DepartmentCtrl**(`departmentService`: [DepartmentService](departmentservice)): _[DepartmentCtrl](departmentctrl)_
 
-*Defined in [src/app/controllers/department.controller.ts:29](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L29)*
+_Defined in [src/app/controllers/department.controller.ts:29](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L29)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`departmentService` | [DepartmentService](departmentservice.md) |
+| Name                | Type                                   |
+| ------------------- | -------------------------------------- |
+| `departmentService` | [DepartmentService](departmentservice) |
 
-**Returns:** *[DepartmentCtrl](departmentctrl.md)*
+**Returns:** _[DepartmentCtrl](departmentctrl)_
 
 ## Properties
 
 ### `Private` departmentService
 
-• **departmentService**: *[DepartmentService](departmentservice.md)*
+• **departmentService**: _[DepartmentService](departmentservice)_
 
-*Defined in [src/app/controllers/department.controller.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L30)*
+_Defined in [src/app/controllers/department.controller.ts:30](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L30)_
 
 ## Methods
 
 ### `Private` checkRelations
 
-▸ **checkRelations**(`department`: [Department](department.md), `options`: [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions.md)): *Promise‹void›*
+▸ **checkRelations**(`department`: [Department](department), `options`: [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions)): _Promise‹void›_
 
-*Defined in [src/app/controllers/department.controller.ts:96](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L96)*
-
-**Parameters:**
-
-Name | Type | Default |
------- | ------ | ------ |
-`department` | [Department](department.md) | - |
-`options` | [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions.md) | ENTITY_CHECK_REL_OPS |
-
-**Returns:** *Promise‹void›*
-
-___
-
-###  getAll
-
-▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions.md)): *Promise‹[EntityResponse](entityresponse.md)›*
-
-*Defined in [src/app/controllers/department.controller.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L34)*
+_Defined in [src/app/controllers/department.controller.ts:96](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L96)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options` | [IQueryOptions](../interfaces/iqueryoptions.md) |
+| Name         | Type                                                                   | Default              |
+| ------------ | ---------------------------------------------------------------------- | -------------------- |
+| `department` | [Department](department)                                               | -                    |
+| `options`    | [IEntityCheckRelatonOptions](../interfaces/ientitycheckrelatonoptions) | ENTITY_CHECK_REL_OPS |
 
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  getOne
+### getAll
 
-▸ **getOne**(`id`: number): *Promise‹[EntityResponse](entityresponse.md)›*
+▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions)): _Promise‹[EntityResponse](entityresponse)›_
 
-*Defined in [src/app/controllers/department.controller.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L55)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`id` | number |
-
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)›*
-
-___
-
-###  post
-
-▸ **post**(`department`: [Department](department.md)): *Promise‹[EntityResponse](entityresponse.md)‹››*
-
-*Defined in [src/app/controllers/department.controller.ts:62](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L62)*
+_Defined in [src/app/controllers/department.controller.ts:34](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L34)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
+| Name      | Type                                         |
+| --------- | -------------------------------------------- |
+| `options` | [IQueryOptions](../interfaces/iqueryoptions) |
 
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)‹››*
+**Returns:** _Promise‹[EntityResponse](entityresponse)›_
 
-___
+---
 
-###  put
+### getOne
 
-▸ **put**(`id`: number, `department`: [Department](department.md)): *Promise‹[EntityResponse](entityresponse.md)‹››*
+▸ **getOne**(`id`: number): _Promise‹[EntityResponse](entityresponse)›_
 
-*Defined in [src/app/controllers/department.controller.ts:74](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L74)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`id` | number |
-`department` | [Department](department.md) |
-
-**Returns:** *Promise‹[EntityResponse](entityresponse.md)‹››*
-
-___
-
-###  remove
-
-▸ **remove**(`id`: number): *Promise‹[BooleanResponse](booleanresponse.md)‹››*
-
-*Defined in [src/app/controllers/department.controller.ts:86](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L86)*
+_Defined in [src/app/controllers/department.controller.ts:55](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L55)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id` | number |
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
 
-**Returns:** *Promise‹[BooleanResponse](booleanresponse.md)‹››*
+**Returns:** _Promise‹[EntityResponse](entityresponse)›_
+
+---
+
+### post
+
+▸ **post**(`department`: [Department](department)): _Promise‹[EntityResponse](entityresponse)‹››_
+
+_Defined in [src/app/controllers/department.controller.ts:62](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L62)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[EntityResponse](entityresponse)‹››_
+
+---
+
+### put
+
+▸ **put**(`id`: number, `department`: [Department](department)): _Promise‹[EntityResponse](entityresponse)‹››_
+
+_Defined in [src/app/controllers/department.controller.ts:74](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L74)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `id`         | number                   |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[EntityResponse](entityresponse)‹››_
+
+---
+
+### remove
+
+▸ **remove**(`id`: number): _Promise‹[BooleanResponse](booleanresponse)‹››_
+
+_Defined in [src/app/controllers/department.controller.ts:86](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/controllers/department.controller.ts#L86)_
+
+**Parameters:**
+
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
+
+**Returns:** _Promise‹[BooleanResponse](booleanresponse)‹››_

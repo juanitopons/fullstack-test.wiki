@@ -1,21 +1,21 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [IEntityCheckRelatonOptions](ientitycheckrelatonoptions.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [IEntityCheckRelatonOptions](ientitycheckrelatonoptions)
 
 # Interface: IEntityCheckRelatonOptions
 
 ## Hierarchy
 
-* **IEntityCheckRelatonOptions**
+- **IEntityCheckRelatonOptions**
 
 ## Index
 
 ### Properties
 
-* [ownEntity](ientitycheckrelatonoptions.md#ownentity)
+- [ownEntity](ientitycheckrelatonoptions#ownentity)
 
 ## Properties
 
-###  ownEntity
+### ownEntity
 
-• **ownEntity**: *boolean*
+• **ownEntity**: _boolean_
 
-*Defined in [src/app/interfaces/controller.interface.ts:27](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L27)*
+_Defined in [src/app/interfaces/controller.interface.ts:27](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L27)_

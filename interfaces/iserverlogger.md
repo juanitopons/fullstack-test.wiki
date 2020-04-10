@@ -1,125 +1,125 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [IServerLogger](iserverlogger.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [IServerLogger](iserverlogger)
 
 # Interface: IServerLogger
 
 ## Hierarchy
 
-* **IServerLogger**
+- **IServerLogger**
 
 ## Implemented by
 
-* [ServerLogger](../classes/serverlogger.md)
+- [ServerLogger](../classes/serverlogger)
 
 ## Index
 
 ### Methods
 
-* [cron](iserverlogger.md#cron)
-* [db](iserverlogger.md#db)
-* [debug](iserverlogger.md#debug)
-* [error](iserverlogger.md#error)
-* [info](iserverlogger.md#info)
-* [warn](iserverlogger.md#warn)
+- [cron](iserverlogger#cron)
+- [db](iserverlogger#db)
+- [debug](iserverlogger#debug)
+- [error](iserverlogger#error)
+- [info](iserverlogger#info)
+- [warn](iserverlogger#warn)
 
 ## Methods
 
-###  cron
+### cron
 
-▸ **cron**(`cronJobParams`: [ICustomCronJobParams](icustomcronjobparams.md), `message`: string, ...`args`: any[]): *void*
+▸ **cron**(`cronJobParams`: [ICustomCronJobParams](icustomcronjobparams), `message`: string, ...`args`: any[]): _void_
 
-*Defined in [src/helpers/logger.ts:89](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L89)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`cronJobParams` | [ICustomCronJobParams](icustomcronjobparams.md) |
-`message` | string |
-`...args` | any[] |
-
-**Returns:** *void*
-
-___
-
-###  db
-
-▸ **db**(`message`: any, ...`args`: any[]): *void*
-
-*Defined in [src/helpers/logger.ts:94](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L94)*
+_Defined in [src/helpers/logger.ts:89](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L89)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name            | Type                                         |
+| --------------- | -------------------------------------------- |
+| `cronJobParams` | [ICustomCronJobParams](icustomcronjobparams) |
+| `message`       | string                                       |
+| `...args`       | any[]                                        |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  debug
+### db
 
-▸ **debug**(`message`: any, ...`args`: any[]): *void*
+▸ **db**(`message`: any, ...`args`: any[]): _void_
 
-*Defined in [src/helpers/logger.ts:96](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L96)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
-
-**Returns:** *void*
-
-___
-
-###  error
-
-▸ **error**(`message`: any, ...`args`: any[]): *void*
-
-*Defined in [src/helpers/logger.ts:98](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L98)*
+_Defined in [src/helpers/logger.ts:94](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L94)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** _void_
 
-___
+---
 
-###  info
+### debug
 
-▸ **info**(`message`: any, ...`args`: any[]): *void*
+▸ **debug**(`message`: any, ...`args`: any[]): _void_
 
-*Defined in [src/helpers/logger.ts:95](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L95)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
-
-**Returns:** *void*
-
-___
-
-###  warn
-
-▸ **warn**(`message`: any, ...`args`: any[]): *void*
-
-*Defined in [src/helpers/logger.ts:97](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L97)*
+_Defined in [src/helpers/logger.ts:96](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L96)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`message` | any |
-`...args` | any[] |
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** _void_
+
+---
+
+### error
+
+▸ **error**(`message`: any, ...`args`: any[]): _void_
+
+_Defined in [src/helpers/logger.ts:98](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L98)_
+
+**Parameters:**
+
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
+
+**Returns:** _void_
+
+---
+
+### info
+
+▸ **info**(`message`: any, ...`args`: any[]): _void_
+
+_Defined in [src/helpers/logger.ts:95](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L95)_
+
+**Parameters:**
+
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
+
+**Returns:** _void_
+
+---
+
+### warn
+
+▸ **warn**(`message`: any, ...`args`: any[]): _void_
+
+_Defined in [src/helpers/logger.ts:97](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/helpers/logger.ts#L97)_
+
+**Parameters:**
+
+| Name      | Type  |
+| --------- | ----- |
+| `message` | any   |
+| `...args` | any[] |
+
+**Returns:** _void_

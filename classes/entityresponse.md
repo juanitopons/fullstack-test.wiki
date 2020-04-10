@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [EntityResponse](entityresponse.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [EntityResponse](entityresponse)
 
 # Class: EntityResponse
 
 ## Hierarchy
 
-* [ApiResponse](apiresponse.md)‹[[CoreEntity](coreentity.md)[]] | [Map‹any, [CoreEntity](coreentity.md)[]›, string]›
+- [ApiResponse](apiresponse)‹[[CoreEntity](coreentity)[]] | [Map‹any, [CoreEntity](coreentity)[]›, string]›
 
   ↳ **EntityResponse**
 
@@ -12,44 +12,44 @@
 
 ### Constructors
 
-* [constructor](entityresponse.md#constructor)
+- [constructor](entityresponse#constructor)
 
 ### Properties
 
-* [count](entityresponse.md#count)
-* [data](entityresponse.md#data)
+- [count](entityresponse#count)
+- [data](entityresponse#data)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new EntityResponse**(`data`: any, `count`: number): *[EntityResponse](entityresponse.md)*
+\+ **new EntityResponse**(`data`: any, `count`: number): _[EntityResponse](entityresponse)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L56)*
+_Defined in [src/app/interfaces/controller.interface.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L56)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`data` | any |
-`count` | number |
+| Name    | Type   |
+| ------- | ------ |
+| `data`  | any    |
+| `count` | number |
 
-**Returns:** *[EntityResponse](entityresponse.md)*
+**Returns:** _[EntityResponse](entityresponse)_
 
 ## Properties
 
-###  count
+### count
 
-• **count**: *number*
+• **count**: _number_
 
-*Defined in [src/app/interfaces/controller.interface.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L56)*
+_Defined in [src/app/interfaces/controller.interface.ts:56](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L56)_
 
-___
+---
 
-###  data
+### data
 
-• **data**: *[[CoreEntity](coreentity.md)[]] | [Map‹any, [CoreEntity](coreentity.md)[]›, string]*
+• **data**: _[[CoreEntity](coreentity)[]] | [Map‹any, [CoreEntity](coreentity)[]›, string]_
 
-*Inherited from [ApiResponse](apiresponse.md).[data](apiresponse.md#data)*
+_Inherited from [ApiResponse](apiresponse).[data](apiresponse#data)_
 
-*Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)*
+_Defined in [src/app/interfaces/controller.interface.ts:35](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L35)_

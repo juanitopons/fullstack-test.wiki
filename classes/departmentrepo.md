@@ -1,10 +1,10 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [DepartmentRepo](departmentrepo.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [DepartmentRepo](departmentrepo)
 
 # Class: DepartmentRepo
 
 ## Hierarchy
 
-* Repository‹[Department](department.md)›
+- Repository‹[Department](department)›
 
   ↳ **DepartmentRepo**
 
@@ -12,89 +12,89 @@
 
 ### Properties
 
-* [manager](departmentrepo.md#manager)
-* [metadata](departmentrepo.md#metadata)
-* [queryRunner](departmentrepo.md#optional-queryrunner)
-* [target](departmentrepo.md#target)
+- [manager](departmentrepo#manager)
+- [metadata](departmentrepo#metadata)
+- [queryRunner](departmentrepo#optional-queryrunner)
+- [target](departmentrepo#target)
 
 ### Methods
 
-* [clear](departmentrepo.md#clear)
-* [count](departmentrepo.md#count)
-* [create](departmentrepo.md#create)
-* [createQueryBuilder](departmentrepo.md#createquerybuilder)
-* [decrement](departmentrepo.md#decrement)
-* [delete](departmentrepo.md#delete)
-* [editMany](departmentrepo.md#editmany)
-* [editOne](departmentrepo.md#editone)
-* [find](departmentrepo.md#find)
-* [findAndCount](departmentrepo.md#findandcount)
-* [findByIds](departmentrepo.md#findbyids)
-* [findOne](departmentrepo.md#findone)
-* [findOneOrFail](departmentrepo.md#findoneorfail)
-* [getAll](departmentrepo.md#getall)
-* [getById](departmentrepo.md#getbyid)
-* [getId](departmentrepo.md#getid)
-* [hasId](departmentrepo.md#hasid)
-* [increment](departmentrepo.md#increment)
-* [insert](departmentrepo.md#insert)
-* [insertMany](departmentrepo.md#insertmany)
-* [insertOne](departmentrepo.md#insertone)
-* [merge](departmentrepo.md#merge)
-* [preload](departmentrepo.md#preload)
-* [query](departmentrepo.md#query)
-* [recover](departmentrepo.md#recover)
-* [remove](departmentrepo.md#remove)
-* [removeById](departmentrepo.md#removebyid)
-* [restore](departmentrepo.md#restore)
-* [save](departmentrepo.md#save)
-* [softDelete](departmentrepo.md#softdelete)
-* [softRemove](departmentrepo.md#softremove)
-* [update](departmentrepo.md#update)
+- [clear](departmentrepo#clear)
+- [count](departmentrepo#count)
+- [create](departmentrepo#create)
+- [createQueryBuilder](departmentrepo#createquerybuilder)
+- [decrement](departmentrepo#decrement)
+- [delete](departmentrepo#delete)
+- [editMany](departmentrepo#editmany)
+- [editOne](departmentrepo#editone)
+- [find](departmentrepo#find)
+- [findAndCount](departmentrepo#findandcount)
+- [findByIds](departmentrepo#findbyids)
+- [findOne](departmentrepo#findone)
+- [findOneOrFail](departmentrepo#findoneorfail)
+- [getAll](departmentrepo#getall)
+- [getById](departmentrepo#getbyid)
+- [getId](departmentrepo#getid)
+- [hasId](departmentrepo#hasid)
+- [increment](departmentrepo#increment)
+- [insert](departmentrepo#insert)
+- [insertMany](departmentrepo#insertmany)
+- [insertOne](departmentrepo#insertone)
+- [merge](departmentrepo#merge)
+- [preload](departmentrepo#preload)
+- [query](departmentrepo#query)
+- [recover](departmentrepo#recover)
+- [remove](departmentrepo#remove)
+- [removeById](departmentrepo#removebyid)
+- [restore](departmentrepo#restore)
+- [save](departmentrepo#save)
+- [softDelete](departmentrepo#softdelete)
+- [softRemove](departmentrepo#softremove)
+- [update](departmentrepo#update)
 
 ## Properties
 
-###  manager
+### manager
 
-• **manager**: *EntityManager*
+• **manager**: _EntityManager_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[manager](departmentrepo.md#manager)*
+_Inherited from [DepartmentRepo](departmentrepo).[manager](departmentrepo#manager)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:24
 
 Entity Manager used by this repository.
 
-___
+---
 
-###  metadata
+### metadata
 
-• **metadata**: *EntityMetadata*
+• **metadata**: _EntityMetadata_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[metadata](departmentrepo.md#metadata)*
+_Inherited from [DepartmentRepo](departmentrepo).[metadata](departmentrepo#metadata)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:28
 
 Entity metadata of the entity current repository manages.
 
-___
+---
 
 ### `Optional` queryRunner
 
-• **queryRunner**? : *QueryRunner*
+• **queryRunner**? : _QueryRunner_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[queryRunner](departmentrepo.md#optional-queryrunner)*
+_Inherited from [DepartmentRepo](departmentrepo).[queryRunner](departmentrepo#optional-queryrunner)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:32
 
 Query runner provider used for this repository.
 
-___
+---
 
-###  target
+### target
 
-• **target**: *Function | string*
+• **target**: _Function | string_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[target](departmentrepo.md#target)*
+_Inherited from [DepartmentRepo](departmentrepo).[target](departmentrepo#target)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:42
 
@@ -104,11 +104,11 @@ then it returns a name of that schema instead.
 
 ## Methods
 
-###  clear
+### clear
 
-▸ **clear**(): *Promise‹void›*
+▸ **clear**(): _Promise‹void›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[clear](departmentrepo.md#clear)*
+_Inherited from [DepartmentRepo](departmentrepo).[clear](departmentrepo#clear)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:260
 
@@ -118,15 +118,15 @@ Note: this method uses TRUNCATE and may not work as you expect in transactions o
 
 **`see`** https://stackoverflow.com/a/5972738/925151
 
-**Returns:** *Promise‹void›*
+**Returns:** _Promise‹void›_
 
-___
+---
 
-###  count
+### count
 
-▸ **count**(`options?`: FindManyOptions‹[Department](department.md)›): *Promise‹number›*
+▸ **count**(`options?`: FindManyOptions‹[Department](department)›): _Promise‹number›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[count](departmentrepo.md#count)*
+_Inherited from [DepartmentRepo](departmentrepo).[count](departmentrepo#count)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:190
 
@@ -134,15 +134,15 @@ Counts entities that match given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options?` | FindManyOptions‹[Department](department.md)› |
+| Name       | Type                                      |
+| ---------- | ----------------------------------------- |
+| `options?` | FindManyOptions‹[Department](department)› |
 
-**Returns:** *Promise‹number›*
+**Returns:** _Promise‹number›_
 
-▸ **count**(`conditions?`: FindConditions‹[Department](department.md)›): *Promise‹number›*
+▸ **count**(`conditions?`: FindConditions‹[Department](department)›): _Promise‹number›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[count](departmentrepo.md#count)*
+_Inherited from [DepartmentRepo](departmentrepo).[count](departmentrepo#count)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:194
 
@@ -150,29 +150,29 @@ Counts entities that match given conditions.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions?` | FindConditions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `conditions?` | FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹number›*
+**Returns:** _Promise‹number›_
 
-___
+---
 
-###  create
+### create
 
-▸ **create**(): *[Department](department.md)*
+▸ **create**(): _[Department](department)_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[create](departmentrepo.md#create)*
+_Inherited from [DepartmentRepo](departmentrepo).[create](departmentrepo#create)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:55
 
 Creates a new entity instance.
 
-**Returns:** *[Department](department.md)*
+**Returns:** _[Department](department)_
 
-▸ **create**(`entityLikeArray`: DeepPartial‹[Department](department.md)›[]): *[Department](department.md)[]*
+▸ **create**(`entityLikeArray`: DeepPartial‹[Department](department)›[]): _[Department](department)[]_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[create](departmentrepo.md#create)*
+_Inherited from [DepartmentRepo](departmentrepo).[create](departmentrepo#create)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:60
 
@@ -181,15 +181,15 @@ Note that it copies only properties that present in entity schema.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entityLikeArray` | DeepPartial‹[Department](department.md)›[] |
+| Name              | Type                                    |
+| ----------------- | --------------------------------------- |
+| `entityLikeArray` | DeepPartial‹[Department](department)›[] |
 
-**Returns:** *[Department](department.md)[]*
+**Returns:** _[Department](department)[]_
 
-▸ **create**(`entityLike`: DeepPartial‹[Department](department.md)›): *[Department](department.md)*
+▸ **create**(`entityLike`: DeepPartial‹[Department](department)›): _[Department](department)_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[create](departmentrepo.md#create)*
+_Inherited from [DepartmentRepo](departmentrepo).[create](departmentrepo#create)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:65
 
@@ -198,19 +198,19 @@ Note that it copies only properties that present in entity schema.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entityLike` | DeepPartial‹[Department](department.md)› |
+| Name         | Type                                  |
+| ------------ | ------------------------------------- |
+| `entityLike` | DeepPartial‹[Department](department)› |
 
-**Returns:** *[Department](department.md)*
+**Returns:** _[Department](department)_
 
-___
+---
 
-###  createQueryBuilder
+### createQueryBuilder
 
-▸ **createQueryBuilder**(`alias?`: string, `queryRunner?`: QueryRunner): *SelectQueryBuilder‹[Department](department.md)›*
+▸ **createQueryBuilder**(`alias?`: string, `queryRunner?`: QueryRunner): _SelectQueryBuilder‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[createQueryBuilder](departmentrepo.md#createquerybuilder)*
+_Inherited from [DepartmentRepo](departmentrepo).[createQueryBuilder](departmentrepo#createquerybuilder)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:36
 
@@ -218,20 +218,20 @@ Creates a new query builder that can be used to build a sql query.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`alias?` | string |
-`queryRunner?` | QueryRunner |
+| Name           | Type        |
+| -------------- | ----------- |
+| `alias?`       | string      |
+| `queryRunner?` | QueryRunner |
 
-**Returns:** *SelectQueryBuilder‹[Department](department.md)›*
+**Returns:** _SelectQueryBuilder‹[Department](department)›_
 
-___
+---
 
-###  decrement
+### decrement
 
-▸ **decrement**(`conditions`: FindConditions‹[Department](department.md)›, `propertyPath`: string, `value`: number | string): *Promise‹UpdateResult›*
+▸ **decrement**(`conditions`: FindConditions‹[Department](department)›, `propertyPath`: string, `value`: number | string): _Promise‹UpdateResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[decrement](departmentrepo.md#decrement)*
+_Inherited from [DepartmentRepo](departmentrepo).[decrement](departmentrepo#decrement)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:268
 
@@ -239,21 +239,21 @@ Decrements some column by provided value of the entities matched given condition
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions` | FindConditions‹[Department](department.md)› |
-`propertyPath` | string |
-`value` | number &#124; string |
+| Name           | Type                                     |
+| -------------- | ---------------------------------------- |
+| `conditions`   | FindConditions‹[Department](department)› |
+| `propertyPath` | string                                   |
+| `value`        | number &#124; string                     |
 
-**Returns:** *Promise‹UpdateResult›*
+**Returns:** _Promise‹UpdateResult›_
 
-___
+---
 
-###  delete
+### delete
 
-▸ **delete**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department.md)›): *Promise‹DeleteResult›*
+▸ **delete**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department)›): _Promise‹DeleteResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[delete](departmentrepo.md#delete)*
+_Inherited from [DepartmentRepo](departmentrepo).[delete](departmentrepo#delete)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:172
 
@@ -264,51 +264,51 @@ Does not check if entity exist in the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department.md)› |
+| Name       | Type                                                                                                                                                             |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹DeleteResult›*
+**Returns:** _Promise‹DeleteResult›_
 
-___
+---
 
-###  editMany
+### editMany
 
-▸ **editMany**(`departments`: [Department](department.md)[]): *Promise‹[Department](department.md)[]›*
+▸ **editMany**(`departments`: [Department](department)[]): _Promise‹[Department](department)[]›_
 
-*Defined in [src/database/repository/department.repository.ts:32](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L32)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`departments` | [Department](department.md)[] |
-
-**Returns:** *Promise‹[Department](department.md)[]›*
-
-___
-
-###  editOne
-
-▸ **editOne**(`department`: [Department](department.md)): *Promise‹[Department](department.md)›*
-
-*Defined in [src/database/repository/department.repository.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L28)*
+_Defined in [src/database/repository/department.repository.ts:32](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L32)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `departments` | [Department](department)[] |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-___
+---
 
-###  find
+### editOne
 
-▸ **find**(`options?`: FindManyOptions‹[Department](department.md)›): *Promise‹[Department](department.md)[]›*
+▸ **editOne**(`department`: [Department](department)): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[find](departmentrepo.md#find)*
+_Defined in [src/database/repository/department.repository.ts:28](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L28)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[Department](department)›_
+
+---
+
+### find
+
+▸ **find**(`options?`: FindManyOptions‹[Department](department)›): _Promise‹[Department](department)[]›_
+
+_Inherited from [DepartmentRepo](departmentrepo).[find](departmentrepo#find)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:198
 
@@ -316,15 +316,15 @@ Finds entities that match given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options?` | FindManyOptions‹[Department](department.md)› |
+| Name       | Type                                      |
+| ---------- | ----------------------------------------- |
+| `options?` | FindManyOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-▸ **find**(`conditions?`: FindConditions‹[Department](department.md)›): *Promise‹[Department](department.md)[]›*
+▸ **find**(`conditions?`: FindConditions‹[Department](department)›): _Promise‹[Department](department)[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[find](departmentrepo.md#find)*
+_Inherited from [DepartmentRepo](departmentrepo).[find](departmentrepo#find)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:202
 
@@ -332,19 +332,19 @@ Finds entities that match given conditions.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions?` | FindConditions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `conditions?` | FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-___
+---
 
-###  findAndCount
+### findAndCount
 
-▸ **findAndCount**(`options?`: FindManyOptions‹[Department](department.md)›): *Promise‹[[Department](department.md)[], number]›*
+▸ **findAndCount**(`options?`: FindManyOptions‹[Department](department)›): _Promise‹[[Department](department)[], number]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findAndCount](departmentrepo.md#findandcount)*
+_Inherited from [DepartmentRepo](departmentrepo).[findAndCount](departmentrepo#findandcount)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:208
 
@@ -354,15 +354,15 @@ but ignores pagination settings (from and take options).
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options?` | FindManyOptions‹[Department](department.md)› |
+| Name       | Type                                      |
+| ---------- | ----------------------------------------- |
+| `options?` | FindManyOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[[Department](department.md)[], number]›*
+**Returns:** _Promise‹[[Department](department)[], number]›_
 
-▸ **findAndCount**(`conditions?`: FindConditions‹[Department](department.md)›): *Promise‹[[Department](department.md)[], number]›*
+▸ **findAndCount**(`conditions?`: FindConditions‹[Department](department)›): _Promise‹[[Department](department)[], number]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findAndCount](departmentrepo.md#findandcount)*
+_Inherited from [DepartmentRepo](departmentrepo).[findAndCount](departmentrepo#findandcount)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:214
 
@@ -372,19 +372,19 @@ but ignores pagination settings (from and take options).
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions?` | FindConditions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `conditions?` | FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹[[Department](department.md)[], number]›*
+**Returns:** _Promise‹[[Department](department)[], number]›_
 
-___
+---
 
-###  findByIds
+### findByIds
 
-▸ **findByIds**(`ids`: any[], `options?`: FindManyOptions‹[Department](department.md)›): *Promise‹[Department](department.md)[]›*
+▸ **findByIds**(`ids`: any[], `options?`: FindManyOptions‹[Department](department)›): _Promise‹[Department](department)[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findByIds](departmentrepo.md#findbyids)*
+_Inherited from [DepartmentRepo](departmentrepo).[findByIds](departmentrepo#findbyids)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:219
 
@@ -393,16 +393,16 @@ Optionally find options can be applied.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`ids` | any[] |
-`options?` | FindManyOptions‹[Department](department.md)› |
+| Name       | Type                                      |
+| ---------- | ----------------------------------------- |
+| `ids`      | any[]                                     |
+| `options?` | FindManyOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-▸ **findByIds**(`ids`: any[], `conditions?`: FindConditions‹[Department](department.md)›): *Promise‹[Department](department.md)[]›*
+▸ **findByIds**(`ids`: any[], `conditions?`: FindConditions‹[Department](department)›): _Promise‹[Department](department)[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findByIds](departmentrepo.md#findbyids)*
+_Inherited from [DepartmentRepo](departmentrepo).[findByIds](departmentrepo#findbyids)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:224
 
@@ -411,20 +411,20 @@ Optionally conditions can be applied.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`ids` | any[] |
-`conditions?` | FindConditions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `ids`         | any[]                                    |
+| `conditions?` | FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-___
+---
 
-###  findOne
+### findOne
 
-▸ **findOne**(`id?`: string | number | Date | ObjectID, `options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md) | undefined›*
+▸ **findOne**(`id?`: string | number | Date | ObjectID, `options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department) | undefined›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOne](departmentrepo.md#findone)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOne](departmentrepo#findone)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:228
 
@@ -432,16 +432,16 @@ Finds first entity that matches given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id?` | string &#124; number &#124; Date &#124; ObjectID |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name       | Type                                             |
+| ---------- | ------------------------------------------------ |
+| `id?`      | string &#124; number &#124; Date &#124; ObjectID |
+| `options?` | FindOneOptions‹[Department](department)›         |
 
-**Returns:** *Promise‹[Department](department.md) | undefined›*
+**Returns:** _Promise‹[Department](department) | undefined›_
 
-▸ **findOne**(`options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md) | undefined›*
+▸ **findOne**(`options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department) | undefined›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOne](departmentrepo.md#findone)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOne](departmentrepo#findone)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:232
 
@@ -449,15 +449,15 @@ Finds first entity that matches given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name       | Type                                     |
+| ---------- | ---------------------------------------- |
+| `options?` | FindOneOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md) | undefined›*
+**Returns:** _Promise‹[Department](department) | undefined›_
 
-▸ **findOne**(`conditions?`: FindConditions‹[Department](department.md)›, `options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md) | undefined›*
+▸ **findOne**(`conditions?`: FindConditions‹[Department](department)›, `options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department) | undefined›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOne](departmentrepo.md#findone)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOne](departmentrepo#findone)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:236
 
@@ -465,20 +465,20 @@ Finds first entity that matches given conditions.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions?` | FindConditions‹[Department](department.md)› |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `conditions?` | FindConditions‹[Department](department)› |
+| `options?`    | FindOneOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md) | undefined›*
+**Returns:** _Promise‹[Department](department) | undefined›_
 
-___
+---
 
-###  findOneOrFail
+### findOneOrFail
 
-▸ **findOneOrFail**(`id?`: string | number | Date | ObjectID, `options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md)›*
+▸ **findOneOrFail**(`id?`: string | number | Date | ObjectID, `options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOneOrFail](departmentrepo.md#findoneorfail)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOneOrFail](departmentrepo#findoneorfail)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:240
 
@@ -486,16 +486,16 @@ Finds first entity that matches given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id?` | string &#124; number &#124; Date &#124; ObjectID |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name       | Type                                             |
+| ---------- | ------------------------------------------------ |
+| `id?`      | string &#124; number &#124; Date &#124; ObjectID |
+| `options?` | FindOneOptions‹[Department](department)›         |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)›_
 
-▸ **findOneOrFail**(`options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md)›*
+▸ **findOneOrFail**(`options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOneOrFail](departmentrepo.md#findoneorfail)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOneOrFail](departmentrepo#findoneorfail)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:244
 
@@ -503,15 +503,15 @@ Finds first entity that matches given options.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name       | Type                                     |
+| ---------- | ---------------------------------------- |
+| `options?` | FindOneOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)›_
 
-▸ **findOneOrFail**(`conditions?`: FindConditions‹[Department](department.md)›, `options?`: FindOneOptions‹[Department](department.md)›): *Promise‹[Department](department.md)›*
+▸ **findOneOrFail**(`conditions?`: FindConditions‹[Department](department)›, `options?`: FindOneOptions‹[Department](department)›): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[findOneOrFail](departmentrepo.md#findoneorfail)*
+_Inherited from [DepartmentRepo](departmentrepo).[findOneOrFail](departmentrepo#findoneorfail)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:248
 
@@ -519,52 +519,52 @@ Finds first entity that matches given conditions.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions?` | FindConditions‹[Department](department.md)› |
-`options?` | FindOneOptions‹[Department](department.md)› |
+| Name          | Type                                     |
+| ------------- | ---------------------------------------- |
+| `conditions?` | FindConditions‹[Department](department)› |
+| `options?`    | FindOneOptions‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)›_
 
-___
+---
 
-###  getAll
+### getAll
 
-▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions.md)): *Promise‹[[Department](department.md)[], number]›*
+▸ **getAll**(`options`: [IQueryOptions](../interfaces/iqueryoptions)): _Promise‹[[Department](department)[], number]›_
 
-*Defined in [src/database/repository/department.repository.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L11)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`options` | [IQueryOptions](../interfaces/iqueryoptions.md) |
-
-**Returns:** *Promise‹[[Department](department.md)[], number]›*
-
-___
-
-###  getById
-
-▸ **getById**(`id`: number): *Promise‹[Department](department.md)›*
-
-*Defined in [src/database/repository/department.repository.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L16)*
+_Defined in [src/database/repository/department.repository.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L11)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`id` | number |
+| Name      | Type                                         |
+| --------- | -------------------------------------------- |
+| `options` | [IQueryOptions](../interfaces/iqueryoptions) |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[[Department](department)[], number]›_
 
-___
+---
 
-###  getId
+### getById
 
-▸ **getId**(`entity`: [Department](department.md)): *any*
+▸ **getById**(`id`: number): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[getId](departmentrepo.md#getid)*
+_Defined in [src/database/repository/department.repository.ts:16](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L16)_
+
+**Parameters:**
+
+| Name | Type   |
+| ---- | ------ |
+| `id` | number |
+
+**Returns:** _Promise‹[Department](department)›_
+
+---
+
+### getId
+
+▸ **getId**(`entity`: [Department](department)): _any_
+
+_Inherited from [DepartmentRepo](departmentrepo).[getId](departmentrepo#getid)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:51
 
@@ -572,19 +572,19 @@ Gets entity mixed id.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | [Department](department.md) |
+| Name     | Type                     |
+| -------- | ------------------------ |
+| `entity` | [Department](department) |
 
-**Returns:** *any*
+**Returns:** _any_
 
-___
+---
 
-###  hasId
+### hasId
 
-▸ **hasId**(`entity`: [Department](department.md)): *boolean*
+▸ **hasId**(`entity`: [Department](department)): _boolean_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[hasId](departmentrepo.md#hasid)*
+_Inherited from [DepartmentRepo](departmentrepo).[hasId](departmentrepo#hasid)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:47
 
@@ -593,19 +593,19 @@ If entity composite compose ids, it will check them all.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | [Department](department.md) |
+| Name     | Type                     |
+| -------- | ------------------------ |
+| `entity` | [Department](department) |
 
-**Returns:** *boolean*
+**Returns:** _boolean_
 
-___
+---
 
-###  increment
+### increment
 
-▸ **increment**(`conditions`: FindConditions‹[Department](department.md)›, `propertyPath`: string, `value`: number | string): *Promise‹UpdateResult›*
+▸ **increment**(`conditions`: FindConditions‹[Department](department)›, `propertyPath`: string, `value`: number | string): _Promise‹UpdateResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[increment](departmentrepo.md#increment)*
+_Inherited from [DepartmentRepo](departmentrepo).[increment](departmentrepo#increment)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:264
 
@@ -613,21 +613,21 @@ Increments some column by provided value of the entities matched given condition
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`conditions` | FindConditions‹[Department](department.md)› |
-`propertyPath` | string |
-`value` | number &#124; string |
+| Name           | Type                                     |
+| -------------- | ---------------------------------------- |
+| `conditions`   | FindConditions‹[Department](department)› |
+| `propertyPath` | string                                   |
+| `value`        | number &#124; string                     |
 
-**Returns:** *Promise‹UpdateResult›*
+**Returns:** _Promise‹UpdateResult›_
 
-___
+---
 
-###  insert
+### insert
 
-▸ **insert**(`entity`: QueryDeepPartialEntity‹[Department](department.md)› | Array): *Promise‹InsertResult›*
+▸ **insert**(`entity`: QueryDeepPartialEntity‹[Department](department)› | Array): _Promise‹InsertResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[insert](departmentrepo.md#insert)*
+_Inherited from [DepartmentRepo](departmentrepo).[insert](departmentrepo#insert)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:158
 
@@ -638,51 +638,51 @@ Does not check if entity exist in the database, so query will fail if duplicate 
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | QueryDeepPartialEntity‹[Department](department.md)› &#124; Array |
+| Name     | Type                                                          |
+| -------- | ------------------------------------------------------------- |
+| `entity` | QueryDeepPartialEntity‹[Department](department)› &#124; Array |
 
-**Returns:** *Promise‹InsertResult›*
+**Returns:** _Promise‹InsertResult›_
 
-___
+---
 
-###  insertMany
+### insertMany
 
-▸ **insertMany**(`departments`: [Department](department.md)[]): *Promise‹[Department](department.md)[]›*
+▸ **insertMany**(`departments`: [Department](department)[]): _Promise‹[Department](department)[]›_
 
-*Defined in [src/database/repository/department.repository.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L24)*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`departments` | [Department](department.md)[] |
-
-**Returns:** *Promise‹[Department](department.md)[]›*
-
-___
-
-###  insertOne
-
-▸ **insertOne**(`department`: [Department](department.md)): *Promise‹[Department](department.md)›*
-
-*Defined in [src/database/repository/department.repository.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L20)*
+_Defined in [src/database/repository/department.repository.ts:24](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L24)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
+| Name          | Type                       |
+| ------------- | -------------------------- |
+| `departments` | [Department](department)[] |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-___
+---
 
-###  merge
+### insertOne
 
-▸ **merge**(`mergeIntoEntity`: [Department](department.md), ...`entityLikes`: DeepPartial‹[Department](department.md)›[]): *[Department](department.md)*
+▸ **insertOne**(`department`: [Department](department)): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[merge](departmentrepo.md#merge)*
+_Defined in [src/database/repository/department.repository.ts:20](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L20)_
+
+**Parameters:**
+
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
+
+**Returns:** _Promise‹[Department](department)›_
+
+---
+
+### merge
+
+▸ **merge**(`mergeIntoEntity`: [Department](department), ...`entityLikes`: DeepPartial‹[Department](department)›[]): _[Department](department)_
+
+_Inherited from [DepartmentRepo](departmentrepo).[merge](departmentrepo#merge)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:69
 
@@ -690,20 +690,20 @@ Merges multiple entities (or entity-like objects) into a given entity.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`mergeIntoEntity` | [Department](department.md) |
-`...entityLikes` | DeepPartial‹[Department](department.md)›[] |
+| Name              | Type                                    |
+| ----------------- | --------------------------------------- |
+| `mergeIntoEntity` | [Department](department)                |
+| `...entityLikes`  | DeepPartial‹[Department](department)›[] |
 
-**Returns:** *[Department](department.md)*
+**Returns:** _[Department](department)_
 
-___
+---
 
-###  preload
+### preload
 
-▸ **preload**(`entityLike`: DeepPartial‹[Department](department.md)›): *Promise‹[Department](department.md) | undefined›*
+▸ **preload**(`entityLike`: DeepPartial‹[Department](department)›): _Promise‹[Department](department) | undefined›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[preload](departmentrepo.md#preload)*
+_Inherited from [DepartmentRepo](departmentrepo).[preload](departmentrepo#preload)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:79
 
@@ -717,19 +717,19 @@ Returns undefined if entity with given id was not found.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entityLike` | DeepPartial‹[Department](department.md)› |
+| Name         | Type                                  |
+| ------------ | ------------------------------------- |
+| `entityLike` | DeepPartial‹[Department](department)› |
 
-**Returns:** *Promise‹[Department](department.md) | undefined›*
+**Returns:** _Promise‹[Department](department) | undefined›_
 
-___
+---
 
-###  query
+### query
 
-▸ **query**(`query`: string, `parameters?`: any[]): *Promise‹any›*
+▸ **query**(`query`: string, `parameters?`: any[]): _Promise‹any›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[query](departmentrepo.md#query)*
+_Inherited from [DepartmentRepo](departmentrepo).[query](departmentrepo#query)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:253
 
@@ -738,20 +738,20 @@ Raw query execution is supported only by relational databases (MongoDB is not su
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`query` | string |
-`parameters?` | any[] |
+| Name          | Type   |
+| ------------- | ------ |
+| `query`       | string |
+| `parameters?` | any[]  |
 
-**Returns:** *Promise‹any›*
+**Returns:** _Promise‹any›_
 
-___
+---
 
-###  recover
+### recover
 
-▸ **recover**<**T**>(`entities`: T[], `options`: SaveOptions & object): *Promise‹T[]›*
+▸ **recover**<**T**>(`entities`: T[], `options`: SaveOptions & object): _Promise‹T[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[recover](departmentrepo.md#recover)*
+_Inherited from [DepartmentRepo](departmentrepo).[recover](departmentrepo#recover)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:135
 
@@ -759,20 +759,20 @@ Recovers all given entities in the database.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options` | SaveOptions & object |
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `entities` | T[]                  |
+| `options`  | SaveOptions & object |
 
-**Returns:** *Promise‹T[]›*
+**Returns:** _Promise‹T[]›_
 
-▸ **recover**<**T**>(`entities`: T[], `options?`: SaveOptions): *Promise‹T & Entity[]›*
+▸ **recover**<**T**>(`entities`: T[], `options?`: SaveOptions): _Promise‹T & Entity[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[recover](departmentrepo.md#recover)*
+_Inherited from [DepartmentRepo](departmentrepo).[recover](departmentrepo#recover)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:141
 
@@ -780,20 +780,20 @@ Recovers all given entities in the database.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entities` | T[]         |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & Entity[]›*
+**Returns:** _Promise‹T & Entity[]›_
 
-▸ **recover**<**T**>(`entity`: T, `options`: SaveOptions & object): *Promise‹T›*
+▸ **recover**<**T**>(`entity`: T, `options`: SaveOptions & object): _Promise‹T›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[recover](departmentrepo.md#recover)*
+_Inherited from [DepartmentRepo](departmentrepo).[recover](departmentrepo#recover)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:145
 
@@ -801,20 +801,20 @@ Recovers a given entity in the database.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options` | SaveOptions & object |
+| Name      | Type                 |
+| --------- | -------------------- |
+| `entity`  | T                    |
+| `options` | SaveOptions & object |
 
-**Returns:** *Promise‹T›*
+**Returns:** _Promise‹T›_
 
-▸ **recover**<**T**>(`entity`: T, `options?`: SaveOptions): *Promise‹T & [Department](department.md)›*
+▸ **recover**<**T**>(`entity`: T, `options?`: SaveOptions): _Promise‹T & [Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[recover](departmentrepo.md#recover)*
+_Inherited from [DepartmentRepo](departmentrepo).[recover](departmentrepo#recover)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:151
 
@@ -822,24 +822,24 @@ Recovers a given entity in the database.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entity`   | T           |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & [Department](department.md)›*
+**Returns:** _Promise‹T & [Department](department)›_
 
-___
+---
 
-###  remove
+### remove
 
-▸ **remove**(`entities`: [Department](department.md)[], `options?`: RemoveOptions): *Promise‹[Department](department.md)[]›*
+▸ **remove**(`entities`: [Department](department)[], `options?`: RemoveOptions): _Promise‹[Department](department)[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[remove](departmentrepo.md#remove)*
+_Inherited from [DepartmentRepo](departmentrepo).[remove](departmentrepo#remove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:107
 
@@ -847,16 +847,16 @@ Removes a given entities from the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | [Department](department.md)[] |
-`options?` | RemoveOptions |
+| Name       | Type                       |
+| ---------- | -------------------------- |
+| `entities` | [Department](department)[] |
+| `options?` | RemoveOptions              |
 
-**Returns:** *Promise‹[Department](department.md)[]›*
+**Returns:** _Promise‹[Department](department)[]›_
 
-▸ **remove**(`entity`: [Department](department.md), `options?`: RemoveOptions): *Promise‹[Department](department.md)›*
+▸ **remove**(`entity`: [Department](department), `options?`: RemoveOptions): _Promise‹[Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[remove](departmentrepo.md#remove)*
+_Inherited from [DepartmentRepo](departmentrepo).[remove](departmentrepo#remove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:111
 
@@ -864,36 +864,36 @@ Removes a given entity from the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | [Department](department.md) |
-`options?` | RemoveOptions |
+| Name       | Type                     |
+| ---------- | ------------------------ |
+| `entity`   | [Department](department) |
+| `options?` | RemoveOptions            |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)›_
 
-___
+---
 
-###  removeById
+### removeById
 
-▸ **removeById**(`department`: [Department](department.md)): *Promise‹[Department](department.md)›*
+▸ **removeById**(`department`: [Department](department)): _Promise‹[Department](department)›_
 
-*Defined in [src/database/repository/department.repository.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L36)*
+_Defined in [src/database/repository/department.repository.ts:36](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/database/repository/department.repository.ts#L36)_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`department` | [Department](department.md) |
+| Name         | Type                     |
+| ------------ | ------------------------ |
+| `department` | [Department](department) |
 
-**Returns:** *Promise‹[Department](department.md)›*
+**Returns:** _Promise‹[Department](department)›_
 
-___
+---
 
-###  restore
+### restore
 
-▸ **restore**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department.md)›): *Promise‹UpdateResult›*
+▸ **restore**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department)›): _Promise‹UpdateResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[restore](departmentrepo.md#restore)*
+_Inherited from [DepartmentRepo](departmentrepo).[restore](departmentrepo#restore)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:186
 
@@ -904,19 +904,19 @@ Does not check if entity exist in the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department.md)› |
+| Name       | Type                                                                                                                                                             |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹UpdateResult›*
+**Returns:** _Promise‹UpdateResult›_
 
-___
+---
 
-###  save
+### save
 
-▸ **save**<**T**>(`entities`: T[], `options`: SaveOptions & object): *Promise‹T[]›*
+▸ **save**<**T**>(`entities`: T[], `options`: SaveOptions & object): _Promise‹T[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[save](departmentrepo.md#save)*
+_Inherited from [DepartmentRepo](departmentrepo).[save](departmentrepo#save)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:84
 
@@ -925,20 +925,20 @@ If entities do not exist in the database then inserts, otherwise updates.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options` | SaveOptions & object |
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `entities` | T[]                  |
+| `options`  | SaveOptions & object |
 
-**Returns:** *Promise‹T[]›*
+**Returns:** _Promise‹T[]›_
 
-▸ **save**<**T**>(`entities`: T[], `options?`: SaveOptions): *Promise‹T & Entity[]›*
+▸ **save**<**T**>(`entities`: T[], `options?`: SaveOptions): _Promise‹T & Entity[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[save](departmentrepo.md#save)*
+_Inherited from [DepartmentRepo](departmentrepo).[save](departmentrepo#save)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:91
 
@@ -947,20 +947,20 @@ If entities do not exist in the database then inserts, otherwise updates.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entities` | T[]         |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & Entity[]›*
+**Returns:** _Promise‹T & Entity[]›_
 
-▸ **save**<**T**>(`entity`: T, `options`: SaveOptions & object): *Promise‹T›*
+▸ **save**<**T**>(`entity`: T, `options`: SaveOptions & object): _Promise‹T›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[save](departmentrepo.md#save)*
+_Inherited from [DepartmentRepo](departmentrepo).[save](departmentrepo#save)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:96
 
@@ -969,20 +969,20 @@ If entity does not exist in the database then inserts, otherwise updates.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options` | SaveOptions & object |
+| Name      | Type                 |
+| --------- | -------------------- |
+| `entity`  | T                    |
+| `options` | SaveOptions & object |
 
-**Returns:** *Promise‹T›*
+**Returns:** _Promise‹T›_
 
-▸ **save**<**T**>(`entity`: T, `options?`: SaveOptions): *Promise‹T & [Department](department.md)›*
+▸ **save**<**T**>(`entity`: T, `options?`: SaveOptions): _Promise‹T & [Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[save](departmentrepo.md#save)*
+_Inherited from [DepartmentRepo](departmentrepo).[save](departmentrepo#save)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:103
 
@@ -991,24 +991,24 @@ If entity does not exist in the database then inserts, otherwise updates.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entity`   | T           |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & [Department](department.md)›*
+**Returns:** _Promise‹T & [Department](department)›_
 
-___
+---
 
-###  softDelete
+### softDelete
 
-▸ **softDelete**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department.md)›): *Promise‹UpdateResult›*
+▸ **softDelete**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department)›): _Promise‹UpdateResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[softDelete](departmentrepo.md#softdelete)*
+_Inherited from [DepartmentRepo](departmentrepo).[softDelete](departmentrepo#softdelete)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:179
 
@@ -1019,19 +1019,19 @@ Does not check if entity exist in the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department.md)› |
+| Name       | Type                                                                                                                                                             |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department)› |
 
-**Returns:** *Promise‹UpdateResult›*
+**Returns:** _Promise‹UpdateResult›_
 
-___
+---
 
-###  softRemove
+### softRemove
 
-▸ **softRemove**<**T**>(`entities`: T[], `options`: SaveOptions & object): *Promise‹T[]›*
+▸ **softRemove**<**T**>(`entities`: T[], `options`: SaveOptions & object): _Promise‹T[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[softRemove](departmentrepo.md#softremove)*
+_Inherited from [DepartmentRepo](departmentrepo).[softRemove](departmentrepo#softremove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:115
 
@@ -1039,20 +1039,20 @@ Records the delete date of all given entities.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options` | SaveOptions & object |
+| Name       | Type                 |
+| ---------- | -------------------- |
+| `entities` | T[]                  |
+| `options`  | SaveOptions & object |
 
-**Returns:** *Promise‹T[]›*
+**Returns:** _Promise‹T[]›_
 
-▸ **softRemove**<**T**>(`entities`: T[], `options?`: SaveOptions): *Promise‹T & Entity[]›*
+▸ **softRemove**<**T**>(`entities`: T[], `options?`: SaveOptions): _Promise‹T & Entity[]›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[softRemove](departmentrepo.md#softremove)*
+_Inherited from [DepartmentRepo](departmentrepo).[softRemove](departmentrepo#softremove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:121
 
@@ -1060,20 +1060,20 @@ Records the delete date of all given entities.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entities` | T[] |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entities` | T[]         |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & Entity[]›*
+**Returns:** _Promise‹T & Entity[]›_
 
-▸ **softRemove**<**T**>(`entity`: T, `options`: SaveOptions & object): *Promise‹T›*
+▸ **softRemove**<**T**>(`entity`: T, `options`: SaveOptions & object): _Promise‹T›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[softRemove](departmentrepo.md#softremove)*
+_Inherited from [DepartmentRepo](departmentrepo).[softRemove](departmentrepo#softremove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:125
 
@@ -1081,20 +1081,20 @@ Records the delete date of a given entity.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options` | SaveOptions & object |
+| Name      | Type                 |
+| --------- | -------------------- |
+| `entity`  | T                    |
+| `options` | SaveOptions & object |
 
-**Returns:** *Promise‹T›*
+**Returns:** _Promise‹T›_
 
-▸ **softRemove**<**T**>(`entity`: T, `options?`: SaveOptions): *Promise‹T & [Department](department.md)›*
+▸ **softRemove**<**T**>(`entity`: T, `options?`: SaveOptions): _Promise‹T & [Department](department)›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[softRemove](departmentrepo.md#softremove)*
+_Inherited from [DepartmentRepo](departmentrepo).[softRemove](departmentrepo#softremove)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:131
 
@@ -1102,24 +1102,24 @@ Records the delete date of a given entity.
 
 **Type parameters:**
 
-▪ **T**: *DeepPartial‹[Department](department.md)›*
+▪ **T**: _DeepPartial‹[Department](department)›_
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`entity` | T |
-`options?` | SaveOptions |
+| Name       | Type        |
+| ---------- | ----------- |
+| `entity`   | T           |
+| `options?` | SaveOptions |
 
-**Returns:** *Promise‹T & [Department](department.md)›*
+**Returns:** _Promise‹T & [Department](department)›_
 
-___
+---
 
-###  update
+### update
 
-▸ **update**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department.md)›, `partialEntity`: QueryDeepPartialEntity‹[Department](department.md)›): *Promise‹UpdateResult›*
+▸ **update**(`criteria`: string | string[] | number | number[] | Date | Date[] | ObjectID | ObjectID[] | FindConditions‹[Department](department)›, `partialEntity`: QueryDeepPartialEntity‹[Department](department)›): _Promise‹UpdateResult›_
 
-*Inherited from [DepartmentRepo](departmentrepo.md).[update](departmentrepo.md#update)*
+_Inherited from [DepartmentRepo](departmentrepo).[update](departmentrepo#update)_
 
 Defined in node_modules/typeorm/repository/Repository.d.ts:165
 
@@ -1130,9 +1130,9 @@ Does not check if entity exist in the database.
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`criteria` | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department.md)› |
-`partialEntity` | QueryDeepPartialEntity‹[Department](department.md)› |
+| Name            | Type                                                                                                                                                             |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `criteria`      | string &#124; string[] &#124; number &#124; number[] &#124; Date &#124; Date[] &#124; ObjectID &#124; ObjectID[] &#124; FindConditions‹[Department](department)› |
+| `partialEntity` | QueryDeepPartialEntity‹[Department](department)›                                                                                                                 |
 
-**Returns:** *Promise‹UpdateResult›*
+**Returns:** _Promise‹UpdateResult›_

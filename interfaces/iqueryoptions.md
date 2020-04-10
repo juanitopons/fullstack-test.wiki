@@ -1,75 +1,75 @@
-[fullstack-test-server - v1.0.0](../README.md) › [Globals](../globals.md) › [IQueryOptions](iqueryoptions.md)
+[fullstack-test-server - v1.0.0](../README) › [Globals](../globals) › [IQueryOptions](iqueryoptions)
 
 # Interface: IQueryOptions
 
 ## Hierarchy
 
-* **IQueryOptions**
+- **IQueryOptions**
 
 ## Index
 
 ### Properties
 
-* [itemsPerPage](iqueryoptions.md#optional-itemsperpage)
-* [mapping](iqueryoptions.md#optional-mapping)
-* [page](iqueryoptions.md#optional-page)
-* [searchColumns](iqueryoptions.md#optional-searchcolumns)
-* [searchValue](iqueryoptions.md#optional-searchvalue)
-* [sortColumns](iqueryoptions.md#optional-sortcolumns)
-* [sortDirections](iqueryoptions.md#optional-sortdirections)
+- [itemsPerPage](iqueryoptions#optional-itemsperpage)
+- [mapping](iqueryoptions#optional-mapping)
+- [page](iqueryoptions#optional-page)
+- [searchColumns](iqueryoptions#optional-searchcolumns)
+- [searchValue](iqueryoptions#optional-searchvalue)
+- [sortColumns](iqueryoptions#optional-sortcolumns)
+- [sortDirections](iqueryoptions#optional-sortdirections)
 
 ## Properties
 
 ### `Optional` itemsPerPage
 
-• **itemsPerPage**? : *string*
+• **itemsPerPage**? : _string_
 
-*Defined in [src/app/interfaces/controller.interface.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L12)*
+_Defined in [src/app/interfaces/controller.interface.ts:12](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L12)_
 
-___
+---
 
 ### `Optional` mapping
 
-• **mapping**? : *string*
+• **mapping**? : _string_
 
-*Defined in [src/app/interfaces/controller.interface.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L11)*
+_Defined in [src/app/interfaces/controller.interface.ts:11](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L11)_
 
-___
+---
 
 ### `Optional` page
 
-• **page**? : *string*
+• **page**? : _string_
 
-*Defined in [src/app/interfaces/controller.interface.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L13)*
+_Defined in [src/app/interfaces/controller.interface.ts:13](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L13)_
 
-___
+---
 
 ### `Optional` searchColumns
 
-• **searchColumns**? : *string[]*
+• **searchColumns**? : _string[]_
 
-*Defined in [src/app/interfaces/controller.interface.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L15)*
+_Defined in [src/app/interfaces/controller.interface.ts:15](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L15)_
 
-___
+---
 
 ### `Optional` searchValue
 
-• **searchValue**? : *string*
+• **searchValue**? : _string_
 
-*Defined in [src/app/interfaces/controller.interface.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L14)*
+_Defined in [src/app/interfaces/controller.interface.ts:14](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L14)_
 
-___
+---
 
 ### `Optional` sortColumns
 
-• **sortColumns**? : *string[]*
+• **sortColumns**? : _string[]_
 
-*Defined in [src/app/interfaces/controller.interface.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L9)*
+_Defined in [src/app/interfaces/controller.interface.ts:9](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L9)_
 
-___
+---
 
 ### `Optional` sortDirections
 
-• **sortDirections**? : *string[]*
+• **sortDirections**? : _string[]_
 
-*Defined in [src/app/interfaces/controller.interface.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L10)*
+_Defined in [src/app/interfaces/controller.interface.ts:10](https://github.com/juanitopons/fullstack-test/blob/fffbccb/server/src/app/interfaces/controller.interface.ts#L10)_
