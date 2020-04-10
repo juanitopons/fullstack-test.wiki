@@ -25,7 +25,7 @@
 - eslint >6.0.0
 - typescript >3.0.0
 - webpack >4.0.0
-- On local deployment, also: mysql5.7 with MYSQL_USER and MYSQL_PASSWORD and MYSQL_DATABASE created 
+- On local deployment, also: mysql5.7 with MYSQL_USER and MYSQL_PASSWORD and MYSQL_DATABASE created
 - On docker deployment: docker and docker compose 1.21.0
 
 ## Install
@@ -49,17 +49,18 @@ Docs generated with [TypeDoc](https://github.com/TypeStrong/typedoc)
 
 👤 **Juan Pons**
 
-* Website: http://linkedin.com/in/juanitopons/
-* Github: [@juanitopons](https://github.com/juanitopons)
-* LinkedIn: [@juanitopons](https://linkedin.com/in/juanitopons)
+- Website: http://linkedin.com/in/juanitopons/
+- Github: [@juanitopons](https://github.com/juanitopons)
+- LinkedIn: [@juanitopons](https://linkedin.com/in/juanitopons)
 
 ## 🤝 Contributing
 
-Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](/issues). 
+Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](/issues).
 
 ## Show your support
 
 Give a ⭐️ if this project helped you!
 
-***
+---
+
 _This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
